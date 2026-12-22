@@ -1,0 +1,63 @@
+# CIF file created by CP2K particle_methods:write_final_structure
+data_run
+_audit_creation_date                  2026-12-22
+_audit_creation_method
+;
+CP2K version 2026.2 (Development Version) (revision f4bf64eda0)
+Project name run
+submitted by user@login4
+processed in /scratch/...
+generated at 2026-12-22 20:07:12.431
+  -*WARNING*-  -*WARNING*-  -*WARNING*-  -*WARNING*-  -*WARNING*-  -*WARNING*- 
+ WARNING| the lines enclosed in between -*WARNING*- contain metadata
+ WARNING| provided in a tentative format for the newly implemented
+ WARNING| CIF output from CP2K version 2026.2, which may be unstable
+ WARNING| and subject to overhaul in a future release. Contact the
+ WARNING| developers in case a stabilized format is needed for some
+ WARNING| downstream CIF parser with text pattern matchers (regexp).
+ - Optimization type: GEO_OPT
+ - Optimization converged: TRUE
+ - Requested initial cell symmetry: NONE
+ - Cell is numerically orthorhombic: TRUE
+ - Periodicity of cell: T T T
+ - Cell is subject to optimization: FALSE
+ - Final cell vectors A, B, C by rows [angstrom]:
+         20.0000000000        0.0000000000        0.0000000000
+          0.0000000000       16.0000000000        0.0000000000
+          0.0000000000        0.0000000000       16.0000000000
+ -*WARNING*- -*WARNING*- -*WARNING*- -*WARNING*- -*WARNING*- -*WARNING*- 
+;
+
+_symmetry_space_group_name_H-M             'P 1'
+_cell_length_a                       20.00000000
+_cell_length_b                       16.00000000
+_cell_length_c                       16.00000000
+_cell_angle_alpha                    90.00000000
+_cell_angle_beta                     90.00000000
+_cell_angle_gamma                    90.00000000
+_symmetry_Int_Tables_number                    1
+_chemical_formula_structural       'O1 H2'
+_chemical_formula_sum              'O3 H6'
+_cell_volume                       5120.00000000
+_cell_formula_units_Z                          3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  O     O1       1    0.20436529    0.37835227    0.37500000    1.00
+  OH    H2       1    0.17486667    0.32788132    0.37500000    1.00
+  OH    H3       1    0.17267642    0.42669270    0.37500000    1.00
+  O     O4       1    0.35937807    0.42791218    0.37500000    1.00
+  OH    H5       1    0.38997855    0.42681709    0.42442249    1.00
+  OH    H6       1    0.38997855    0.42681709    0.32557751    1.00
+  O     O7       1    0.51936481    0.37745186    0.37500000    1.00
+  OH    H8       1    0.54903356    0.32713942    0.37500000    1.00
+  OH    H9       1    0.55093557    0.42591856    0.37500000    1.00

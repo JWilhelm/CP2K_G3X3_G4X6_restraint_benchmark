@@ -1,0 +1,113 @@
+&GLOBAL
+  PRINT_LEVEL LOW
+  PROJECT run
+  RUN_TYPE ENERGY_FORCE
+&END GLOBAL
+
+&MOTION
+  &PRINT
+    &TRAJECTORY
+      &EACH
+        GEO_OPT 1
+        MD 1
+      &END EACH
+    &END TRAJECTORY
+  &END PRINT
+&END MOTION
+
+&FORCE_EVAL
+  METHOD FIST
+  &MM
+    &FORCEFIELD
+      &CHARGE
+        ATOM N
+        CHARGE 0.0
+      &END CHARGE
+      &CHARGE
+        ATOM NH
+        CHARGE 0.0
+      &END CHARGE
+      &BOND
+        ATOMS N NH
+        K 0.2
+        KIND HARMONIC
+        R0 [angstrom] 1.04
+      &END BOND
+      &BOND
+        ATOMS N N
+        K 0.2
+        KIND HARMONIC
+        R0 [angstrom] 1.45
+      &END BOND
+      &BEND
+        ATOMS NH N NH
+        K 0.05
+        KIND HARMONIC
+        THETA0 [deg] 106.0
+      &END BEND
+      &BEND
+        ATOMS NH N N
+        K 0.05
+        KIND HARMONIC
+        THETA0 [deg] 109.0
+      &END BEND
+      &NONBONDED
+        &LENNARD-JONES
+          ATOMS N N
+          EPSILON [K_e] 300.0
+          RCUT [angstrom] 7.0
+          SIGMA [angstrom] 3.0
+        &END LENNARD-JONES
+        &LENNARD-JONES
+          ATOMS N NH
+          EPSILON [K_e] 0.0
+          RCUT [angstrom] 7.0
+          SIGMA [angstrom] 2.5
+        &END LENNARD-JONES
+        &LENNARD-JONES
+          ATOMS NH NH
+          EPSILON [K_e] 0.0
+          RCUT [angstrom] 7.0
+          SIGMA [angstrom] 2.5
+        &END LENNARD-JONES
+      &END NONBONDED
+    &END FORCEFIELD
+    &POISSON
+      &EWALD
+        EWALD_TYPE NONE
+      &END EWALD
+    &END POISSON
+  &END MM
+  &PRINT
+    &FORCES
+      NDIGITS 12
+    &END FORCES
+  &END PRINT
+  &SUBSYS
+    &CELL
+      ABC 20.0 16.0 16.0
+    &END CELL
+    &COORD
+      N 4.0000000000 6.0000000000 6.0000000000
+      NH 3.5961848608 5.0415985531 6.0000000000
+      NH 3.5961848608 6.4792007234 6.8300000000
+      NH 3.5961848608 6.4792007234 5.1700000000
+      N 7.6000000000 6.0000000000 6.0000000000
+      NH 8.0038151392 6.4792007234 6.8300000000
+      NH 8.0038151392 5.0415985531 6.0000000000
+      NH 8.0038151392 6.4792007234 5.1700000000
+    &END COORD
+    &KIND N
+      ELEMENT N
+    &END KIND
+    &KIND NH
+      ELEMENT H
+    &END KIND
+    &TOPOLOGY
+      CONNECTIVITY GENERATE
+      &GENERATE
+        CREATE_MOLECULES T
+      &END GENERATE
+    &END TOPOLOGY
+  &END SUBSYS
+&END FORCE_EVAL

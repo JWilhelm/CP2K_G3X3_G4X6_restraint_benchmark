@@ -1,0 +1,39 @@
+double free or corruption (fasttop)
+
+Program received signal SIGABRT: Process abort signal.
+
+Backtrace for this error:
+#0  0x7fd9e083fb2f in ???
+#1  0x7fd9e088d34c in ???
+#2  0x7fd9e083fa85 in ???
+#3  0x7fd9e0829872 in ???
+#4  0x7fd9e082a1b1 in ???
+#5  0x7fd9e0897416 in ???
+#6  0x7fd9e0898c52 in ???
+#7  0x7fd9e089b744 in ???
+#8  0x7fd9f25dd2d9 in __molecule_kind_types_MOD_deallocate_molecule_kind_set
+	at /scratch/...
+#9  0x7fd9f25d7d47 in __molecule_kind_list_types_MOD_molecule_kind_list_release
+	at /scratch/...
+#10  0x7fd9f25ab7bc in __cp_subsys_types_MOD_cp_subsys_release
+	at /scratch/...
+#11  0x7fd9ef513abb in __fist_environment_types_MOD_fist_env_release
+	at /scratch/...
+#12  0x7fd9ef56d588 in __force_env_types_MOD_force_env_release
+	at /scratch/...
+#13  0x7fd9ef4bca2d in f_env_dealloc
+	at /scratch/...
+#14  0x7fd9ef4bca2d in __f77_interface_MOD_destroy_force_env
+	at /scratch/...
+#15  0x7fd9f256bf49 in cp2k_run
+	at /scratch/...
+#16  0x7fd9f2571184 in __cp2k_runs_MOD_run_input
+	at /scratch/...
+#17  0x4041c3 in cp2k
+	at /scratch/...
+#18  0x4022ee in main
+	at /scratch/...
+--------------------------------------------------------------------------
+prterun noticed that process rank 1 with PID 61528 on node login4 exited on
+signal 6 (Aborted).
+--------------------------------------------------------------------------

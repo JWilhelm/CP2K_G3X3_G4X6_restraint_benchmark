@@ -1,0 +1,131 @@
+&GLOBAL
+  PRINT_LEVEL LOW
+  PROJECT run
+  RUN_TYPE ENERGY_FORCE
+&END GLOBAL
+
+&MOTION
+  &CONSTRAINT
+    &G4X6
+      ATOMS 1 2 3 4
+      DISTANCES [angstrom] 1.07 1.07 1.07 1.75 1.75 1.75
+      MOLECULE 1
+      &RESTRAINT
+        K 5.0
+      &END RESTRAINT
+    &END G4X6
+    &G4X6
+      ATOMS 5 6 7 8
+      DISTANCES [angstrom] 1.17 1.17 1.17 1.91 1.91 1.91
+      MOLECULE 1
+      &RESTRAINT
+        K 5.0
+      &END RESTRAINT
+    &END G4X6
+  &END CONSTRAINT
+  &PRINT
+    &TRAJECTORY
+      &EACH
+        GEO_OPT 1
+        MD 1
+      &END EACH
+    &END TRAJECTORY
+  &END PRINT
+&END MOTION
+
+&FORCE_EVAL
+  METHOD FIST
+  &MM
+    &FORCEFIELD
+      &CHARGE
+        ATOM C
+        CHARGE 0.0
+      &END CHARGE
+      &CHARGE
+        ATOM CH
+        CHARGE 0.0
+      &END CHARGE
+      &BOND
+        ATOMS C CH
+        K 0.2
+        KIND HARMONIC
+        R0 [angstrom] 1.11
+      &END BOND
+      &BOND
+        ATOMS C C
+        K 0.2
+        KIND HARMONIC
+        R0 [angstrom] 1.53
+      &END BOND
+      &BEND
+        ATOMS CH C CH
+        K 0.05
+        KIND HARMONIC
+        THETA0 [deg] 109.0
+      &END BEND
+      &BEND
+        ATOMS CH C C
+        K 0.05
+        KIND HARMONIC
+        THETA0 [deg] 110.0
+      &END BEND
+      &NONBONDED
+        &LENNARD-JONES
+          ATOMS C C
+          EPSILON [K_e] 300.0
+          RCUT [angstrom] 7.0
+          SIGMA [angstrom] 3.0
+        &END LENNARD-JONES
+        &LENNARD-JONES
+          ATOMS C CH
+          EPSILON [K_e] 0.0
+          RCUT [angstrom] 7.0
+          SIGMA [angstrom] 2.5
+        &END LENNARD-JONES
+        &LENNARD-JONES
+          ATOMS CH CH
+          EPSILON [K_e] 0.0
+          RCUT [angstrom] 7.0
+          SIGMA [angstrom] 2.5
+        &END LENNARD-JONES
+      &END NONBONDED
+    &END FORCEFIELD
+    &POISSON
+      &EWALD
+        EWALD_TYPE NONE
+      &END EWALD
+    &END POISSON
+  &END MM
+  &PRINT
+    &FORCES
+      NDIGITS 12
+    &END FORCES
+  &END PRINT
+  &SUBSYS
+    &CELL
+      ABC 20.0 16.0 16.0
+    &END CELL
+    &COORD
+      C 4.0000000000 6.0000000000 6.0000000000
+      CH 3.6257451848 4.9549960128 6.0000000000
+      CH 3.6257451848 6.5225019936 6.9050000000
+      CH 3.6257451848 6.5225019936 5.0950000000
+      C 5.5300000000 6.0000000000 6.0000000000
+      CH 5.9042548152 6.5225019936 6.9050000000
+      CH 5.9042548152 4.9549960128 6.0000000000
+      CH 5.9042548152 6.5225019936 5.0950000000
+    &END COORD
+    &KIND C
+      ELEMENT C
+    &END KIND
+    &KIND CH
+      ELEMENT H
+    &END KIND
+    &TOPOLOGY
+      CONNECTIVITY GENERATE
+      &GENERATE
+        CREATE_MOLECULES T
+      &END GENERATE
+    &END TOPOLOGY
+  &END SUBSYS
+&END FORCE_EVAL

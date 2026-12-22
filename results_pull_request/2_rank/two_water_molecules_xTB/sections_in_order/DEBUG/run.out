@@ -1,0 +1,2614 @@
+ DBCSR| CPU Multiplication driver                                           XSMM (U)
+ DBCSR| Multrec recursion limit                                              512 (U)
+ DBCSR| Multiplication stack size                                           1000 (D)
+ DBCSR| Maximum elements for images                                    UNLIMITED (U)
+ DBCSR| Multiplicative factor virtual images                                   1 (U)
+ DBCSR| Use multiplication densification                                       T (D)
+ DBCSR| Multiplication size stacks                                             3 (U)
+ DBCSR| Use memory pool for CPU allocation                                     F (U)
+ DBCSR| Number of 3D layers                                               SINGLE (U)
+ DBCSR| Use MPI memory allocation                                              F (U)
+ DBCSR| Use RMA algorithm                                                      F (U)
+ DBCSR| Use Communication thread                                               T (U)
+ DBCSR| Communication thread load                                             87 (D)
+ DBCSR| MPI: My process id                                                     0
+ DBCSR| MPI: Number of processes                                               2
+ DBCSR| OMP: Current number of threads                                         1
+ DBCSR| OMP: Max number of threads                                             1
+ DBCSR| Split modifier for TAS multiplication algorithm                  1.0E+00 (U)
+
+
+  **** **** ******  **  PROGRAM STARTED AT               2026-12-22 20:07:39.782
+ ***** ** ***  *** **   PROGRAM STARTED ON                                login4
+ **    ****   ******    PROGRAM STARTED BY                              user
+ ***** **    ** ** **   PROGRAM PROCESS ID                                 93038
+  **** **  *******  **  PROGRAM STARTED IN /scratch/...
+
+ CP2K| version string:                 CP2K version 2026.2 (Development Version)
+ CP2K| source code revision number:                                   f4bf64eda0
+ CP2K| cp2kflags: omp libint fftw3 libxc libxc_gpu parallel scalapack spglib ope
+ CP2K|            nblas libwignernj
+ CP2K| is freely available from                            https://www.cp2k.org/
+ CP2K| Program compiled at                                   2026-12-22 20:04:17
+ CP2K| Program compiled on                                                login4
+ CP2K| Program compiled with                                  GCC version 14.3.0
+ CP2K| Program compiled for                                               x86_64
+ CP2K| Program compiled in    /scratch/...
+ CP2K| Program executable     /scratch/...
+ CP2K| Data directory path    /scratch/...
+ CP2K| Input file name                                                   run.inp
+
+ GLOBAL| Force Environment number                                              1
+ GLOBAL| Basis set file name                                           BASIS_SET
+ GLOBAL| Potential file name                                           POTENTIAL
+ GLOBAL| MM Potential file name                                     MM_POTENTIAL
+ GLOBAL| Coordinate file name                                      __STD_INPUT__
+ GLOBAL| Method name                                                        CP2K
+ GLOBAL| Project name                                                        run
+ GLOBAL| Run type                                                          DEBUG
+ GLOBAL| FFT library                                                     DEFAULT
+ GLOBAL| Diagonalization library                                       ScaLAPACK
+ GLOBAL| Cholesky decomposition library                                ScaLAPACK
+ GLOBAL| DGEMM library                                                      BLAS
+ GLOBAL| Direct generalized diagonalization                            automatic
+ GLOBAL| Orthonormality check for eigenvectors                          DISABLED
+ GLOBAL| Matrix multiplication library                                 ScaLAPACK
+ GLOBAL| All-to-all communication in single precision                          F
+ GLOBAL| Grid backend                                                       AUTO
+ GLOBAL| Global print level                                                  LOW
+ GLOBAL| MPI I/O enabled                                                       T
+ GLOBAL| Total number of message passing processes                             2
+ GLOBAL| Number of distributed systems (nodes)                                 1
+ GLOBAL| Number of threads for this process                                    1
+ GLOBAL| This output is from process                                           0
+ GLOBAL| OpenMP stack size per thread (OMP_STACKSIZE)                    default
+ GLOBAL| CPU model name                          AMD EPYC 9655 96-Core Processor
+
+ MEMORY| system memory details [Kb]
+ MEMORY|                        rank 0           min           max       average
+ MEMORY| MemTotal            526933628     526933628     526933628     526933628
+ MEMORY| MemFree             193714944     193714944     193714944     193714944
+ MEMORY| Buffers                   580           580           580           580
+ MEMORY| Cached               69374380      69374380      69374380      69374380
+ MEMORY| Slab                 40414332      40414332      40414332      40414332
+ MEMORY| SReclaimable         34390608      34390608      34390608      34390608
+ MEMORY| MemLikelyFree       287477328     287477328     287477328     287477328
+
+ GLOBAL| FFT backend in use                                                 FFTW
+ GLOBAL| FFTW guru interface                                                   T
+ RESTRAINT| Active restraint on G3X3 section Nr.     1. K [a.u.]= 5.000000
+ RESTRAINT| Active restraint on G3X3 section Nr.     2. K [a.u.]= 5.000000
+
+ GENERATE|  Preliminary Number of Bonds generated:                             4
+ GENERATE| Molecules names have been generated. Now reordering particle set in order to have 
+ GENERATE| atoms belonging to the same molecule in a sequential order.
+ GENERATE|  Achieved consistency in connectivity generation.
+ GENERATE|  Number of Bonds generated:                                         4
+ REORDER |  
+ REORDER |  Reordering Molecules. The Reordering of molecules will override all
+ REORDER |  information regarding molecule names and residue names.
+ REORDER |  New ones will be provided on the basis of the connectivity!
+ REORDER |  Number of unique molecules found:      1.
+ REORDER |  
+
+ GENERATE|  Preliminary Number of Bonds generated:                             4
+ GENERATE|  Achieved consistency in connectivity generation.
+ GENERATE|  Number of Bonds generated:                                         4
+ GENERATE|  Preliminary Number of Bends generated:                             2
+ GENERATE|  Number of Bends generated:                                         2
+ GENERATE|  Number of UB generated:                                            2
+ GENERATE|  Preliminary Number of Torsions generated:                          0
+
+ *** WARNING in qs_kind_types.F:2525 :: Information provided in the input ***
+ *** file regarding BASIS for KIND <O> will be ignored!                   ***
+
+
+
+                  #####   #####        #          ####### ######   
+                 #     # #     #      #              #    #     #  
+                 #     # #           #    ##   ##    #    #     #  
+                 #     #  #####     #      ## ##     #    ######   
+                 #   # #       #   #        ###      #    #     #  
+                 #    #  #     #  #        ## ##     #    #     #  
+                  #### #  #####  #        ##   ##    #    ######   
+
+                                   GFN1-xTB 
+                                 Version 1.1                       
+                            J. Hutter and A. Hehn                  
+
+
+ EWALD| Summation is done by:                                               SPME
+ EWALD| Alpha parameter [       ANGSTROM^-1]                              0.3500
+ EWALD| Real Space Cutoff [          ANGSTROM]                            9.6398
+ EWALD| G-space max. Miller index                         75        45        45
+ EWALD| Spline interpolation order                                             6
+
+
+ TOTAL NUMBERS AND MAXIMUM NUMBERS
+
+  Total number of            - Atomic kinds:                                   2
+                             - Atoms:                                          6
+                             - Shell sets:                                    12
+                             - Shells:                                        12
+                             - Primitive Cartesian functions:                 88
+                             - Cartesian basis functions:                     16
+                             - Spherical basis functions:                     16
+
+  Maximum angular momentum of the orbital basis functions:                     1
+
+
+ SCF PARAMETERS         Density guess:                                    ATOMIC
+                        --------------------------------------------------------
+                        max_scf:                                             100
+                        max_scf_history:                                       0
+                        max_diis:                                              4
+                        --------------------------------------------------------
+                        eps_scf:                                        1.00E-08
+                        eps_scf_history:                                0.00E+00
+                        eps_diis:                                       0.00E+00
+                        eps_eigval:                                     1.00E-05
+                        --------------------------------------------------------
+                        level_shift [a.u.]:                             0.000000
+                        --------------------------------------------------------
+                        No outer SCF
+
+ Extrapolation method: initial_guess
+
+ Number of electrons:                                                         16
+ Number of occupied orbitals:                                                  8
+ Number of molecular orbitals:                                                 8
+
+ Number of orbital functions:                                                 16
+ Number of independent orbital functions:                                     16
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : CG                  : conjugate gradient
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Lattice FFT   : OFF
+  Precond_solver : DEFAULT
+  Line search    : 2PNT                : 2 energies, one gradient
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT CG       0.80E-01    0.0     0.12048988       -11.4320037426 -1.14E+01
+     - OT LS       0.11E+00    0.0                      -11.5277092789
+     2 OT CG       0.11E+00    0.0     0.02358044       -11.5348960757 -1.03E-01
+     - OT LS       0.11E+00    0.0                      -11.5383892256
+     3 OT CG       0.11E+00    0.0     0.00672520       -11.5384004840 -3.50E-03
+     - OT LS       0.11E+00    0.0                      -11.5387271219
+     4 OT CG       0.11E+00    0.0     0.00133577       -11.5387285078 -3.28E-04
+     - OT LS       0.15E+00    0.0                      -11.5387448540
+     5 OT CG       0.15E+00    0.0     0.00046557       -11.5387460487 -1.75E-05
+     - OT LS       0.11E+00    0.0                      -11.5387473507
+     6 OT CG       0.11E+00    0.0     0.00009323       -11.5387475810 -1.53E-06
+     - OT LS       0.14E+00    0.0                      -11.5387476568
+     7 OT CG       0.14E+00    0.0     0.00002023       -11.5387476612 -8.03E-08
+     - OT LS       0.16E+00    0.0                      -11.5387476654
+     8 OT CG       0.16E+00    0.0     0.00000405       -11.5387476655 -4.24E-09
+     - OT LS       0.14E+00    0.0                      -11.5387476656
+     9 OT CG       0.14E+00    0.0     0.00000123       -11.5387476656 -1.49E-10
+     - OT LS       0.12E+00    0.0                      -11.5387476656
+    10 OT CG       0.12E+00    0.0     0.00000033       -11.5387476656 -1.14E-11
+     - OT LS       0.12E+00    0.0                      -11.5387476656
+    11 OT CG       0.12E+00    0.0     0.00000006       -11.5387476656 -8.67E-13
+     - OT LS       0.15E+00    0.0                      -11.5387476656
+    12 OT CG       0.15E+00    0.0     0.00000001       -11.5387476656 -3.55E-14
+     - OT LS       0.31E+00    0.0                      -11.5387476656
+    13 OT CG       0.31E+00    0.0     0.00000001       -11.5387476656  5.33E-15
+     - OT LS       0.81E-01    0.0                      -11.5387476656
+    14 OT CG       0.81E-01    0.0     4.0895E-09       -11.5387476656 -7.11E-15
+
+  *** SCF run converged in    14 steps ***
+
+
+  Core Hamiltonian energy:                                    -11.69122145120578
+  Repulsive potential energy:                                   0.05163004584815
+  Electronic energy:                                            0.10134502809840
+  DFTB3 3rd order energy:                                       0.00010157000266
+  Dispersion energy:                                           -0.00060285838994
+  Correction for halogen bonding:                               0.00000000000000
+
+  Total energy:                                               -11.53874766564653
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110219882767844
+
+ FORCES| Atomic forces [hartree/bohr]
+ FORCES|   Atom     x                   y                   z                   |f|
+ FORCES|      1  5.856825691092E-01  7.658027644259E-01  1.663355980148E-11   9.640943655891E-01
+ FORCES|      2  1.091483113110E+00 -1.460034208526E+00 -5.927897454919E-12   1.822919437680E+00
+ FORCES|      3 -1.678264561227E+00  6.936091397905E-01 -1.479242905340E-11   1.815947569802E+00
+ FORCES|      4 -1.345548553822E+00  1.339728481775E-03  4.965250320430E-11   1.345549220788E+00
+ FORCES|      5  6.733237164121E-01 -3.587120866523E-04  2.760707310183E+00   2.841631539848E+00
+ FORCES|      6  6.733237164178E-01 -3.587120850362E-04 -2.760707310229E+00   2.841631539893E+00
+ FORCES| Sum     4.440892098501E-16 -1.180696165837E-16  0.000000000000E+00
+ FORCES| Total atomic force                                                   4.595167686445E-16
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         16
+ Number of occupied orbitals:                                                  8
+ Number of molecular orbitals:                                                 8
+
+ Number of orbital functions:                                                 16
+ Number of independent orbital functions:                                     16
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : CG                  : conjugate gradient
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Lattice FFT   : OFF
+  Precond_solver : DEFAULT
+  Line search    : 2PNT                : 2 energies, one gradient
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT CG       0.80E-01    0.0     0.00002622       -11.5387563013 -1.15E+01
+     - OT LS       0.25E+00    0.0                      -11.5387563073
+     2 OT CG       0.25E+00    0.0     0.00000460       -11.5387563124 -1.10E-08
+     - OT LS       0.15E+00    0.0                      -11.5387563125
+     3 OT CG       0.15E+00    0.0     0.00000096       -11.5387563126 -2.06E-10
+     - OT LS       0.23E+00    0.0                      -11.5387563126
+     4 OT CG       0.23E+00    0.0     0.00000021       -11.5387563126 -1.34E-11
+     - OT LS       0.15E+00    0.0                      -11.5387563126
+     5 OT CG       0.15E+00    0.0     0.00000005       -11.5387563126 -4.35E-13
+     - OT LS       0.22E+00    0.0                      -11.5387563126
+     6 OT CG       0.22E+00    0.0     0.00000001       -11.5387563126 -3.02E-14
+     - OT LS       0.43E+00    0.0                      -11.5387563126
+     7 OT CG       0.43E+00    0.0     9.9443E-09       -11.5387563126  0.00E+00
+
+  *** SCF run converged in     7 steps ***
+
+
+  Core Hamiltonian energy:                                    -11.69125044970454
+  Repulsive potential energy:                                   0.05165369856826
+  Electronic energy:                                            0.10134173429282
+  DFTB3 3rd order energy:                                       0.00010157633182
+  Dispersion energy:                                           -0.00060287206168
+  Correction for halogen bonding:                               0.00000000000000
+
+  Total energy:                                               -11.53875631257331
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110511294918197
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         16
+ Number of occupied orbitals:                                                  8
+ Number of molecular orbitals:                                                 8
+
+ Number of orbital functions:                                                 16
+ Number of independent orbital functions:                                     16
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : CG                  : conjugate gradient
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Lattice FFT   : OFF
+  Precond_solver : DEFAULT
+  Line search    : 2PNT                : 2 energies, one gradient
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT CG       0.80E-01    0.0     0.00007867       -11.5387388075 -1.15E+01
+     - OT LS       0.25E+00    0.0                      -11.5387388607
+     2 OT CG       0.25E+00    0.0     0.00001380       -11.5387389065 -9.90E-08
+     - OT LS       0.15E+00    0.0                      -11.5387389076
+     3 OT CG       0.15E+00    0.0     0.00000289       -11.5387389084 -1.86E-09
+     - OT LS       0.23E+00    0.0                      -11.5387389085
+     4 OT CG       0.23E+00    0.0     0.00000064       -11.5387389085 -1.21E-10
+     - OT LS       0.15E+00    0.0                      -11.5387389085
+     5 OT CG       0.15E+00    0.0     0.00000014       -11.5387389085 -3.91E-12
+     - OT LS       0.22E+00    0.0                      -11.5387389085
+     6 OT CG       0.22E+00    0.0     0.00000003       -11.5387389085 -2.63E-13
+     - OT LS       0.26E+00    0.0                      -11.5387389085
+     7 OT CG       0.26E+00    0.0     7.2796E-09       -11.5387389085 -1.24E-14
+
+  *** SCF run converged in     7 steps ***
+
+
+  Core Hamiltonian energy:                                    -11.69119241961025
+  Repulsive potential energy:                                   0.05160646353856
+  Electronic energy:                                            0.10134832860226
+  DFTB3 3rd order energy:                                       0.00010156368511
+  Dispersion energy:                                           -0.00060284472408
+  Correction for halogen bonding:                               0.00000000000000
+
+  Total energy:                                               -11.53873890850840
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.109925612558342
+
+ DEBUG| Atom    E(x + 0.0005)    E(x - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    1     -11.11051129     -11.10992561       0.58568236       0.58568257
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         16
+ Number of occupied orbitals:                                                  8
+ Number of molecular orbitals:                                                 8
+
+ Number of orbital functions:                                                 16
+ Number of independent orbital functions:                                     16
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : CG                  : conjugate gradient
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Lattice FFT   : OFF
+  Precond_solver : DEFAULT
+  Line search    : 2PNT                : 2 energies, one gradient
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT CG       0.80E-01    0.0     0.00012519       -11.5387641414 -1.15E+01
+     - OT LS       0.25E+00    0.0                      -11.5387642762
+     2 OT CG       0.25E+00    0.0     0.00002678       -11.5387643916 -2.50E-07
+     - OT LS       0.15E+00    0.0                      -11.5387643955
+     3 OT CG       0.15E+00    0.0     0.00000433       -11.5387643985 -6.91E-09
+     - OT LS       0.23E+00    0.0                      -11.5387643987
+     4 OT CG       0.23E+00    0.0     0.00000109       -11.5387643987 -2.74E-10
+     - OT LS       0.15E+00    0.0                      -11.5387643988
+     5 OT CG       0.15E+00    0.0     0.00000022       -11.5387643988 -1.14E-11
+     - OT LS       0.23E+00    0.0                      -11.5387643988
+     6 OT CG       0.23E+00    0.0     0.00000005       -11.5387643988 -7.34E-13
+     - OT LS       0.26E+00    0.0                      -11.5387643988
+     7 OT CG       0.26E+00    0.0     0.00000001       -11.5387643988 -3.55E-14
+     - OT LS       0.53E+00    0.0                      -11.5387643988
+     8 OT CG       0.53E+00    0.0     0.00000002       -11.5387643988  1.78E-15
+     - OT LS       0.23E+00    0.0                      -11.5387643988
+     9 OT CG       0.23E+00    0.0     0.00000001       -11.5387643988  0.00E+00
+     - OT LS       0.92E+00    0.0                      -11.5387643988
+    10 OT CG       0.92E+00    0.0     0.00000004       -11.5387643988  1.60E-14
+     - OT LS       0.21E+00    0.0                      -11.5387643988
+    11 OT CG       0.21E+00    0.0     9.5043E-09       -11.5387643988 -1.78E-14
+
+  *** SCF run converged in    11 steps ***
+
+
+  Core Hamiltonian energy:                                    -11.69126687508363
+  Repulsive potential energy:                                   0.05166050761269
+  Electronic energy:                                            0.10134324359343
+  DFTB3 3rd order energy:                                       0.00010158224779
+  Dispersion energy:                                           -0.00060285712986
+  Correction for halogen bonding:                               0.00000000000000
+
+  Total energy:                                               -11.53876439875957
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110601508694346
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         16
+ Number of occupied orbitals:                                                  8
+ Number of molecular orbitals:                                                 8
+
+ Number of orbital functions:                                                 16
+ Number of independent orbital functions:                                     16
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : CG                  : conjugate gradient
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Lattice FFT   : OFF
+  Precond_solver : DEFAULT
+  Line search    : 2PNT                : 2 energies, one gradient
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT CG       0.80E-01    0.0     0.00015830       -11.5387304218 -1.15E+01
+     - OT LS       0.25E+00    0.0                      -11.5387306367
+     2 OT CG       0.25E+00    0.0     0.00004227       -11.5387308162 -3.94E-07
+     - OT LS       0.15E+00    0.0                      -11.5387308268
+     3 OT CG       0.15E+00    0.0     0.00000410       -11.5387308335 -1.73E-08
+     - OT LS       0.22E+00    0.0                      -11.5387308337
+     4 OT CG       0.22E+00    0.0     0.00000134       -11.5387308338 -2.40E-10
+     - OT LS       0.16E+00    0.0                      -11.5387308338
+     5 OT CG       0.16E+00    0.0     0.00000025       -11.5387308338 -1.78E-11
+     - OT LS       0.24E+00    0.0                      -11.5387308338
+     6 OT CG       0.24E+00    0.0     0.00000005       -11.5387308338 -9.93E-13
+     - OT LS       0.21E+00    0.0                      -11.5387308338
+     7 OT CG       0.21E+00    0.0     4.7404E-09       -11.5387308338 -3.02E-14
+
+  *** SCF run converged in     7 steps ***
+
+
+  Core Hamiltonian energy:                                    -11.69117599078604
+  Repulsive potential energy:                                   0.05159964439318
+  Electronic energy:                                            0.10134681449660
+  DFTB3 3rd order energy:                                       0.00010155776540
+  Dispersion energy:                                           -0.00060285965553
+  Correction for halogen bonding:                               0.00000000000000
+
+  Total energy:                                               -11.53873083378640
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.109835705942004
+
+ DEBUG| Atom    E(y + 0.0005)    E(y - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    1     -11.11060151     -11.10983571       0.76580275       0.76580276
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         16
+ Number of occupied orbitals:                                                  8
+ Number of molecular orbitals:                                                 8
+
+ Number of orbital functions:                                                 16
+ Number of independent orbital functions:                                     16
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : CG                  : conjugate gradient
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Lattice FFT   : OFF
+  Precond_solver : DEFAULT
+  Line search    : 2PNT                : 2 energies, one gradient
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT CG       0.80E-01    0.0     0.00019851       -11.5387470171 -1.15E+01
+     - OT LS       0.24E+00    0.0                      -11.5387473546
+     2 OT CG       0.24E+00    0.0     0.00005325       -11.5387476332 -6.16E-07
+     - OT LS       0.15E+00    0.0                      -11.5387476510
+     3 OT CG       0.15E+00    0.0     0.00000521       -11.5387476609 -2.77E-08
+     - OT LS       0.24E+00    0.0                      -11.5387476613
+     4 OT CG       0.24E+00    0.0     0.00000157       -11.5387476613 -4.11E-10
+     - OT LS       0.15E+00    0.0                      -11.5387476613
+     5 OT CG       0.15E+00    0.0     0.00000034       -11.5387476614 -2.39E-11
+     - OT LS       0.27E+00    0.0                      -11.5387476614
+     6 OT CG       0.27E+00    0.0     0.00000005       -11.5387476614 -1.97E-12
+     - OT LS       0.24E+00    0.0                      -11.5387476614
+     7 OT CG       0.24E+00    0.0     0.00000001       -11.5387476614 -3.91E-14
+     - OT LS       0.37E+00    0.0                      -11.5387476614
+     8 OT CG       0.37E+00    0.0     6.8213E-09       -11.5387476614 -1.78E-15
+
+  *** SCF run converged in     8 steps ***
+
+
+  Core Hamiltonian energy:                                    -11.69122144102700
+  Repulsive potential energy:                                   0.05163003753621
+  Electronic energy:                                            0.10134503052321
+  DFTB3 3rd order energy:                                       0.00010157000259
+  Dispersion energy:                                           -0.00060285838972
+  Correction for halogen bonding:                               0.00000000000000
+
+  Total energy:                                               -11.53874766135472
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110219778475997
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         16
+ Number of occupied orbitals:                                                  8
+ Number of molecular orbitals:                                                 8
+
+ Number of orbital functions:                                                 16
+ Number of independent orbital functions:                                     16
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : CG                  : conjugate gradient
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Lattice FFT   : OFF
+  Precond_solver : DEFAULT
+  Line search    : 2PNT                : 2 energies, one gradient
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT CG       0.80E-01    0.0     0.00019614       -11.5387469959 -1.15E+01
+     - OT LS       0.26E+00    0.0                      -11.5387473296
+     2 OT CG       0.26E+00    0.0     0.00004523       -11.5387476403 -6.44E-07
+     - OT LS       0.15E+00    0.0                      -11.5387476502
+     3 OT CG       0.15E+00    0.0     0.00000753       -11.5387476604 -2.00E-08
+     - OT LS       0.26E+00    0.0                      -11.5387476612
+     4 OT CG       0.26E+00    0.0     0.00000166       -11.5387476613 -9.53E-10
+     - OT LS       0.18E+00    0.0                      -11.5387476613
+     5 OT CG       0.18E+00    0.0     0.00000066       -11.5387476613 -3.09E-11
+     - OT LS       0.22E+00    0.0                      -11.5387476614
+     6 OT CG       0.22E+00    0.0     0.00000008       -11.5387476614 -6.15E-12
+     - OT LS       0.25E+00    0.0                      -11.5387476614
+     7 OT CG       0.25E+00    0.0     0.00000002       -11.5387476614 -9.06E-14
+     - OT LS       0.21E+00    0.0                      -11.5387476614
+     8 OT CG       0.21E+00    0.0     4.5269E-09       -11.5387476614 -7.11E-15
+
+  *** SCF run converged in     8 steps ***
+
+
+  Core Hamiltonian energy:                                    -11.69122144141438
+  Repulsive potential energy:                                   0.05163003753621
+  Electronic energy:                                            0.10134503091006
+  DFTB3 3rd order energy:                                       0.00010157000259
+  Dispersion energy:                                           -0.00060285838972
+  Correction for halogen bonding:                               0.00000000000000
+
+  Total energy:                                               -11.53874766135525
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110219778476527
+
+ DEBUG| Atom    E(z + 0.0005)    E(z - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    1     -11.11021978     -11.11021978      -0.00000000       0.00000000
+
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    1      x          0.58568236      0.58568257   0.00000021       -0.00
+ DEBUG|    1      y          0.76580275      0.76580276   0.00000001       -0.00
+ DEBUG|    1      z         -0.00000000      0.00000000   0.00000000           -
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         16
+ Number of occupied orbitals:                                                  8
+ Number of molecular orbitals:                                                 8
+
+ Number of orbital functions:                                                 16
+ Number of independent orbital functions:                                     16
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : CG                  : conjugate gradient
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Lattice FFT   : OFF
+  Precond_solver : DEFAULT
+  Line search    : 2PNT                : 2 energies, one gradient
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT CG       0.80E-01    0.0     0.00021670       -11.5387508548 -1.15E+01
+     - OT LS       0.29E+00    0.0                      -11.5387512687
+     2 OT CG       0.29E+00    0.0     0.00002620       -11.5387517184 -8.64E-07
+     - OT LS       0.16E+00    0.0                      -11.5387517213
+     3 OT CG       0.16E+00    0.0     0.00000736       -11.5387517256 -7.12E-09
+     - OT LS       0.26E+00    0.0                      -11.5387517263
+     4 OT CG       0.26E+00    0.0     0.00000144       -11.5387517265 -9.09E-10
+     - OT LS       0.23E+00    0.0                      -11.5387517265
+     5 OT CG       0.23E+00    0.0     0.00000054       -11.5387517265 -3.02E-11
+     - OT LS       0.16E+00    0.0                      -11.5387517265
+     6 OT CG       0.16E+00    0.0     0.00000007       -11.5387517265 -2.95E-12
+     - OT LS       0.21E+00    0.0                      -11.5387517265
+     7 OT CG       0.21E+00    0.0     0.00000002       -11.5387517265 -6.75E-14
+     - OT LS       0.18E+00    0.0                      -11.5387517265
+     8 OT CG       0.18E+00    0.0     6.9702E-09       -11.5387517265 -7.11E-15
+
+  *** SCF run converged in     8 steps ***
+
+
+  Core Hamiltonian energy:                                    -11.69123249921409
+  Repulsive potential energy:                                   0.05163785251191
+  Electronic energy:                                            0.10134422049463
+  DFTB3 3rd order energy:                                       0.00010156970971
+  Dispersion energy:                                           -0.00060287001430
+  Correction for halogen bonding:                               0.00000000000000
+
+  Total energy:                                               -11.53875172651213
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110764692973435
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         16
+ Number of occupied orbitals:                                                  8
+ Number of molecular orbitals:                                                 8
+
+ Number of orbital functions:                                                 16
+ Number of independent orbital functions:                                     16
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : CG                  : conjugate gradient
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Lattice FFT   : OFF
+  Precond_solver : DEFAULT
+  Line search    : 2PNT                : 2 energies, one gradient
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT CG       0.80E-01    0.0     0.00018383       -11.5387429564 -1.15E+01
+     - OT LS       0.29E+00    0.0                      -11.5387432547
+     2 OT CG       0.29E+00    0.0     0.00001273       -11.5387435828 -6.26E-07
+     - OT LS       0.24E+00    0.0                      -11.5387435852
+     3 OT CG       0.24E+00    0.0     0.00000476       -11.5387435853 -2.53E-09
+     - OT LS       0.18E+00    0.0                      -11.5387435855
+     4 OT CG       0.18E+00    0.0     0.00000111       -11.5387435856 -2.67E-10
+     - OT LS       0.25E+00    0.0                      -11.5387435856
+     5 OT CG       0.25E+00    0.0     0.00000024       -11.5387435856 -1.96E-11
+     - OT LS       0.16E+00    0.0                      -11.5387435856
+     6 OT CG       0.16E+00    0.0     0.00000005       -11.5387435856 -5.72E-13
+     - OT LS       0.22E+00    0.0                      -11.5387435856
+     7 OT CG       0.22E+00    0.0     0.00000002       -11.5387435856 -3.55E-14
+     - OT LS       0.17E+00    0.0                      -11.5387435856
+     8 OT CG       0.17E+00    0.0     0.00000001       -11.5387435856 -1.78E-15
+     - OT LS       0.68E+00    0.0                      -11.5387435856
+     9 OT CG       0.68E+00    0.0     0.00000005       -11.5387435856  1.78E-14
+     - OT LS       0.14E+00    0.0                      -11.5387435856
+    10 OT CG       0.14E+00    0.0     7.7775E-09       -11.5387435856 -1.78E-14
+
+  *** SCF run converged in    10 steps ***
+
+
+  Core Hamiltonian energy:                                    -11.69121039070770
+  Repulsive potential energy:                                   0.05162223594819
+  Electronic energy:                                            0.10134584562617
+  DFTB3 3rd order energy:                                       0.00010157030746
+  Dispersion energy:                                           -0.00060284676601
+  Correction for halogen bonding:                               0.00000000000000
+
+  Total energy:                                               -11.53874358559190
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.109673209588728
+
+ DEBUG| Atom    E(x + 0.0005)    E(x - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    2     -11.11076469     -11.10967321       1.09148338       1.09148311
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         16
+ Number of occupied orbitals:                                                  8
+ Number of molecular orbitals:                                                 8
+
+ Number of orbital functions:                                                 16
+ Number of independent orbital functions:                                     16
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : CG                  : conjugate gradient
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Lattice FFT   : OFF
+  Precond_solver : DEFAULT
+  Line search    : 2PNT                : 2 energies, one gradient
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT CG       0.80E-01    0.0     0.00013739       -11.5387309667 -1.15E+01
+     - OT LS       0.28E+00    0.0                      -11.5387311322
+     2 OT CG       0.28E+00    0.0     0.00001135       -11.5387313034 -3.37E-07
+     - OT LS       0.19E+00    0.0                      -11.5387313046
+     3 OT CG       0.19E+00    0.0     0.00000418       -11.5387313050 -1.55E-09
+     - OT LS       0.21E+00    0.0                      -11.5387313052
+     4 OT CG       0.21E+00    0.0     0.00000083       -11.5387313052 -2.32E-10
+     - OT LS       0.22E+00    0.0                      -11.5387313052
+     5 OT CG       0.22E+00    0.0     0.00000034       -11.5387313052 -9.40E-12
+     - OT LS       0.18E+00    0.0                      -11.5387313052
+     6 OT CG       0.18E+00    0.0     0.00000005       -11.5387313052 -1.29E-12
+     - OT LS       0.25E+00    0.0                      -11.5387313052
+     7 OT CG       0.25E+00    0.0     0.00000001       -11.5387313052 -4.26E-14
+     - OT LS       0.20E+00    0.0                      -11.5387313052
+     8 OT CG       0.20E+00    0.0     4.7128E-09       -11.5387313052  0.00E+00
+
+  *** SCF run converged in     8 steps ***
+
+
+  Core Hamiltonian energy:                                    -11.69117671066778
+  Repulsive potential energy:                                   0.05159963987660
+  Electronic energy:                                            0.10134706118440
+  DFTB3 3rd order energy:                                       0.00010156071035
+  Dispersion energy:                                           -0.00060285630780
+  Correction for halogen bonding:                               0.00000000000000
+
+  Total energy:                                               -11.53873130520424
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.109488146576352
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         16
+ Number of occupied orbitals:                                                  8
+ Number of molecular orbitals:                                                 8
+
+ Number of orbital functions:                                                 16
+ Number of independent orbital functions:                                     16
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : CG                  : conjugate gradient
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Lattice FFT   : OFF
+  Precond_solver : DEFAULT
+  Line search    : 2PNT                : 2 energies, one gradient
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT CG       0.80E-01    0.0     0.00013471       -11.5387636254 -1.15E+01
+     - OT LS       0.27E+00    0.0                      -11.5387637832
+     2 OT CG       0.27E+00    0.0     0.00002515       -11.5387639333 -3.08E-07
+     - OT LS       0.14E+00    0.0                      -11.5387639350
+     3 OT CG       0.14E+00    0.0     0.00000252       -11.5387639391 -5.85E-09
+     - OT LS       0.25E+00    0.0                      -11.5387639392
+     4 OT CG       0.25E+00    0.0     0.00000075       -11.5387639392 -1.02E-10
+     - OT LS       0.15E+00    0.0                      -11.5387639392
+     5 OT CG       0.15E+00    0.0     0.00000018       -11.5387639392 -5.47E-12
+     - OT LS       0.25E+00    0.0                      -11.5387639392
+     6 OT CG       0.25E+00    0.0     0.00000003       -11.5387639392 -4.87E-13
+     - OT LS       0.21E+00    0.0                      -11.5387639392
+     7 OT CG       0.21E+00    0.0     7.5398E-09       -11.5387639392 -1.42E-14
+
+  *** SCF run converged in     7 steps ***
+
+
+  Core Hamiltonian energy:                                    -11.69126617625043
+  Repulsive potential energy:                                   0.05166052045550
+  Electronic energy:                                            0.10134299775770
+  DFTB3 3rd order energy:                                       0.00010157930613
+  Dispersion energy:                                           -0.00060286047739
+  Correction for halogen bonding:                               0.00000000000000
+
+  Total energy:                                               -11.53876393920849
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110948180926812
+
+ DEBUG| Atom    E(y + 0.0005)    E(y - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    2     -11.10948815     -11.11094818      -1.46003435      -1.46003421
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         16
+ Number of occupied orbitals:                                                  8
+ Number of molecular orbitals:                                                 8
+
+ Number of orbital functions:                                                 16
+ Number of independent orbital functions:                                     16
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : CG                  : conjugate gradient
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Lattice FFT   : OFF
+  Precond_solver : DEFAULT
+  Line search    : 2PNT                : 2 energies, one gradient
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT CG       0.80E-01    0.0     0.00014338       -11.5387473238 -1.15E+01
+     - OT LS       0.25E+00    0.0                      -11.5387475004
+     2 OT CG       0.25E+00    0.0     0.00003516       -11.5387476512 -3.27E-07
+     - OT LS       0.15E+00    0.0                      -11.5387476582
+     3 OT CG       0.15E+00    0.0     0.00000392       -11.5387476632 -1.20E-08
+     - OT LS       0.24E+00    0.0                      -11.5387476634
+     4 OT CG       0.24E+00    0.0     0.00000081       -11.5387476634 -2.38E-10
+     - OT LS       0.15E+00    0.0                      -11.5387476634
+     5 OT CG       0.15E+00    0.0     0.00000021       -11.5387476634 -6.21E-12
+     - OT LS       0.25E+00    0.0                      -11.5387476634
+     6 OT CG       0.25E+00    0.0     0.00000004       -11.5387476634 -7.19E-13
+     - OT LS       0.19E+00    0.0                      -11.5387476634
+     7 OT CG       0.19E+00    0.0     8.5315E-09       -11.5387476634 -2.13E-14
+
+  *** SCF run converged in     7 steps ***
+
+
+  Core Hamiltonian energy:                                    -11.69122144733605
+  Repulsive potential energy:                                   0.05163004169099
+  Electronic energy:                                            0.10134503061932
+  DFTB3 3rd order energy:                                       0.00010157000486
+  Dispersion energy:                                           -0.00060285838969
+  Correction for halogen bonding:                               0.00000000000000
+
+  Total energy:                                               -11.53874766341056
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110219783063496
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         16
+ Number of occupied orbitals:                                                  8
+ Number of molecular orbitals:                                                 8
+
+ Number of orbital functions:                                                 16
+ Number of independent orbital functions:                                     16
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : CG                  : conjugate gradient
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Lattice FFT   : OFF
+  Precond_solver : DEFAULT
+  Line search    : 2PNT                : 2 energies, one gradient
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT CG       0.80E-01    0.0     0.00014178       -11.5387473151 -1.15E+01
+     - OT LS       0.26E+00    0.0                      -11.5387474895
+     2 OT CG       0.26E+00    0.0     0.00003313       -11.5387476520 -3.37E-07
+     - OT LS       0.15E+00    0.0                      -11.5387476576
+     3 OT CG       0.15E+00    0.0     0.00000569       -11.5387476629 -1.09E-08
+     - OT LS       0.25E+00    0.0                      -11.5387476633
+     4 OT CG       0.25E+00    0.0     0.00000100       -11.5387476634 -5.28E-10
+     - OT LS       0.19E+00    0.0                      -11.5387476634
+     5 OT CG       0.19E+00    0.0     0.00000042       -11.5387476634 -1.20E-11
+     - OT LS       0.21E+00    0.0                      -11.5387476634
+     6 OT CG       0.21E+00    0.0     0.00000007       -11.5387476634 -2.38E-12
+     - OT LS       0.22E+00    0.0                      -11.5387476634
+     7 OT CG       0.22E+00    0.0     0.00000001       -11.5387476634 -5.86E-14
+     - OT LS       0.38E+00    0.0                      -11.5387476634
+     8 OT CG       0.38E+00    0.0     0.00000001       -11.5387476634 -1.78E-15
+     - OT LS       0.26E+00    0.0                      -11.5387476634
+     9 OT CG       0.26E+00    0.0     3.6749E-09       -11.5387476634 -1.78E-15
+
+  *** SCF run converged in     9 steps ***
+
+
+  Core Hamiltonian energy:                                    -11.69122144762103
+  Repulsive potential energy:                                   0.05163004169099
+  Electronic energy:                                            0.10134503090378
+  DFTB3 3rd order energy:                                       0.00010157000555
+  Dispersion energy:                                           -0.00060285838969
+  Correction for halogen bonding:                               0.00000000000000
+
+  Total energy:                                               -11.53874766341040
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110219783063329
+
+ DEBUG| Atom    E(z + 0.0005)    E(z - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    2     -11.11021978     -11.11021978       0.00000000      -0.00000000
+
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    2      x          1.09148338      1.09148311  -0.00000027        0.00
+ DEBUG|    2      y         -1.46003435     -1.46003421   0.00000014        0.00
+ DEBUG|    2      z          0.00000000     -0.00000000  -0.00000000           -
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         16
+ Number of occupied orbitals:                                                  8
+ Number of molecular orbitals:                                                 8
+
+ Number of orbital functions:                                                 16
+ Number of independent orbital functions:                                     16
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : CG                  : conjugate gradient
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Lattice FFT   : OFF
+  Precond_solver : DEFAULT
+  Line search    : 2PNT                : 2 energies, one gradient
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT CG       0.80E-01    0.0     0.00015926       -11.5387338239 -1.15E+01
+     - OT LS       0.29E+00    0.0                      -11.5387340475
+     2 OT CG       0.29E+00    0.0     0.00002295       -11.5387342918 -4.68E-07
+     - OT LS       0.15E+00    0.0                      -11.5387342928
+     3 OT CG       0.15E+00    0.0     0.00000485       -11.5387342969 -5.12E-09
+     - OT LS       0.27E+00    0.0                      -11.5387342972
+     4 OT CG       0.27E+00    0.0     0.00000104       -11.5387342973 -4.03E-10
+     - OT LS       0.19E+00    0.0                      -11.5387342973
+     5 OT CG       0.19E+00    0.0     0.00000042       -11.5387342973 -1.36E-11
+     - OT LS       0.19E+00    0.0                      -11.5387342973
+     6 OT CG       0.19E+00    0.0     0.00000005       -11.5387342973 -2.13E-12
+     - OT LS       0.21E+00    0.0                      -11.5387342973
+     7 OT CG       0.21E+00    0.0     0.00000001       -11.5387342973 -3.55E-14
+     - OT LS       0.19E+00    0.0                      -11.5387342973
+     8 OT CG       0.19E+00    0.0     2.5398E-09       -11.5387342973  0.00E+00
+
+  *** SCF run converged in     8 steps ***
+
+
+  Core Hamiltonian energy:                                    -11.69118181942326
+  Repulsive potential energy:                                   0.05159865995083
+  Electronic energy:                                            0.10135015918337
+  DFTB3 3rd order energy:                                       0.00010156626473
+  Dispersion energy:                                           -0.00060286329712
+  Correction for halogen bonding:                               0.00000000000000
+
+  Total energy:                                               -11.53873429732145
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.109378656094716
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         16
+ Number of occupied orbitals:                                                  8
+ Number of molecular orbitals:                                                 8
+
+ Number of orbital functions:                                                 16
+ Number of independent orbital functions:                                     16
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : CG                  : conjugate gradient
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Lattice FFT   : OFF
+  Precond_solver : DEFAULT
+  Line search    : 2PNT                : 2 energies, one gradient
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT CG       0.80E-01    0.0     0.00014957       -11.5387605368 -1.15E+01
+     - OT LS       0.28E+00    0.0                      -11.5387607329
+     2 OT CG       0.28E+00    0.0     0.00002344       -11.5387609348 -3.98E-07
+     - OT LS       0.16E+00    0.0                      -11.5387609378
+     3 OT CG       0.16E+00    0.0     0.00000647       -11.5387609406 -5.78E-09
+     - OT LS       0.22E+00    0.0                      -11.5387609411
+     4 OT CG       0.22E+00    0.0     0.00000131       -11.5387609412 -5.97E-10
+     - OT LS       0.19E+00    0.0                      -11.5387609412
+     5 OT CG       0.19E+00    0.0     0.00000051       -11.5387609412 -2.08E-11
+     - OT LS       0.21E+00    0.0                      -11.5387609412
+     6 OT CG       0.21E+00    0.0     0.00000010       -11.5387609412 -3.48E-12
+     - OT LS       0.22E+00    0.0                      -11.5387609412
+     7 OT CG       0.22E+00    0.0     0.00000001       -11.5387609412 -1.47E-13
+     - OT LS       0.86E+00    0.0                      -11.5387609412
+     8 OT CG       0.86E+00    0.0     0.00000003       -11.5387609412  1.24E-14
+     - OT LS       0.22E+00    0.0                      -11.5387609412
+     9 OT CG       0.22E+00    0.0     7.7588E-09       -11.5387609412 -1.60E-14
+
+  *** SCF run converged in     9 steps ***
+
+
+  Core Hamiltonian energy:                                    -11.69126107363283
+  Repulsive potential energy:                                   0.05166150545209
+  Electronic energy:                                            0.10133990672570
+  DFTB3 3rd order energy:                                       0.00010157375765
+  Dispersion energy:                                           -0.00060285348856
+  Correction for halogen bonding:                               0.00000000000000
+
+  Total energy:                                               -11.53876094118595
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.111056920718630
+
+ DEBUG| Atom    E(x + 0.0005)    E(x - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    3     -11.10937866     -11.11105692      -1.67826462      -1.67826456
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         16
+ Number of occupied orbitals:                                                  8
+ Number of molecular orbitals:                                                 8
+
+ Number of orbital functions:                                                 16
+ Number of independent orbital functions:                                     16
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : CG                  : conjugate gradient
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Lattice FFT   : OFF
+  Precond_solver : DEFAULT
+  Line search    : 2PNT                : 2 energies, one gradient
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT CG       0.80E-01    0.0     0.00014805       -11.5387465207 -1.15E+01
+     - OT LS       0.25E+00    0.0                      -11.5387467096
+     2 OT CG       0.25E+00    0.0     0.00002545       -11.5387468752 -3.55E-07
+     - OT LS       0.16E+00    0.0                      -11.5387468793
+     3 OT CG       0.16E+00    0.0     0.00000601       -11.5387468817 -6.49E-09
+     - OT LS       0.23E+00    0.0                      -11.5387468822
+     4 OT CG       0.23E+00    0.0     0.00000136       -11.5387468822 -5.29E-10
+     - OT LS       0.17E+00    0.0                      -11.5387468823
+     5 OT CG       0.17E+00    0.0     0.00000041       -11.5387468823 -1.98E-11
+     - OT LS       0.21E+00    0.0                      -11.5387468823
+     6 OT CG       0.21E+00    0.0     0.00000010       -11.5387468823 -2.31E-12
+     - OT LS       0.24E+00    0.0                      -11.5387468823
+     7 OT CG       0.24E+00    0.0     0.00000001       -11.5387468823 -1.51E-13
+     - OT LS       0.15E+00    0.0                      -11.5387468823
+     8 OT CG       0.15E+00    0.0     6.5332E-09       -11.5387468823  0.00E+00
+
+  *** SCF run converged in     8 steps ***
+
+
+  Core Hamiltonian energy:                                    -11.69122044912824
+  Repulsive potential energy:                                   0.05163005037880
+  Electronic energy:                                            0.10134480825580
+  DFTB3 3rd order energy:                                       0.00010156668693
+  Dispersion energy:                                           -0.00060285845627
+  Correction for halogen bonding:                               0.00000000000000
+
+  Total energy:                                               -11.53874688226299
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110566131167815
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         16
+ Number of occupied orbitals:                                                  8
+ Number of molecular orbitals:                                                 8
+
+ Number of orbital functions:                                                 16
+ Number of independent orbital functions:                                     16
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : CG                  : conjugate gradient
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Lattice FFT   : OFF
+  Precond_solver : DEFAULT
+  Line search    : 2PNT                : 2 energies, one gradient
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT CG       0.80E-01    0.0     0.00014635       -11.5387480808 -1.15E+01
+     - OT LS       0.25E+00    0.0                      -11.5387482656
+     2 OT CG       0.25E+00    0.0     0.00002552       -11.5387484291 -3.48E-07
+     - OT LS       0.15E+00    0.0                      -11.5387484321
+     3 OT CG       0.15E+00    0.0     0.00000419       -11.5387484353 -6.18E-09
+     - OT LS       0.22E+00    0.0                      -11.5387484355
+     4 OT CG       0.22E+00    0.0     0.00000101       -11.5387484355 -2.48E-10
+     - OT LS       0.16E+00    0.0                      -11.5387484355
+     5 OT CG       0.16E+00    0.0     0.00000026       -11.5387484355 -1.04E-11
+     - OT LS       0.21E+00    0.0                      -11.5387484355
+     6 OT CG       0.21E+00    0.0     0.00000006       -11.5387484355 -9.06E-13
+     - OT LS       0.23E+00    0.0                      -11.5387484355
+     7 OT CG       0.23E+00    0.0     8.3117E-09       -11.5387484355 -4.80E-14
+
+  *** SCF run converged in     7 steps ***
+
+
+  Core Hamiltonian energy:                                    -11.69122243829448
+  Repulsive potential energy:                                   0.05163003301941
+  Electronic energy:                                            0.10134525473848
+  DFTB3 3rd order energy:                                       0.00010157332352
+  Dispersion energy:                                           -0.00060285832358
+  Correction for halogen bonding:                               0.00000000000000
+
+  Total energy:                                               -11.53874843553666
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.109872521874440
+
+ DEBUG| Atom    E(y + 0.0005)    E(y - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    3     -11.11056613     -11.10987252       0.69360929       0.69360914
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         16
+ Number of occupied orbitals:                                                  8
+ Number of molecular orbitals:                                                 8
+
+ Number of orbital functions:                                                 16
+ Number of independent orbital functions:                                     16
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : CG                  : conjugate gradient
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Lattice FFT   : OFF
+  Precond_solver : DEFAULT
+  Line search    : 2PNT                : 2 energies, one gradient
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT CG       0.80E-01    0.0     0.00013754       -11.5387473387 -1.15E+01
+     - OT LS       0.26E+00    0.0                      -11.5387475032
+     2 OT CG       0.26E+00    0.0     0.00002115       -11.5387476589 -3.20E-07
+     - OT LS       0.14E+00    0.0                      -11.5387476602
+     3 OT CG       0.14E+00    0.0     0.00000270       -11.5387476631 -4.12E-09
+     - OT LS       0.23E+00    0.0                      -11.5387476632
+     4 OT CG       0.23E+00    0.0     0.00000078       -11.5387476632 -1.09E-10
+     - OT LS       0.16E+00    0.0                      -11.5387476632
+     5 OT CG       0.16E+00    0.0     0.00000021       -11.5387476632 -6.25E-12
+     - OT LS       0.21E+00    0.0                      -11.5387476632
+     6 OT CG       0.21E+00    0.0     0.00000004       -11.5387476632 -5.76E-13
+     - OT LS       0.27E+00    0.0                      -11.5387476632
+     7 OT CG       0.27E+00    0.0     9.8680E-09       -11.5387476632 -3.02E-14
+
+  *** SCF run converged in     7 steps ***
+
+
+  Core Hamiltonian energy:                                    -11.69122144592660
+  Repulsive potential energy:                                   0.05163004169078
+  Electronic energy:                                            0.10134502944380
+  DFTB3 3rd order energy:                                       0.00010157000296
+  Dispersion energy:                                           -0.00060285838990
+  Correction for halogen bonding:                               0.00000000000000
+
+  Total energy:                                               -11.53874766317895
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110219782831892
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         16
+ Number of occupied orbitals:                                                  8
+ Number of molecular orbitals:                                                 8
+
+ Number of orbital functions:                                                 16
+ Number of independent orbital functions:                                     16
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : CG                  : conjugate gradient
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Lattice FFT   : OFF
+  Precond_solver : DEFAULT
+  Line search    : 2PNT                : 2 energies, one gradient
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT CG       0.80E-01    0.0     0.00013343       -11.5387473428 -1.15E+01
+     - OT LS       0.28E+00    0.0                      -11.5387474990
+     2 OT CG       0.28E+00    0.0     0.00001510       -11.5387476607 -3.18E-07
+     - OT LS       0.15E+00    0.0                      -11.5387476615
+     3 OT CG       0.15E+00    0.0     0.00000361       -11.5387476630 -2.26E-09
+     - OT LS       0.26E+00    0.0                      -11.5387476631
+     4 OT CG       0.26E+00    0.0     0.00000072       -11.5387476632 -2.12E-10
+     - OT LS       0.18E+00    0.0                      -11.5387476632
+     5 OT CG       0.18E+00    0.0     0.00000027       -11.5387476632 -5.95E-12
+     - OT LS       0.22E+00    0.0                      -11.5387476632
+     6 OT CG       0.22E+00    0.0     0.00000007       -11.5387476632 -9.97E-13
+     - OT LS       0.19E+00    0.0                      -11.5387476632
+     7 OT CG       0.19E+00    0.0     0.00000001       -11.5387476632 -5.68E-14
+     - OT LS       0.77E+00    0.0                      -11.5387476632
+     8 OT CG       0.77E+00    0.0     0.00000003       -11.5387476632  8.88E-15
+     - OT LS       0.21E+00    0.0                      -11.5387476632
+     9 OT CG       0.21E+00    0.0     7.6496E-09       -11.5387476632 -1.42E-14
+
+  *** SCF run converged in     9 steps ***
+
+
+  Core Hamiltonian energy:                                    -11.69122144478125
+  Repulsive potential energy:                                   0.05163004169078
+  Electronic energy:                                            0.10134502830114
+  DFTB3 3rd order energy:                                       0.00010157000056
+  Dispersion energy:                                           -0.00060285838990
+  Correction for halogen bonding:                               0.00000000000000
+
+  Total energy:                                               -11.53874766317868
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110219782831612
+
+ DEBUG| Atom    E(z + 0.0005)    E(z - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    3     -11.11021978     -11.11021978       0.00000000      -0.00000000
+
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    3      x         -1.67826462     -1.67826456   0.00000006        0.00
+ DEBUG|    3      y          0.69360929      0.69360914  -0.00000015        0.00
+ DEBUG|    3      z          0.00000000     -0.00000000  -0.00000000           -
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         16
+ Number of occupied orbitals:                                                  8
+ Number of molecular orbitals:                                                 8
+
+ Number of orbital functions:                                                 16
+ Number of independent orbital functions:                                     16
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : CG                  : conjugate gradient
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Lattice FFT   : OFF
+  Precond_solver : DEFAULT
+  Line search    : 2PNT                : 2 energies, one gradient
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT CG       0.80E-01    0.0     0.00015622       -11.5387695560 -1.15E+01
+     - OT LS       0.29E+00    0.0                      -11.5387697712
+     2 OT CG       0.29E+00    0.0     0.00001722       -11.5387700061 -4.50E-07
+     - OT LS       0.14E+00    0.0                      -11.5387700061
+     3 OT CG       0.14E+00    0.0     0.00000443       -11.5387700088 -2.73E-09
+     - OT LS       0.25E+00    0.0                      -11.5387700091
+     4 OT CG       0.25E+00    0.0     0.00000104       -11.5387700092 -3.14E-10
+     - OT LS       0.21E+00    0.0                      -11.5387700092
+     5 OT CG       0.21E+00    0.0     0.00000035       -11.5387700092 -1.43E-11
+     - OT LS       0.21E+00    0.0                      -11.5387700092
+     6 OT CG       0.21E+00    0.0     0.00000008       -11.5387700092 -1.63E-12
+     - OT LS       0.20E+00    0.0                      -11.5387700092
+     7 OT CG       0.20E+00    0.0     0.00000002       -11.5387700092 -7.28E-14
+     - OT LS       0.79E+00    0.0                      -11.5387700092
+     8 OT CG       0.79E+00    0.0     0.00000004       -11.5387700092  1.95E-14
+     - OT LS       0.21E+00    0.0                      -11.5387700092
+     9 OT CG       0.21E+00    0.0     0.00000001       -11.5387700092 -2.66E-14
+     - OT LS       0.13E+00    0.0                      -11.5387700092
+    10 OT CG       0.13E+00    0.0     5.7946E-09       -11.5387700092  0.00E+00
+
+  *** SCF run converged in    10 steps ***
+
+
+  Core Hamiltonian energy:                                    -11.69127728587581
+  Repulsive potential energy:                                   0.05166858631106
+  Electronic energy:                                            0.10133995865760
+  DFTB3 3rd order energy:                                       0.00010157996165
+  Dispersion energy:                                           -0.00060284823034
+  Correction for halogen bonding:                               0.00000000000000
+
+  Total energy:                                               -11.53877000917583
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.109546218017005
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         16
+ Number of occupied orbitals:                                                  8
+ Number of molecular orbitals:                                                 8
+
+ Number of orbital functions:                                                 16
+ Number of independent orbital functions:                                     16
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : CG                  : conjugate gradient
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Lattice FFT   : OFF
+  Precond_solver : DEFAULT
+  Line search    : 2PNT                : 2 energies, one gradient
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT CG       0.80E-01    0.0     0.00017227       -11.5387247242 -1.15E+01
+     - OT LS       0.26E+00    0.0                      -11.5387249809
+     2 OT CG       0.26E+00    0.0     0.00004558       -11.5387252133 -4.89E-07
+     - OT LS       0.14E+00    0.0                      -11.5387252189
+     3 OT CG       0.14E+00    0.0     0.00000776       -11.5387252319 -1.86E-08
+     - OT LS       0.25E+00    0.0                      -11.5387252327
+     4 OT CG       0.25E+00    0.0     0.00000118       -11.5387252329 -9.67E-10
+     - OT LS       0.24E+00    0.0                      -11.5387252329
+     5 OT CG       0.24E+00    0.0     0.00000031       -11.5387252329 -2.16E-11
+     - OT LS       0.25E+00    0.0                      -11.5387252329
+     6 OT CG       0.25E+00    0.0     0.00000007       -11.5387252329 -1.50E-12
+     - OT LS       0.23E+00    0.0                      -11.5387252329
+     7 OT CG       0.23E+00    0.0     0.00000001       -11.5387252329 -6.93E-14
+     - OT LS       0.33E+00    0.0                      -11.5387252329
+     8 OT CG       0.33E+00    0.0     7.6680E-09       -11.5387252329 -1.78E-15
+
+  *** SCF run converged in     8 steps ***
+
+
+  Core Hamiltonian energy:                                    -11.69116557874212
+  Repulsive potential energy:                                   0.05159155040620
+  Electronic energy:                                            0.10135010391812
+  DFTB3 3rd order energy:                                       0.00010156005731
+  Dispersion energy:                                           -0.00060286855243
+  Correction for halogen bonding:                               0.00000000000000
+
+  Total energy:                                               -11.53872523291292
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110891766044434
+
+ DEBUG| Atom    E(x + 0.0005)    E(x - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    4     -11.10954622     -11.11089177      -1.34554803      -1.34554855
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         16
+ Number of occupied orbitals:                                                  8
+ Number of molecular orbitals:                                                 8
+
+ Number of orbital functions:                                                 16
+ Number of independent orbital functions:                                     16
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : CG                  : conjugate gradient
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Lattice FFT   : OFF
+  Precond_solver : DEFAULT
+  Line search    : 2PNT                : 2 energies, one gradient
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT CG       0.80E-01    0.0     0.00020489       -11.5387476706 -1.15E+01
+     - OT LS       0.23E+00    0.0                      -11.5387480268
+     2 OT CG       0.23E+00    0.0     0.00005978       -11.5387482979 -6.27E-07
+     - OT LS       0.14E+00    0.0                      -11.5387483163
+     3 OT CG       0.14E+00    0.0     0.00000690       -11.5387483302 -3.22E-08
+     - OT LS       0.25E+00    0.0                      -11.5387483308
+     4 OT CG       0.25E+00    0.0     0.00000117       -11.5387483309 -7.58E-10
+     - OT LS       0.23E+00    0.0                      -11.5387483310
+     5 OT CG       0.23E+00    0.0     0.00000025       -11.5387483310 -2.03E-11
+     - OT LS       0.22E+00    0.0                      -11.5387483310
+     6 OT CG       0.22E+00    0.0     0.00000007       -11.5387483310 -8.99E-13
+     - OT LS       0.20E+00    0.0                      -11.5387483310
+     7 OT CG       0.20E+00    0.0     0.00000002       -11.5387483310 -7.28E-14
+     - OT LS       0.25E+00    0.0                      -11.5387483310
+     8 OT CG       0.25E+00    0.0     5.3393E-09       -11.5387483310 -5.33E-15
+
+  *** SCF run converged in     8 steps ***
+
+
+  Core Hamiltonian energy:                                    -11.69122205964046
+  Repulsive potential energy:                                   0.05163003753599
+  Electronic energy:                                            0.10134498002145
+  DFTB3 3rd order energy:                                       0.00010157092088
+  Dispersion energy:                                           -0.00060285979155
+  Correction for halogen bonding:                               0.00000000000000
+
+  Total energy:                                               -11.53874833095369
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110220698074963
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         16
+ Number of occupied orbitals:                                                  8
+ Number of molecular orbitals:                                                 8
+
+ Number of orbital functions:                                                 16
+ Number of independent orbital functions:                                     16
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : CG                  : conjugate gradient
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Lattice FFT   : OFF
+  Precond_solver : DEFAULT
+  Line search    : 2PNT                : 2 energies, one gradient
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT CG       0.80E-01    0.0     0.00020941       -11.5387462746 -1.15E+01
+     - OT LS       0.25E+00    0.0                      -11.5387466504
+     2 OT CG       0.25E+00    0.0     0.00005555       -11.5387469632 -6.89E-07
+     - OT LS       0.14E+00    0.0                      -11.5387469739
+     3 OT CG       0.14E+00    0.0     0.00000691       -11.5387469905 -2.72E-08
+     - OT LS       0.25E+00    0.0                      -11.5387469911
+     4 OT CG       0.25E+00    0.0     0.00000112       -11.5387469912 -7.53E-10
+     - OT LS       0.22E+00    0.0                      -11.5387469912
+     5 OT CG       0.22E+00    0.0     0.00000025       -11.5387469912 -1.79E-11
+     - OT LS       0.20E+00    0.0                      -11.5387469912
+     6 OT CG       0.20E+00    0.0     0.00000006       -11.5387469912 -7.67E-13
+     - OT LS       0.17E+00    0.0                      -11.5387469912
+     7 OT CG       0.17E+00    0.0     0.00000001       -11.5387469912 -4.44E-14
+     - OT LS       0.16E+00    0.0                      -11.5387469912
+     8 OT CG       0.16E+00    0.0     4.9979E-09       -11.5387469912 -7.11E-15
+
+  *** SCF run converged in     8 steps ***
+
+
+  Core Hamiltonian energy:                                    -11.69122082023150
+  Repulsive potential energy:                                   0.05163003753599
+  Electronic energy:                                            0.10134507937894
+  DFTB3 3rd order energy:                                       0.00010156907941
+  Dispersion energy:                                           -0.00060285698826
+  Correction for halogen bonding:                               0.00000000000000
+
+  Total energy:                                               -11.53874699122542
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110219358346686
+
+ DEBUG| Atom    E(y + 0.0005)    E(y - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    4     -11.11022070     -11.11021936       0.00133973       0.00133973
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         16
+ Number of occupied orbitals:                                                  8
+ Number of molecular orbitals:                                                 8
+
+ Number of orbital functions:                                                 16
+ Number of independent orbital functions:                                     16
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : CG                  : conjugate gradient
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Lattice FFT   : OFF
+  Precond_solver : DEFAULT
+  Line search    : 2PNT                : 2 energies, one gradient
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT CG       0.80E-01    0.0     0.00022654       -11.5387467096 -1.15E+01
+     - OT LS       0.27E+00    0.0                      -11.5387471571
+     2 OT CG       0.27E+00    0.0     0.00003346       -11.5387475947 -8.85E-07
+     - OT LS       0.14E+00    0.0                      -11.5387475949
+     3 OT CG       0.14E+00    0.0     0.00000622       -11.5387476044 -9.70E-09
+     - OT LS       0.25E+00    0.0                      -11.5387476049
+     4 OT CG       0.25E+00    0.0     0.00000105       -11.5387476050 -6.22E-10
+     - OT LS       0.22E+00    0.0                      -11.5387476050
+     5 OT CG       0.22E+00    0.0     0.00000025       -11.5387476050 -1.55E-11
+     - OT LS       0.18E+00    0.0                      -11.5387476050
+     6 OT CG       0.18E+00    0.0     0.00000005       -11.5387476050 -6.77E-13
+     - OT LS       0.23E+00    0.0                      -11.5387476050
+     7 OT CG       0.23E+00    0.0     0.00000001       -11.5387476050 -3.20E-14
+     - OT LS       0.46E+00    0.0                      -11.5387476050
+     8 OT CG       0.46E+00    0.0     0.00000002       -11.5387476050  5.33E-15
+     - OT LS       0.24E+00    0.0                      -11.5387476050
+     9 OT CG       0.24E+00    0.0     0.00000002       -11.5387476050  0.00E+00
+     - OT LS       0.95E+00    0.0                      -11.5387476050
+    10 OT CG       0.95E+00    0.0     0.00000005       -11.5387476050  2.66E-14
+     - OT LS       0.20E+00    0.0                      -11.5387476050
+    11 OT CG       0.20E+00    0.0     0.00000001       -11.5387476050 -2.84E-14
+     - OT LS       0.28E+00    0.0                      -11.5387476050
+    12 OT CG       0.28E+00    0.0     8.5190E-09       -11.5387476050  0.00E+00
+
+  *** SCF run converged in    12 steps ***
+
+
+  Core Hamiltonian energy:                                    -11.69122144211725
+  Repulsive potential energy:                                   0.05163008870216
+  Electronic energy:                                            0.10134503678087
+  DFTB3 3rd order energy:                                       0.00010157001684
+  Dispersion energy:                                           -0.00060285839403
+  Correction for halogen bonding:                               0.00000000000000
+
+  Total energy:                                               -11.53874760501141
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110218318267764
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         16
+ Number of occupied orbitals:                                                  8
+ Number of molecular orbitals:                                                 8
+
+ Number of orbital functions:                                                 16
+ Number of independent orbital functions:                                     16
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : CG                  : conjugate gradient
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Lattice FFT   : OFF
+  Precond_solver : DEFAULT
+  Line search    : 2PNT                : 2 energies, one gradient
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT CG       0.80E-01    0.0     0.00020318       -11.5387469006 -1.15E+01
+     - OT LS       0.26E+00    0.0                      -11.5387472594
+     2 OT CG       0.26E+00    0.0     0.00002021       -11.5387475992 -6.99E-07
+     - OT LS       0.21E+00    0.0                      -11.5387476041
+     3 OT CG       0.21E+00    0.0     0.00000668       -11.5387476046 -5.39E-09
+     - OT LS       0.15E+00    0.0                      -11.5387476049
+     4 OT CG       0.15E+00    0.0     0.00000097       -11.5387476050 -4.42E-10
+     - OT LS       0.27E+00    0.0                      -11.5387476050
+     5 OT CG       0.27E+00    0.0     0.00000020       -11.5387476050 -1.61E-11
+     - OT LS       0.16E+00    0.0                      -11.5387476050
+     6 OT CG       0.16E+00    0.0     0.00000003       -11.5387476050 -4.10E-13
+     - OT LS       0.41E+00    0.0                      -11.5387476050
+     7 OT CG       0.41E+00    0.0     0.00000004       -11.5387476050  3.55E-15
+     - OT LS       0.17E+00    0.0                      -11.5387476050
+     8 OT CG       0.17E+00    0.0     6.7238E-09       -11.5387476050 -1.78E-14
+
+  *** SCF run converged in     8 steps ***
+
+
+  Core Hamiltonian energy:                                    -11.69122143922565
+  Repulsive potential energy:                                   0.05163008870216
+  Electronic energy:                                            0.10134503389335
+  DFTB3 3rd order energy:                                       0.00010157001237
+  Dispersion energy:                                           -0.00060285839403
+  Correction for halogen bonding:                               0.00000000000000
+
+  Total energy:                                               -11.53874760501180
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110218318268151
+
+ DEBUG| Atom    E(z + 0.0005)    E(z - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    4     -11.11021832     -11.11021832      -0.00000000       0.00000000
+
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    4      x         -1.34554803     -1.34554855  -0.00000053       -0.00
+ DEBUG|    4      y          0.00133973      0.00133973   0.00000000       -0.00
+ DEBUG|    4      z         -0.00000000      0.00000000   0.00000000           -
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         16
+ Number of occupied orbitals:                                                  8
+ Number of molecular orbitals:                                                 8
+
+ Number of orbital functions:                                                 16
+ Number of independent orbital functions:                                     16
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : CG                  : conjugate gradient
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Lattice FFT   : OFF
+  Precond_solver : DEFAULT
+  Line search    : 2PNT                : 2 energies, one gradient
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT CG       0.80E-01    0.0     0.00018140       -11.5387362131 -1.15E+01
+     - OT LS       0.24E+00    0.0                      -11.5387364943
+     2 OT CG       0.24E+00    0.0     0.00001560       -11.5387367222 -5.09E-07
+     - OT LS       0.25E+00    0.0                      -11.5387367260
+     3 OT CG       0.25E+00    0.0     0.00000335       -11.5387367261 -3.86E-09
+     - OT LS       0.14E+00    0.0                      -11.5387367261
+     4 OT CG       0.14E+00    0.0     0.00000061       -11.5387367261 -9.98E-11
+     - OT LS       0.26E+00    0.0                      -11.5387367262
+     5 OT CG       0.26E+00    0.0     0.00000010       -11.5387367262 -6.27E-12
+     - OT LS       0.20E+00    0.0                      -11.5387367262
+     6 OT CG       0.20E+00    0.0     0.00000002       -11.5387367262 -1.21E-13
+     - OT LS       0.28E+00    0.0                      -11.5387367262
+     7 OT CG       0.28E+00    0.0     0.00000001       -11.5387367262 -7.11E-15
+     - OT LS       0.56E+00    0.0                      -11.5387367262
+     8 OT CG       0.56E+00    0.0     0.00000002       -11.5387367262  1.24E-14
+     - OT LS       0.26E+00    0.0                      -11.5387367262
+     9 OT CG       0.26E+00    0.0     5.9837E-09       -11.5387367262 -1.07E-14
+
+  *** SCF run converged in     9 steps ***
+
+
+  Core Hamiltonian energy:                                    -11.69119329482262
+  Repulsive potential energy:                                   0.05161079660061
+  Electronic energy:                                            0.10134705655035
+  DFTB3 3rd order energy:                                       0.00010156388826
+  Dispersion energy:                                           -0.00060284837287
+  Correction for halogen bonding:                               0.00000000000000
+
+  Total energy:                                               -11.53873672615626
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110556180396594
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         16
+ Number of occupied orbitals:                                                  8
+ Number of molecular orbitals:                                                 8
+
+ Number of orbital functions:                                                 16
+ Number of independent orbital functions:                                     16
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : CG                  : conjugate gradient
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Lattice FFT   : OFF
+  Precond_solver : DEFAULT
+  Line search    : 2PNT                : 2 energies, one gradient
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT CG       0.80E-01    0.0     0.00016400       -11.5387581466 -1.15E+01
+     - OT LS       0.24E+00    0.0                      -11.5387583762
+     2 OT CG       0.24E+00    0.0     0.00002111       -11.5387585603 -4.14E-07
+     - OT LS       0.15E+00    0.0                      -11.5387585627
+     3 OT CG       0.15E+00    0.0     0.00000533       -11.5387585645 -4.16E-09
+     - OT LS       0.21E+00    0.0                      -11.5387585648
+     4 OT CG       0.21E+00    0.0     0.00000037       -11.5387585648 -3.87E-10
+     - OT LS       0.24E+00    0.0                      -11.5387585648
+     5 OT CG       0.24E+00    0.0     0.00000012       -11.5387585648 -2.07E-12
+     - OT LS       0.17E+00    0.0                      -11.5387585648
+     6 OT CG       0.17E+00    0.0     0.00000002       -11.5387585648 -1.47E-13
+     - OT LS       0.69E+00    0.0                      -11.5387585648
+     7 OT CG       0.69E+00    0.0     0.00000004       -11.5387585648  1.24E-14
+     - OT LS       0.20E+00    0.0                      -11.5387585648
+     8 OT CG       0.20E+00    0.0     0.00000001       -11.5387585648 -2.31E-14
+     - OT LS       0.16E+00    0.0                      -11.5387585648
+     9 OT CG       0.16E+00    0.0     3.7277E-09       -11.5387585648  1.78E-15
+
+  *** SCF run converged in     9 steps ***
+
+
+  Core Hamiltonian energy:                                    -11.69124959359310
+  Repulsive potential energy:                                   0.05164931759912
+  Electronic energy:                                            0.10134300343145
+  DFTB3 3rd order energy:                                       0.00010157612402
+  Dispersion energy:                                           -0.00060286840904
+  Correction for halogen bonding:                               0.00000000000000
+
+  Total energy:                                               -11.53875856484755
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.109882856942720
+
+ DEBUG| Atom    E(x + 0.0005)    E(x - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    5     -11.11055618     -11.10988286       0.67332345       0.67332372
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         16
+ Number of occupied orbitals:                                                  8
+ Number of molecular orbitals:                                                 8
+
+ Number of orbital functions:                                                 16
+ Number of independent orbital functions:                                     16
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : CG                  : conjugate gradient
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Lattice FFT   : OFF
+  Precond_solver : DEFAULT
+  Line search    : 2PNT                : 2 energies, one gradient
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT CG       0.80E-01    0.0     0.00015326       -11.5387471084 -1.15E+01
+     - OT LS       0.24E+00    0.0                      -11.5387473095
+     2 OT CG       0.24E+00    0.0     0.00003162       -11.5387474754 -3.67E-07
+     - OT LS       0.13E+00    0.0                      -11.5387474780
+     3 OT CG       0.13E+00    0.0     0.00000350       -11.5387474839 -8.53E-09
+     - OT LS       0.24E+00    0.0                      -11.5387474841
+     4 OT CG       0.24E+00    0.0     0.00000045       -11.5387474841 -1.85E-10
+     - OT LS       0.20E+00    0.0                      -11.5387474841
+     5 OT CG       0.20E+00    0.0     0.00000015       -11.5387474841 -2.59E-12
+     - OT LS       0.19E+00    0.0                      -11.5387474841
+     6 OT CG       0.19E+00    0.0     0.00000003       -11.5387474841 -2.59E-13
+     - OT LS       0.33E+00    0.0                      -11.5387474841
+     7 OT CG       0.33E+00    0.0     0.00000001       -11.5387474841 -1.42E-14
+     - OT LS       0.65E+00    0.0                      -11.5387474841
+     8 OT CG       0.65E+00    0.0     0.00000002       -11.5387474841  1.24E-14
+     - OT LS       0.31E+00    0.0                      -11.5387474841
+     9 OT CG       0.31E+00    0.0     6.5908E-09       -11.5387474841 -1.07E-14
+
+  *** SCF run converged in     9 steps ***
+
+
+  Core Hamiltonian energy:                                    -11.69122127560884
+  Repulsive potential energy:                                   0.05163004169099
+  Electronic energy:                                            0.10134503941066
+  DFTB3 3rd order energy:                                       0.00010156972492
+  Dispersion energy:                                           -0.00060285932954
+  Correction for halogen bonding:                               0.00000000000000
+
+  Total energy:                                               -11.53874748411181
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110219855347026
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         16
+ Number of occupied orbitals:                                                  8
+ Number of molecular orbitals:                                                 8
+
+ Number of orbital functions:                                                 16
+ Number of independent orbital functions:                                     16
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : CG                  : conjugate gradient
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Lattice FFT   : OFF
+  Precond_solver : DEFAULT
+  Line search    : 2PNT                : 2 energies, one gradient
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT CG       0.80E-01    0.0     0.00014758       -11.5387474791 -1.15E+01
+     - OT LS       0.26E+00    0.0                      -11.5387476672
+     2 OT CG       0.26E+00    0.0     0.00002940       -11.5387478351 -3.56E-07
+     - OT LS       0.13E+00    0.0                      -11.5387478365
+     3 OT CG       0.13E+00    0.0     0.00000407       -11.5387478426 -7.41E-09
+     - OT LS       0.25E+00    0.0                      -11.5387478428
+     4 OT CG       0.25E+00    0.0     0.00000057       -11.5387478428 -2.65E-10
+     - OT LS       0.20E+00    0.0                      -11.5387478428
+     5 OT CG       0.20E+00    0.0     0.00000017       -11.5387478428 -4.09E-12
+     - OT LS       0.19E+00    0.0                      -11.5387478428
+     6 OT CG       0.19E+00    0.0     0.00000003       -11.5387478428 -3.61E-13
+     - OT LS       0.19E+00    0.0                      -11.5387478428
+     7 OT CG       0.19E+00    0.0     8.0790E-09       -11.5387478428 -1.60E-14
+
+  *** SCF run converged in     7 steps ***
+
+
+  Core Hamiltonian energy:                                    -11.69122161616503
+  Repulsive potential energy:                                   0.05163004169099
+  Electronic energy:                                            0.10134501882024
+  DFTB3 3rd order energy:                                       0.00010157027980
+  Dispersion energy:                                           -0.00060285744990
+  Correction for halogen bonding:                               0.00000000000000
+
+  Total energy:                                               -11.53874784282390
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110220214059110
+
+ DEBUG| Atom    E(y + 0.0005)    E(y - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    5     -11.11021986     -11.11022021      -0.00035871      -0.00035871
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         16
+ Number of occupied orbitals:                                                  8
+ Number of molecular orbitals:                                                 8
+
+ Number of orbital functions:                                                 16
+ Number of independent orbital functions:                                     16
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : CG                  : conjugate gradient
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Lattice FFT   : OFF
+  Precond_solver : DEFAULT
+  Line search    : 2PNT                : 2 energies, one gradient
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT CG       0.80E-01    0.0     0.00016163       -11.5387348008 -1.15E+01
+     - OT LS       0.27E+00    0.0                      -11.5387350289
+     2 OT CG       0.27E+00    0.0     0.00002011       -11.5387352547 -4.54E-07
+     - OT LS       0.14E+00    0.0                      -11.5387352547
+     3 OT CG       0.14E+00    0.0     0.00000384       -11.5387352582 -3.51E-09
+     - OT LS       0.24E+00    0.0                      -11.5387352584
+     4 OT CG       0.24E+00    0.0     0.00000059       -11.5387352584 -2.26E-10
+     - OT LS       0.23E+00    0.0                      -11.5387352585
+     5 OT CG       0.23E+00    0.0     0.00000017       -11.5387352585 -4.97E-12
+     - OT LS       0.17E+00    0.0                      -11.5387352585
+     6 OT CG       0.17E+00    0.0     0.00000003       -11.5387352585 -3.29E-13
+     - OT LS       0.25E+00    0.0                      -11.5387352585
+     7 OT CG       0.25E+00    0.0     7.4162E-09       -11.5387352585 -1.24E-14
+
+  *** SCF run converged in     7 steps ***
+
+
+  Core Hamiltonian energy:                                    -11.69118690515687
+  Repulsive potential energy:                                   0.05160523560673
+  Electronic energy:                                            0.10134770134343
+  DFTB3 3rd order energy:                                       0.00010156661025
+  Dispersion energy:                                           -0.00060285685567
+  Correction for halogen bonding:                               0.00000000000000
+
+  Total energy:                                               -11.53873525845213
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.111598201696982
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         16
+ Number of occupied orbitals:                                                  8
+ Number of molecular orbitals:                                                 8
+
+ Number of orbital functions:                                                 16
+ Number of independent orbital functions:                                     16
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : CG                  : conjugate gradient
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Lattice FFT   : OFF
+  Precond_solver : DEFAULT
+  Line search    : 2PNT                : 2 energies, one gradient
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT CG       0.80E-01    0.0     0.00013949       -11.5387596731 -1.15E+01
+     - OT LS       0.26E+00    0.0                      -11.5387598423
+     2 OT CG       0.26E+00    0.0     0.00002076       -11.5387600030 -3.30E-07
+     - OT LS       0.15E+00    0.0                      -11.5387600045
+     3 OT CG       0.15E+00    0.0     0.00000525       -11.5387600071 -4.05E-09
+     - OT LS       0.21E+00    0.0                      -11.5387600074
+     4 OT CG       0.21E+00    0.0     0.00000055       -11.5387600074 -3.67E-10
+     - OT LS       0.25E+00    0.0                      -11.5387600074
+     5 OT CG       0.25E+00    0.0     0.00000017       -11.5387600074 -4.87E-12
+     - OT LS       0.17E+00    0.0                      -11.5387600074
+     6 OT CG       0.17E+00    0.0     0.00000003       -11.5387600074 -3.07E-13
+     - OT LS       0.16E+00    0.0                      -11.5387600074
+     7 OT CG       0.16E+00    0.0     5.5092E-09       -11.5387600074 -8.88E-15
+
+  *** SCF run converged in     7 steps ***
+
+
+  Core Hamiltonian energy:                                    -11.69125597853231
+  Repulsive potential energy:                                   0.05165489898571
+  Electronic energy:                                            0.10134235863522
+  DFTB3 3rd order energy:                                       0.00010157340107
+  Dispersion energy:                                           -0.00060285992778
+  Correction for halogen bonding:                               0.00000000000000
+
+  Total energy:                                               -11.53876000743810
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.108837494570921
+
+ DEBUG| Atom    E(z + 0.0005)    E(z - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    5     -11.11159820     -11.10883749       2.76070713       2.76070731
+
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    5      x          0.67332345      0.67332372   0.00000026       -0.00
+ DEBUG|    5      y         -0.00035871     -0.00035871  -0.00000000       -0.00
+ DEBUG|    5      z          2.76070713      2.76070731   0.00000018       -0.00
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         16
+ Number of occupied orbitals:                                                  8
+ Number of molecular orbitals:                                                 8
+
+ Number of orbital functions:                                                 16
+ Number of independent orbital functions:                                     16
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : CG                  : conjugate gradient
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Lattice FFT   : OFF
+  Precond_solver : DEFAULT
+  Line search    : 2PNT                : 2 energies, one gradient
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT CG       0.80E-01    0.0     0.00011315       -11.5387365276 -1.15E+01
+     - OT LS       0.24E+00    0.0                      -11.5387366364
+     2 OT CG       0.24E+00    0.0     0.00002431       -11.5387367203 -1.93E-07
+     - OT LS       0.14E+00    0.0                      -11.5387367235
+     3 OT CG       0.14E+00    0.0     0.00000517       -11.5387367258 -5.42E-09
+     - OT LS       0.23E+00    0.0                      -11.5387367261
+     4 OT CG       0.23E+00    0.0     0.00000046       -11.5387367262 -3.94E-10
+     - OT LS       0.21E+00    0.0                      -11.5387367262
+     5 OT CG       0.21E+00    0.0     0.00000014       -11.5387367262 -2.85E-12
+     - OT LS       0.19E+00    0.0                      -11.5387367262
+     6 OT CG       0.19E+00    0.0     0.00000003       -11.5387367262 -2.50E-13
+     - OT LS       0.39E+00    0.0                      -11.5387367262
+     7 OT CG       0.39E+00    0.0     0.00000003       -11.5387367262 -7.11E-15
+     - OT LS       0.19E+00    0.0                      -11.5387367262
+     8 OT CG       0.19E+00    0.0     5.7083E-09       -11.5387367262 -7.11E-15
+
+  *** SCF run converged in     8 steps ***
+
+
+  Core Hamiltonian energy:                                    -11.69119329968922
+  Repulsive potential energy:                                   0.05161079660061
+  Electronic energy:                                            0.10134706140947
+  DFTB3 3rd order energy:                                       0.00010156389574
+  Dispersion energy:                                           -0.00060284837287
+  Correction for halogen bonding:                               0.00000000000000
+
+  Total energy:                                               -11.53873672615626
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110556180396598
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         16
+ Number of occupied orbitals:                                                  8
+ Number of molecular orbitals:                                                 8
+
+ Number of orbital functions:                                                 16
+ Number of independent orbital functions:                                     16
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : CG                  : conjugate gradient
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Lattice FFT   : OFF
+  Precond_solver : DEFAULT
+  Line search    : 2PNT                : 2 energies, one gradient
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT CG       0.80E-01    0.0     0.00012550       -11.5387583239 -1.15E+01
+     - OT LS       0.23E+00    0.0                      -11.5387584571
+     2 OT CG       0.23E+00    0.0     0.00003210       -11.5387585555 -2.32E-07
+     - OT LS       0.14E+00    0.0                      -11.5387585607
+     3 OT CG       0.14E+00    0.0     0.00000391       -11.5387585646 -9.15E-09
+     - OT LS       0.23E+00    0.0                      -11.5387585648
+     4 OT CG       0.23E+00    0.0     0.00000042       -11.5387585648 -2.24E-10
+     - OT LS       0.19E+00    0.0                      -11.5387585648
+     5 OT CG       0.19E+00    0.0     0.00000013       -11.5387585648 -2.15E-12
+     - OT LS       0.20E+00    0.0                      -11.5387585648
+     6 OT CG       0.20E+00    0.0     0.00000003       -11.5387585648 -2.13E-13
+     - OT LS       0.23E+00    0.0                      -11.5387585648
+     7 OT CG       0.23E+00    0.0     6.8250E-09       -11.5387585648 -1.07E-14
+
+  *** SCF run converged in     7 steps ***
+
+
+  Core Hamiltonian energy:                                    -11.69124959436949
+  Repulsive potential energy:                                   0.05164931759912
+  Electronic energy:                                            0.10134300420683
+  DFTB3 3rd order energy:                                       0.00010157612504
+  Dispersion energy:                                           -0.00060286840904
+  Correction for halogen bonding:                               0.00000000000000
+
+  Total energy:                                               -11.53875856484755
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.109882856942708
+
+ DEBUG| Atom    E(x + 0.0005)    E(x - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    6     -11.11055618     -11.10988286       0.67332345       0.67332372
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         16
+ Number of occupied orbitals:                                                  8
+ Number of molecular orbitals:                                                 8
+
+ Number of orbital functions:                                                 16
+ Number of independent orbital functions:                                     16
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : CG                  : conjugate gradient
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Lattice FFT   : OFF
+  Precond_solver : DEFAULT
+  Line search    : 2PNT                : 2 energies, one gradient
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT CG       0.80E-01    0.0     0.00014741       -11.5387471413 -1.15E+01
+     - OT LS       0.24E+00    0.0                      -11.5387473264
+     2 OT CG       0.24E+00    0.0     0.00003723       -11.5387474719 -3.31E-07
+     - OT LS       0.14E+00    0.0                      -11.5387474772
+     3 OT CG       0.14E+00    0.0     0.00000347       -11.5387474839 -1.21E-08
+     - OT LS       0.23E+00    0.0                      -11.5387474841
+     4 OT CG       0.23E+00    0.0     0.00000052       -11.5387474841 -1.80E-10
+     - OT LS       0.19E+00    0.0                      -11.5387474841
+     5 OT CG       0.19E+00    0.0     0.00000016       -11.5387474841 -3.31E-12
+     - OT LS       0.20E+00    0.0                      -11.5387474841
+     6 OT CG       0.20E+00    0.0     0.00000003       -11.5387474841 -3.18E-13
+     - OT LS       0.31E+00    0.0                      -11.5387474841
+     7 OT CG       0.31E+00    0.0     0.00000001       -11.5387474841 -1.42E-14
+     - OT LS       0.62E+00    0.0                      -11.5387474841
+     8 OT CG       0.62E+00    0.0     0.00000002       -11.5387474841  7.11E-15
+     - OT LS       0.32E+00    0.0                      -11.5387474841
+     9 OT CG       0.32E+00    0.0     7.6834E-09       -11.5387474841 -1.24E-14
+
+  *** SCF run converged in     9 steps ***
+
+
+  Core Hamiltonian energy:                                    -11.69122127909580
+  Repulsive potential energy:                                   0.05163004169099
+  Electronic energy:                                            0.10134504289218
+  DFTB3 3rd order energy:                                       0.00010156973034
+  Dispersion energy:                                           -0.00060285932954
+  Correction for halogen bonding:                               0.00000000000000
+
+  Total energy:                                               -11.53874748411183
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110219855347035
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         16
+ Number of occupied orbitals:                                                  8
+ Number of molecular orbitals:                                                 8
+
+ Number of orbital functions:                                                 16
+ Number of independent orbital functions:                                     16
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : CG                  : conjugate gradient
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Lattice FFT   : OFF
+  Precond_solver : DEFAULT
+  Line search    : 2PNT                : 2 energies, one gradient
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT CG       0.80E-01    0.0     0.00014757       -11.5387474806 -1.15E+01
+     - OT LS       0.25E+00    0.0                      -11.5387476684
+     2 OT CG       0.25E+00    0.0     0.00003116       -11.5387478342 -3.54E-07
+     - OT LS       0.13E+00    0.0                      -11.5387478360
+     3 OT CG       0.13E+00    0.0     0.00000426       -11.5387478425 -8.37E-09
+     - OT LS       0.25E+00    0.0                      -11.5387478428
+     4 OT CG       0.25E+00    0.0     0.00000061       -11.5387478428 -2.86E-10
+     - OT LS       0.20E+00    0.0                      -11.5387478428
+     5 OT CG       0.20E+00    0.0     0.00000018       -11.5387478428 -4.70E-12
+     - OT LS       0.19E+00    0.0                      -11.5387478428
+     6 OT CG       0.19E+00    0.0     0.00000004       -11.5387478428 -4.01E-13
+     - OT LS       0.23E+00    0.0                      -11.5387478428
+     7 OT CG       0.23E+00    0.0     8.0213E-09       -11.5387478428 -1.78E-14
+
+  *** SCF run converged in     7 steps ***
+
+
+  Core Hamiltonian energy:                                    -11.69122161805030
+  Repulsive potential energy:                                   0.05163004169099
+  Electronic energy:                                            0.10134502070262
+  DFTB3 3rd order energy:                                       0.00010157028269
+  Dispersion energy:                                           -0.00060285744990
+  Correction for halogen bonding:                               0.00000000000000
+
+  Total energy:                                               -11.53874784282390
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110220214059119
+
+ DEBUG| Atom    E(y + 0.0005)    E(y - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    6     -11.11021986     -11.11022021      -0.00035871      -0.00035871
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         16
+ Number of occupied orbitals:                                                  8
+ Number of molecular orbitals:                                                 8
+
+ Number of orbital functions:                                                 16
+ Number of independent orbital functions:                                     16
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : CG                  : conjugate gradient
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Lattice FFT   : OFF
+  Precond_solver : DEFAULT
+  Line search    : 2PNT                : 2 energies, one gradient
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT CG       0.80E-01    0.0     0.00016114       -11.5387595502 -1.15E+01
+     - OT LS       0.27E+00    0.0                      -11.5387597773
+     2 OT CG       0.27E+00    0.0     0.00001347       -11.5387600056 -4.55E-07
+     - OT LS       0.14E+00    0.0                      -11.5387600058
+     3 OT CG       0.14E+00    0.0     0.00000325       -11.5387600073 -1.62E-09
+     - OT LS       0.25E+00    0.0                      -11.5387600074
+     4 OT CG       0.25E+00    0.0     0.00000042       -11.5387600074 -1.68E-10
+     - OT LS       0.21E+00    0.0                      -11.5387600074
+     5 OT CG       0.21E+00    0.0     0.00000013       -11.5387600074 -2.37E-12
+     - OT LS       0.19E+00    0.0                      -11.5387600074
+     6 OT CG       0.19E+00    0.0     0.00000002       -11.5387600074 -2.13E-13
+     - OT LS       0.14E+00    0.0                      -11.5387600074
+     7 OT CG       0.14E+00    0.0     6.2376E-09       -11.5387600074 -3.55E-15
+
+  *** SCF run converged in     7 steps ***
+
+
+  Core Hamiltonian energy:                                    -11.69125598052628
+  Repulsive potential energy:                                   0.05165489898571
+  Electronic energy:                                            0.10134236062605
+  DFTB3 3rd order energy:                                       0.00010157340414
+  Dispersion energy:                                           -0.00060285992778
+  Correction for halogen bonding:                               0.00000000000000
+
+  Total energy:                                               -11.53876000743816
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.108837494570984
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         16
+ Number of occupied orbitals:                                                  8
+ Number of molecular orbitals:                                                 8
+
+ Number of orbital functions:                                                 16
+ Number of independent orbital functions:                                     16
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  ----------------------------------- OT ---------------------------------------
+  Minimizer      : CG                  : conjugate gradient
+  Preconditioner : FULL_SINGLE_INVERSE : inversion of 
+                                         H + eS - 2*(Sc)(c^T*H*c+const)(Sc)^T
+  Lattice FFT   : OFF
+  Precond_solver : DEFAULT
+  Line search    : 2PNT                : 2 energies, one gradient
+  stepsize       :    0.08000000                  energy_gap     :    0.08000000
+  eps_taylor     :   0.10000E-15                  max_taylor     :             4
+  ----------------------------------- OT ---------------------------------------
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+     1 OT CG       0.80E-01    0.0     0.00013844       -11.5387349263 -1.15E+01
+     - OT LS       0.27E+00    0.0                      -11.5387350933
+     2 OT CG       0.27E+00    0.0     0.00001390       -11.5387352561 -3.30E-07
+     - OT LS       0.17E+00    0.0                      -11.5387352575
+     3 OT CG       0.17E+00    0.0     0.00000454       -11.5387352582 -2.09E-09
+     - OT LS       0.18E+00    0.0                      -11.5387352584
+     4 OT CG       0.18E+00    0.0     0.00000052       -11.5387352584 -2.39E-10
+     - OT LS       0.27E+00    0.0                      -11.5387352585
+     5 OT CG       0.27E+00    0.0     0.00000009       -11.5387352585 -4.74E-12
+     - OT LS       0.19E+00    0.0                      -11.5387352585
+     6 OT CG       0.19E+00    0.0     0.00000001       -11.5387352585 -9.24E-14
+     - OT LS       0.76E+00    0.0                      -11.5387352585
+     7 OT CG       0.76E+00    0.0     0.00000005       -11.5387352585  2.13E-14
+     - OT LS       0.16E+00    0.0                      -11.5387352585
+     8 OT CG       0.16E+00    0.0     0.00000001       -11.5387352585 -2.13E-14
+     - OT LS       0.63E+00    0.0                      -11.5387352585
+     9 OT CG       0.63E+00    0.0     0.00000002       -11.5387352585  3.55E-15
+     - OT LS       0.18E+00    0.0                      -11.5387352585
+    10 OT CG       0.18E+00    0.0     5.6838E-09       -11.5387352585 -5.33E-15
+
+  *** SCF run converged in    10 steps ***
+
+
+  Core Hamiltonian energy:                                    -11.69118691070389
+  Repulsive potential energy:                                   0.05160523560673
+  Electronic energy:                                            0.10134770688177
+  DFTB3 3rd order energy:                                       0.00010156661899
+  Dispersion energy:                                           -0.00060285685567
+  Correction for halogen bonding:                               0.00000000000000
+
+  Total energy:                                               -11.53873525845206
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.111598201696921
+
+ DEBUG| Atom    E(z + 0.0005)    E(z - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    6     -11.10883749     -11.11159820      -2.76070713      -2.76070731
+
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    6      x          0.67332345      0.67332372   0.00000026       -0.00
+ DEBUG|    6      y         -0.00035871     -0.00035871  -0.00000000       -0.00
+ DEBUG|    6      z         -2.76070713     -2.76070731  -0.00000018       -0.00
+
+ DEBUG|======================== BEGIN OF SUMMARY ===============================
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    1      x          0.58568236      0.58568257   0.00000021       -0.00
+ DEBUG|    1      y          0.76580275      0.76580276   0.00000001       -0.00
+ DEBUG|    1      z         -0.00000000      0.00000000   0.00000000           -
+ DEBUG|    2      x          1.09148338      1.09148311  -0.00000027        0.00
+ DEBUG|    2      y         -1.46003435     -1.46003421   0.00000014        0.00
+ DEBUG|    2      z          0.00000000     -0.00000000  -0.00000000           -
+ DEBUG|    3      x         -1.67826462     -1.67826456   0.00000006        0.00
+ DEBUG|    3      y          0.69360929      0.69360914  -0.00000015        0.00
+ DEBUG|    3      z          0.00000000     -0.00000000  -0.00000000           -
+ DEBUG|    4      x         -1.34554803     -1.34554855  -0.00000053       -0.00
+ DEBUG|    4      y          0.00133973      0.00133973   0.00000000       -0.00
+ DEBUG|    4      z         -0.00000000      0.00000000   0.00000000           -
+ DEBUG|    5      x          0.67332345      0.67332372   0.00000026       -0.00
+ DEBUG|    5      y         -0.00035871     -0.00035871  -0.00000000       -0.00
+ DEBUG|    5      z          2.76070713      2.76070731   0.00000018       -0.00
+ DEBUG|    6      x          0.67332345      0.67332372   0.00000026       -0.00
+ DEBUG|    6      y         -0.00035871     -0.00035871  -0.00000000       -0.00
+ DEBUG|    6      z         -2.76070713     -2.76070731  -0.00000018       -0.00
+ DEBUG| Sum of differences:                               0.00000227        0.00
+ DEBUG|======================== END OF SUMMARY =================================
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                                DBCSR STATISTICS                             -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ COUNTER                                    TOTAL       BLAS       SMM       ACC
+ flops     4 x     8 x     8                37888       0.0%    100.0%      0.0%     
+ flops     2 x     8 x     8                37888       0.0%    100.0%      0.0%     
+ flops     4 x     2 x     8               335872       0.0%    100.0%      0.0%     
+ flops     2 x     4 x     8               335872       0.0%    100.0%      0.0%     
+ flops     2 x     2 x     8               419840       0.0%    100.0%      0.0%     
+ flops     4 x     4 x     8               503808       0.0%    100.0%      0.0%     
+ flops     4 x     8 x     4              1277952       0.0%    100.0%      0.0%     
+ flops     4 x     8 x     2              1277952       0.0%    100.0%      0.0%     
+ flops     2 x     8 x     4              1277952       0.0%    100.0%      0.0%     
+ flops     2 x     8 x     2              1277952       0.0%    100.0%      0.0%     
+ flops     8 x     8 x     8             10785792       0.0%    100.0%      0.0%     
+ flops inhomo. stacks                           0       0.0%      0.0%      0.0%
+ flops total                        17.568768E+06       0.0%    100.0%      0.0%
+ flops max/rank                     11.367424E+06       0.0%    100.0%      0.0%
+ matmuls inhomo. stacks                         0       0.0%      0.0%      0.0%
+ matmuls total                              69459       0.0%    100.0%      0.0%
+ number of processed stacks                 35897       0.0%    100.0%      0.0%
+ average stack size                                     0.0       1.9       0.0
+ marketing flops                    18.887680E+06
+ -------------------------------------------------------------------------------
+ # multiplications                           7950
+ max memory usage/rank             893.902848E+06
+ # max total images/rank                        2
+ # max 3D layers                                1
+ # MPI messages exchanged                   15900
+ MPI messages size (bytes):
+  total size                         5.975552E+06
+  min size                           0.000000E+00
+  max size                           1.024000E+03
+  average size                     375.820892E+00
+ MPI breakdown and total messages size (bytes):
+             size <=      128                4885                        0
+       128 < size <=     8192               11015                  5975552
+      8192 < size <=    32768                   0                        0
+     32768 < size <=   131072                   0                        0
+    131072 < size <=  4194304                   0                        0
+   4194304 < size <= 16777216                   0                        0
+  16777216 < size                               0                        0
+ -------------------------------------------------------------------------------
+
+ *** WARNING in dbcsr_mm.F:301 :: Using a non-square number of MPI ranks ***
+ *** might lead to poor performance. Used ranks: 2 Suggested: 1 4        ***
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                      DBCSR MESSAGE PASSING PERFORMANCE                      -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ ROUTINE             CALLS      AVE VOLUME [Bytes]
+ MP_Bcast               12                     12.
+ MP_Allreduce        37147                      8.
+ MP_Alltoall         26589                    138.
+ MP_ISend            49974                    161.
+ MP_IRecv            54450                    119.
+ -------------------------------------------------------------------------------
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                             FFT TIMING REPORT                               -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ ROUTINE                          CALLS           SELF TIME          TOTAL TIME
+                                          AVERAGE   MAXIMUM   AVERAGE   MAXIMUM
+ library                           2482     0.000     0.000     0.481     0.495
+ 2d_local                          1239     0.001     0.001     0.364     0.373
+ 2d_l_bw_o_45_45_38                 621     0.092     0.185     0.092     0.185
+ 2d_l_fw_o_45_45_38                 618     0.085     0.170     0.085     0.170
+ 1d_local                          1239     0.001     0.001     0.116     0.121
+ 1d_l_fw_o_75_758                   618     0.029     0.058     0.029     0.058
+ 1d_l_bw_o_75_758                   621     0.026     0.053     0.026     0.053
+ register_2d_local                    2     0.000     0.000     0.001     0.001
+ register_2d_l_fw_o_45_45_38          1     0.000     0.000     0.000     0.000
+ register_2d_l_bw_o_45_45_38          1     0.000     0.000     0.000     0.000
+ register_1d_local                    2     0.000     0.000     0.000     0.000
+ register_1d_l_fw_o_75_758            1     0.000     0.000     0.000     0.000
+ register_1d_l_bw_o_75_758            1     0.000     0.000     0.000     0.000
+ -------------------------------------------------------------------------------
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                          OFFLOAD MEMPOOL STATISTICS                         -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ Memory consumption                Number of allocations  Used [MiB]  Size [MiB]
+ Host                                                  6           6           6
+ -------------------------------------------------------------------------------
+
+ MEMORY| Estimated peak process memory [MiB]                                 187
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                         MESSAGE PASSING PERFORMANCE                         -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+
+ ROUTINE             CALLS      AVE VOLUME [Bytes]
+ MP_Group                3
+ MP_Bcast             1392                   7636.
+ MP_Allreduce        12299                     78.
+ MP_Sync                69
+ MP_Alltoall          1356                1671767.
+ MP_SendRecv           626                 607734.
+ MP_ISendRecv          621                 615600.
+ MP_Wait               621
+ -------------------------------------------------------------------------------
+
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                           R E F E R E N C E S                               -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ 
+ CP2K version 2026.2 (Development Version), the CP2K developers group (2026).
+ CP2K is freely available from https://www.cp2k.org/ .
+ 
+ M. Iannuzzi, J. Wilhelm, F. Stein, A. Bussy, H. Elgabarty, D. Golze, A. Hehn, 
+ M. Graml, S. Marek, B. Sertcan Gökmen, C. Schran, H. Forbert, R. Z. 
+ Khaliullin, A. Kozhevnikov, M. Taillefumier, R. Meli, V. V. Rybkin, M. Brehm, 
+ R. Schade, O. Schütt, J. V. Pototschnig, H. Mirhosseini, A. Knüpfer, D. Marx, 
+ M. Krack, J. Hutter, T. D. Kühne.
+ J. Phys. Chem. B 130, 1237-1310 (2026).
+ The CP2K Program Package Made Simple.
+ https://doi.org/10.1021/acs.jpcb.5c05851
+
+ L. Wittmann, I. Gordiy, M. Friede, B. Helmich-Paris, S. Grimme, A. Hansen, M. 
+ Bursch.
+ Phys. Chem. Chem. Phys. 26, 21379-21394 (2024).
+ Extension of the D3 and D4 London dispersion corrections to the full actinides 
+ series.
+ https://doi.org/10.1039/d4cp01514b
+
+ T. D. Kühne, M. Iannuzzi, M. Del Ben, V. V. Rybkin, P. Seewald, F. Stein, T. 
+ Laino, R. Z. Khaliullin, O. Schütt, F. Schiffmann, D. Golze, J. Wilhelm, S. 
+ Chulkov, M. H. Bani-Hashemian, V. Weber, U. Borstnik, M. Taillefumier, A. S. 
+ Jakobovits, A. Lazzaro, H. Pabst, T. Müller, R. Schade, M. Guidon, S. 
+ Andermatt, N. Holmberg, G. K. Schenter, A. Hehn, A. Bussy, F. Belleflamme, G. 
+ Tabacchi, A. Glöß, M. Lass, I. Bethune, C. J. Mundy, C. Plessl, M. Watkins, 
+ J. VandeVondele, M. Krack, J. Hutter.
+ J. Chem. Phys. 152, 194103 (2020).
+ CP2K: An electronic structure and molecular dynamics software package - 
+ Quickstep: Efficient and accurate electronic structure calculations.
+ https://doi.org/10.1063/5.0007045
+
+ P. Pracht, E. Caldeweyher, S. Ehlert, S. Grimme.
+ ChemRxiv, (2019).
+ A Robust Non-Self-Consistent Tight-Binding Quantum Chemistry Method for large 
+ Molecules.
+ https://doi.org/10.26434/chemrxiv.8326202.v1
+
+ S. Grimme, C. Bannwarth, P. Shushkov.
+ J. Chem. Theory Comput. 13, 1989 (2017).
+ A Robust and Accurate Tight-Binding Quantum Chemical Method for Structures, 
+ Vibrational Frequencies, and Noncovalent Interactions of Large Molecular 
+ Systems Parametrized for All spd-Block Elements (Z = 1-86).
+ https://doi.org/10.1021/acs.jctc.7b00118
+
+ L. Goerigk, A. Hansen, C. Bauer, S. Ehrlich, A. Najibi, S. Grimme.
+ Phys. Chem. Chem. Phys. 19, 32184-32215 (2017).
+ A look at the density functional theory zoo with the advanced GMTKN55 database 
+ for general main group thermochemistry, kinetics and noncovalent interactions.
+ https://doi.org/10.1039/C7CP04913G
+
+ O. Schuett, P. Messmer, J. Hutter, J. VandeVondele.
+ Electronic Structure Calculations on Graphics Processing Units, 173-190 (2016).
+ GPU-Accelerated Sparse Matrix-Matrix Multiplication for Linear Scaling Density 
+ Functional Theory.
+ https://doi.org/10.1002/9781118670712.ch8
+
+ U. Borstnik, J. VandeVondele, V. Weber, J. Hutter.
+ Parallel Comput. 40, 47-58 (2014).
+ Sparse matrix multiplication: The distributed block-compressed sparse row 
+ library.
+ https://doi.org/10.1016/j.parco.2014.03.012
+
+ S. Grimme, S. Ehrlich, L. Goerigk.
+ J. Comput. Chem. 32, 1456 (2011).
+ Effect of the damping function in dispersion corrected density functional 
+ theory.
+ https://doi.org/10.1002/jcc.21759
+
+ S. Grimme, J. Antony, S. Ehrlich, H. Krieg.
+ J. Chem. Phys. 132, 154104 (2010).
+ A consistent and accurate ab initio parametrization of density functional 
+ dispersion correction (DFT-D) for the 94 elements H-Pu.
+ https://doi.org/10.1063/1.3382344
+
+ T. D. Kühne, M. Krack, F. R. Mohamed, M. Parrinello.
+ Phys. Rev. Lett. 98, 066401 (2007).
+ Efficient and accurate Car-Parrinello-like approach to Born-Oppenheimer 
+ molecular dynamics.
+ https://doi.org/10.1103/PhysRevLett.98.066401
+
+ J. Kolafa.
+ J. Comput. Chem. 25, 335-342 (2004).
+ Time-reversible always stable predictor-corrector method for molecular dynamics 
+ of polarizable molecules.
+ https://doi.org/10.1002/jcc.10385
+
+ J. VandeVondele, J. Hutter.
+ J. Chem. Phys. 118, 4365-4369 (2003).
+ An efficient orbital transformation method for electronic structure 
+ calculations.
+ https://doi.org/10.1063/1.1543154
+
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                                T I M I N G                                  -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ SUBROUTINE                       CALLS  ASD         SELF TIME        TOTAL TIME
+                                MAXIMUM       AVERAGE  MAXIMUM  AVERAGE  MAXIMUM
+ CP2K                                 1  1.0    0.005    0.005    3.464    3.464
+ qs_energies                         37  2.0    0.002    0.002    3.383    3.383
+ scf_env_do_scf                      37  3.0    0.001    0.001    3.177    3.177
+ scf_env_do_scf_inner_loop          581  4.0    0.013    0.020    2.927    2.928
+ qs_ks_update_qs_env                654  4.9    0.002    0.002    1.564    1.566
+ dbcsr_multiply_generic            7950  9.7    0.091    0.093    1.546    1.557
+ rebuild_ks_matrix                  618  5.9    0.001    0.001    1.555    1.556
+ build_gfn1_xtb_ks_matrix           618  6.9    0.008    0.010    1.554    1.555
+ qs_scf_new_mos                     581  5.0    0.005    0.006    1.494    1.495
+ qs_scf_loop_do_ot                  581  6.0    0.001    0.002    1.489    1.491
+ build_xtb_coulomb                  618  7.9    0.009    0.010    1.455    1.455
+ tb_spme_evaluate                   618  8.9    0.012    0.014    1.382    1.383
+ ot_scf_mini                        581  7.0    0.003    0.004    1.368    1.370
+ fft_wrap_pw1pw2                   1239  9.9    0.003    0.003    0.843    0.843
+ fft_wrap_pw1pw2_20                1239 10.9    0.018    0.022    0.840    0.840
+ fft3d_ps                          1239 11.9    0.583    0.612    0.771    0.778
+ ot_mini                            581  8.0    0.002    0.002    0.765    0.765
+ make_m2s                         15900 10.7    0.047    0.048    0.755    0.757
+ qs_ot_get_derivative               309  9.0    0.001    0.001    0.678    0.680
+ make_images                      15900 11.7    0.102    0.103    0.484    0.492
+ qs_ot_get_derivative_taylor        296 10.0    0.003    0.003    0.455    0.457
+ multiply_cannon                   7950 10.7    0.135    0.137    0.371    0.376
+ qs_ot_get_p                        618  7.9    0.001    0.002    0.270    0.278
+ init_scf_loop                       37  4.0    0.001    0.001    0.245    0.245
+ qs_ot_get_orbitals                 581  8.0    0.001    0.001    0.221    0.227
+ dbcsr_make_images_dense          13108 12.0    0.029    0.030    0.162    0.177
+ transfer_rs2pw                     618  9.9    0.002    0.002    0.171    0.171
+ transfer_rs2pw_20                  618 10.9    0.117    0.128    0.169    0.170
+ mp_alltoall_z22v                  1239 13.9    0.131    0.169    0.131    0.169
+ qs_forces                            1  2.0    0.000    0.000    0.169    0.169
+ dbcsr_make_dense_low             25523 12.8    0.044    0.044    0.131    0.153
+ make_images_data                 15900 12.7    0.055    0.058    0.146    0.151
+ mp_waitall_1                    223221 14.1    0.116    0.150    0.116    0.150
+ dbcsr_create_new                109292 12.3    0.103    0.104    0.143    0.146
+ transfer_pw2rs                     621  9.9    0.001    0.001    0.135    0.138
+ transfer_pw2rs_20                  621 10.9    0.073    0.098    0.134    0.137
+ calculate_dm_sparse                618  7.0    0.001    0.001    0.131    0.131
+ yz_to_x                            618 12.9    0.028    0.029    0.104    0.130
+ qs_ot_p2m_taylor                   592  8.9    0.002    0.003    0.116    0.122
+ rs_grid_zero                      1236  9.9    0.112    0.112    0.112    0.112
+ prepare_preconditioner              37  5.0    0.000    0.000    0.110    0.110
+ make_preconditioner                 37  6.0    0.000    0.000    0.110    0.110
+ multiply_cannon_loop              7950 11.7    0.023    0.024    0.102    0.107
+ make_full_single_inverse            37  7.0    0.001    0.001    0.103    0.103
+ pw_poisson_solve                   618  9.9    0.003    0.003    0.089    0.091
+ x_to_yz                            621 12.9    0.026    0.026    0.080    0.091
+ make_dense_data                  25523 13.8    0.035    0.046    0.063    0.086
+ init_scf_run                        37  3.0    0.000    0.000    0.079    0.079
+ scf_env_initial_rho_setup           37  4.0    0.000    0.000    0.079    0.079
+ dbcsr_special_finalize           23850 12.7    0.020    0.020    0.078    0.078
+ wfi_extrapolate                     37  5.0    0.001    0.001    0.075    0.075
+ mp_sum_l                         37135 10.8    0.061    0.075    0.061    0.075
+ ot_new_cg_direction                309  9.0    0.002    0.002    0.072    0.072
+ -------------------------------------------------------------------------------
+
+ The number of warnings for this run is : 2
+ 
+ -------------------------------------------------------------------------------
+  **** **** ******  **  PROGRAM ENDED AT                 2026-12-22 20:07:43.429
+ ***** ** ***  *** **   PROGRAM RAN ON                                    login4
+ **    ****   ******    PROGRAM RAN BY                                  user
+ ***** **    ** ** **   PROGRAM PROCESS ID                                 93038
+  **** **  *******  **  PROGRAM STOPPED IN /scratch/...

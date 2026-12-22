@@ -1,0 +1,33 @@
+free(): invalid pointer
+
+Program received signal SIGABRT: Process abort signal.
+
+Backtrace for this error:
+#0  0x7f64be43fb2f in ???
+#1  0x7f64be48d34c in ???
+#2  0x7f64be43fa85 in ???
+#3  0x7f64be429872 in ???
+#4  0x7f64be42a1b1 in ???
+#5  0x7f64be497416 in ???
+#6  0x7f64be498ccb in ???
+#7  0x7f64be49b744 in ???
+#8  0x7f64cf47afbd in __timings_MOD_timer_env_release
+	at /scratch/...
+#9  0x7f64cf47b2a4 in __timings_MOD_rm_timer_env
+	at /scratch/...
+#10  0x7f64ccdcf5b0 in __environment_MOD_cp2k_finalize
+	at /scratch/...
+#11  0x7f64cd0b9b1e in __f77_interface_MOD_destroy_force_env
+	at /scratch/...
+#12  0x7f64d0168f49 in cp2k_run
+	at /scratch/...
+#13  0x7f64d016e184 in __cp2k_runs_MOD_run_input
+	at /scratch/...
+#14  0x4041c3 in cp2k
+	at /scratch/...
+#15  0x4022ee in main
+	at /scratch/...
+--------------------------------------------------------------------------
+prterun noticed that process rank 0 with PID 57183 on node login4 exited on
+signal 6 (Aborted).
+--------------------------------------------------------------------------

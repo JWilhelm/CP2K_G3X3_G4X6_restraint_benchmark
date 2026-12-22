@@ -1,0 +1,404 @@
+ DBCSR| CPU Multiplication driver                                           XSMM (U)
+ DBCSR| Multrec recursion limit                                              512 (U)
+ DBCSR| Multiplication stack size                                           1000 (D)
+ DBCSR| Maximum elements for images                                    UNLIMITED (U)
+ DBCSR| Multiplicative factor virtual images                                   1 (U)
+ DBCSR| Use multiplication densification                                       T (D)
+ DBCSR| Multiplication size stacks                                             3 (U)
+ DBCSR| Use memory pool for CPU allocation                                     F (U)
+ DBCSR| Number of 3D layers                                               SINGLE (U)
+ DBCSR| Use MPI memory allocation                                              F (U)
+ DBCSR| Use RMA algorithm                                                      F (U)
+ DBCSR| Use Communication thread                                               T (U)
+ DBCSR| Communication thread load                                             87 (D)
+ DBCSR| MPI: My process id                                                     0
+ DBCSR| MPI: Number of processes                                               2
+ DBCSR| OMP: Current number of threads                                         1
+ DBCSR| OMP: Max number of threads                                             1
+ DBCSR| Split modifier for TAS multiplication algorithm                  1.0E+00 (U)
+
+
+  **** **** ******  **  PROGRAM STARTED AT               2026-12-22 20:05:52.080
+ ***** ** ***  *** **   PROGRAM STARTED ON                                login4
+ **    ****   ******    PROGRAM STARTED BY                              user
+ ***** **    ** ** **   PROGRAM PROCESS ID                                 61802
+  **** **  *******  **  PROGRAM STARTED IN /scratch/...
+
+ CP2K| version string:                 CP2K version 2026.2 (Development Version)
+ CP2K| source code revision number:                                   f4bf64eda0
+ CP2K| cp2kflags: omp libint fftw3 libxc libxc_gpu parallel scalapack spglib ope
+ CP2K|            nblas libwignernj
+ CP2K| is freely available from                            https://www.cp2k.org/
+ CP2K| Program compiled at                                   2026-12-22 19:10:12
+ CP2K| Program compiled on                                                login4
+ CP2K| Program compiled with                                  GCC version 14.3.0
+ CP2K| Program compiled for                                               x86_64
+ CP2K| Program compiled in    /scratch/...
+ CP2K| Program executable     /scratch/...
+ CP2K| Data directory path    /scratch/...
+ CP2K| Input file name                                                   run.inp
+
+ GLOBAL| Force Environment number                                              1
+ GLOBAL| Basis set file name                                           BASIS_SET
+ GLOBAL| Potential file name                                           POTENTIAL
+ GLOBAL| MM Potential file name                                     MM_POTENTIAL
+ GLOBAL| Coordinate file name                                      __STD_INPUT__
+ GLOBAL| Method name                                                        CP2K
+ GLOBAL| Project name                                                        run
+ GLOBAL| Run type                                                          DEBUG
+ GLOBAL| FFT library                                                     DEFAULT
+ GLOBAL| Diagonalization library                                       ScaLAPACK
+ GLOBAL| Cholesky decomposition library                                ScaLAPACK
+ GLOBAL| DGEMM library                                                      BLAS
+ GLOBAL| Direct generalized diagonalization                            automatic
+ GLOBAL| Orthonormality check for eigenvectors                          DISABLED
+ GLOBAL| Matrix multiplication library                                 ScaLAPACK
+ GLOBAL| All-to-all communication in single precision                          F
+ GLOBAL| Grid backend                                                       AUTO
+ GLOBAL| Global print level                                                  LOW
+ GLOBAL| MPI I/O enabled                                                       T
+ GLOBAL| Total number of message passing processes                             2
+ GLOBAL| Number of distributed systems (nodes)                                 1
+ GLOBAL| Number of threads for this process                                    1
+ GLOBAL| This output is from process                                           0
+ GLOBAL| OpenMP stack size per thread (OMP_STACKSIZE)                    default
+ GLOBAL| CPU model name                          AMD EPYC 9655 96-Core Processor
+
+ MEMORY| system memory details [Kb]
+ MEMORY|                        rank 0           min           max       average
+ MEMORY| MemTotal            526933628     526933628     526933628     526933628
+ MEMORY| MemFree             192682060     192681052     192682060     192681556
+ MEMORY| Buffers                   580           580           580           580
+ MEMORY| Cached               69753320      69753320      69753320      69753320
+ MEMORY| Slab                 40402032      40402032      40402032      40402032
+ MEMORY| SReclaimable         34377744      34377744      34377744      34377744
+ MEMORY| MemLikelyFree       286812660     286811652     286812660     286812156
+
+ GLOBAL| FFT backend in use                                                 FFTW
+ GLOBAL| FFTW guru interface                                                   T
+
+
+                      ************* ******** ***********   
+                     ************* **********************  
+                     ****     **** ****      ***********   
+                     ******** ****  *******     ****       
+                     *******  ****   *******   ****        
+                     ****     ****       ****  ****        
+                     ****     **** **********  ****        
+                      ****     **** ********    ****       
+                     FRONTIERS IN SIMULATION TECHNOLOGY    
+                                                           
+                        C.J. Mundy, S. Balasubramanian,    
+                     Ken Bagchi, J. Hutter, Ari Seitsonen  
+                      IFW Kuo, T. Laino, J. VandeVondele   
+                                 Version 1.0               
+
+                                                           
+
+ EWALD|                                                                 not used
+ RESTRAINT| Active restraint on G4X6 section Nr.     1. K [a.u.]= 5.000000
+ RESTRAINT| Active restraint on G4X6 section Nr.     2. K [a.u.]= 5.000000
+
+ GENERATE|  Preliminary Number of Bonds generated:                             7
+ GENERATE| Molecules names have been generated. Now reordering particle set in order to have 
+ GENERATE| atoms belonging to the same molecule in a sequential order.
+ GENERATE|  Achieved consistency in connectivity generation.
+ GENERATE|  Number of Bonds generated:                                         7
+ REORDER |  
+ REORDER |  Reordering Molecules. The Reordering of molecules will override all
+ REORDER |  information regarding molecule names and residue names.
+ REORDER |  New ones will be provided on the basis of the connectivity!
+ REORDER |  Number of unique molecules found:      1.
+ REORDER |  
+
+ GENERATE|  Preliminary Number of Bonds generated:                             7
+ GENERATE|  Achieved consistency in connectivity generation.
+ GENERATE|  Number of Bonds generated:                                         7
+ GENERATE|  Preliminary Number of Bends generated:                            12
+ GENERATE|  Number of Bends generated:                                        12
+ GENERATE|  Number of UB generated:                                           12
+ GENERATE|  Preliminary Number of Torsions generated:                          9
+ GENERATE|  Number of Torsions generated:                                      9
+ GENERATE|  Number of 1-4 interactions generated:                              9
+
+ FORCEFIELD| WARNING: A non Critical ForceField parameter is missing! CP2K GOES!
+ FORCEFIELD| Non critical parameters are:Urey-Bradley,Torsions,Impropers, Opbends and 1-4
+ FORCEFIELD| All missing parameters will not contribute to the potential energy!
+ FORCEFIELD| Activate the print key FF_INFO to have a list of missing parameters
+
+
+ FORCEFIELD| Total charge of the classical system:                  0.0000000000
+
+ FORCEFIELD| WARNING: A non Critical ForceField parameter is missing! CP2K GOES!
+ FORCEFIELD| Non critical parameters are:Urey-Bradley,Torsions,Impropers, Opbends and 1-4
+ FORCEFIELD| All missing parameters will not contribute to the potential energy!
+ FORCEFIELD| Activate the print key FF_INFO to have a list of missing parameters
+
+
+ SPLINE_INFO| Generating 3 splines for NONBONDED14 interactions 
+              Due to 2 different atomic kinds
+  ...1  ...2  ...3
+ SPLINE_INFO| Number of unique splines computed:            1
+
+ SPLINE_INFO| Generating 3 splines for NONBONDED interactions 
+              Due to 2 different atomic kinds
+  ...1  ...2  ...3
+ SPLINE_INFO| Number of unique splines computed:            2
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.456998456734298
+
+ FORCES| Atomic forces [hartree/bohr]
+ FORCES|   Atom     x                   y                   z                   |f|
+ FORCES|      1  1.147221632443E+00  4.399606427194E-10  1.054860951193E-14   1.147221632443E+00
+ FORCES|      2 -3.824072109191E-01 -4.340504172414E+00  1.387778780781E-15   4.357317035253E+00
+ FORCES|      3 -3.824072107617E-01  2.170252085987E+00  3.758986877421E+00   4.357317034161E+00
+ FORCES|      4 -3.824072107617E-01  2.170252085987E+00 -3.758986877421E+00   4.357317034161E+00
+ FORCES|      5 -1.147221632443E+00  4.399650930915E-10  1.054862306445E-14   1.147221632443E+00
+ FORCES|      6  3.824072107617E-01  2.170252085987E+00  3.758986877421E+00   4.357317034161E+00
+ FORCES|      7  3.824072109191E-01 -4.340504172414E+00  1.387778780781E-15   4.357317035253E+00
+ FORCES|      8  3.824072107617E-01  2.170252085987E+00 -3.758986877421E+00   4.357317034161E+00
+ FORCES| Sum    -2.775557561563E-16 -1.332267629550E-15  8.881784197001E-16
+ FORCES| Total atomic force                                                   1.625064657096E-15
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.456425121635498
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.457572342706023
+
+ DEBUG| Atom    E(x + 0.0005)    E(x - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    1       1.45642512       1.45757234       1.14722107       1.14722163
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.457000009057010
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.457000009451932
+
+ DEBUG| Atom    E(y + 0.0005)    E(y - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    1       1.45700001       1.45700001       0.00000039       0.00000000
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.457000009254471
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.457000009254471
+
+ DEBUG| Atom    E(z + 0.0005)    E(z - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    1       1.45700001       1.45700001      -0.00000000       0.00000000
+
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    1      x          1.14722107      1.14722163   0.00000056       -0.00
+ DEBUG|    1      y          0.00000039      0.00000000  -0.00000039           -
+ DEBUG|    1      z         -0.00000000      0.00000000   0.00000000           -
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.457189605603393
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.456807198579780
+
+ DEBUG| Atom    E(x + 0.0005)    E(x - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    2       1.45718961       1.45680720      -0.38240702      -0.38240721
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.459171649547171
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.454831145608823
+
+ DEBUG| Atom    E(y + 0.0005)    E(y - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    2       1.45917165       1.45483115      -4.34050394      -4.34050417
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.456998910578211
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.456998910578212
+
+ DEBUG| Atom    E(z + 0.0005)    E(z - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    2       1.45699891       1.45699891       0.00000000       0.00000000
+
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    2      x         -0.38240702     -0.38240721  -0.00000019       -0.00
+ DEBUG|    2      y         -4.34050394     -4.34050417  -0.00000023       -0.00
+ DEBUG|    2      z          0.00000000      0.00000000  -0.00000000           -
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.457189605603313
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.456807198579858
+
+ DEBUG| Atom    E(x + 0.0005)    E(x - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    3       1.45718961       1.45680720      -0.38240702      -0.38240721
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.455914406441988
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.458084658214311
+
+ DEBUG| Atom    E(y + 0.0005)    E(y - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    3       1.45591441       1.45808466       2.17025177       2.17025209
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.455121282547449
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.458880269108636
+
+ DEBUG| Atom    E(z + 0.0005)    E(z - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    3       1.45512128       1.45888027       3.75898656       3.75898688
+
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    3      x         -0.38240702     -0.38240721  -0.00000019       -0.00
+ DEBUG|    3      y          2.17025177      2.17025209   0.00000031       -0.00
+ DEBUG|    3      z          3.75898656      3.75898688   0.00000032       -0.00
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.457189605603315
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.456807198579859
+
+ DEBUG| Atom    E(x + 0.0005)    E(x - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    4       1.45718961       1.45680720      -0.38240702      -0.38240721
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.455914406441990
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.458084658214312
+
+ DEBUG| Atom    E(y + 0.0005)    E(y - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    4       1.45591441       1.45808466       2.17025177       2.17025209
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.458880269108638
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.455121282547449
+
+ DEBUG| Atom    E(z + 0.0005)    E(z - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    4       1.45888027       1.45512128      -3.75898656      -3.75898688
+
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    4      x         -0.38240702     -0.38240721  -0.00000019       -0.00
+ DEBUG|    4      y          2.17025177      2.17025209   0.00000031       -0.00
+ DEBUG|    4      z         -3.75898656     -3.75898688  -0.00000032       -0.00
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.457572342706025
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.456425121635497
+
+ DEBUG| Atom    E(x + 0.0005)    E(x - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    5       1.45757234       1.45642512      -1.14722107      -1.14722163
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.457000009057010
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.457000009451934
+
+ DEBUG| Atom    E(y + 0.0005)    E(y - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    5       1.45700001       1.45700001       0.00000039       0.00000000
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.457000009254472
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.457000009254472
+
+ DEBUG| Atom    E(z + 0.0005)    E(z - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    5       1.45700001       1.45700001      -0.00000000       0.00000000
+
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    5      x         -1.14722107     -1.14722163  -0.00000056       -0.00
+ DEBUG|    5      y          0.00000039      0.00000000  -0.00000039           -
+ DEBUG|    5      z         -0.00000000      0.00000000   0.00000000           -
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.456807198579858
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.457189605603315
+
+ DEBUG| Atom    E(x + 0.0005)    E(x - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    6       1.45680720       1.45718961       0.38240702       0.38240721
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.455914406441988
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.458084658214312
+
+ DEBUG| Atom    E(y + 0.0005)    E(y - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    6       1.45591441       1.45808466       2.17025177       2.17025209
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.455121282547449
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.458880269108636
+
+ DEBUG| Atom    E(z + 0.0005)    E(z - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    6       1.45512128       1.45888027       3.75898656       3.75898688
+
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    6      x          0.38240702      0.38240721   0.00000019       -0.00
+ DEBUG|    6      y          2.17025177      2.17025209   0.00000031       -0.00
+ DEBUG|    6      z          3.75898656      3.75898688   0.00000032       -0.00
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.456807198579780
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.457189605603394
+
+ DEBUG| Atom    E(x + 0.0005)    E(x - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    7       1.45680720       1.45718961       0.38240702       0.38240721
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.459171649547171
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.454831145608823
+
+ DEBUG| Atom    E(y + 0.0005)    E(y - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    7       1.45917165       1.45483115      -4.34050394      -4.34050417
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.456998910578211
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.456998910578213
+
+ DEBUG| Atom    E(z + 0.0005)    E(z - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    7       1.45699891       1.45699891       0.00000000       0.00000000
+
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    7      x          0.38240702      0.38240721   0.00000019       -0.00
+ DEBUG|    7      y         -4.34050394     -4.34050417  -0.00000023       -0.00
+ DEBUG|    7      z          0.00000000      0.00000000  -0.00000000           -
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.456807198579859
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.457189605603316
+
+ DEBUG| Atom    E(x + 0.0005)    E(x - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    8       1.45680720       1.45718961       0.38240702       0.38240721
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.455914406441990
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.458084658214313
+
+ DEBUG| Atom    E(y + 0.0005)    E(y - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    8       1.45591441       1.45808466       2.17025177       2.17025209
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.458880269108638
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            1.455121282547450
+
+ DEBUG| Atom    E(z + 0.0005)    E(z - 0.0005)     f(numerical)    f(analytical)
+ DEBUG|    8       1.45888027       1.45512128      -3.75898656      -3.75898688
+
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    8      x          0.38240702      0.38240721   0.00000019       -0.00
+ DEBUG|    8      y          2.17025177      2.17025209   0.00000031       -0.00
+ DEBUG|    8      z         -3.75898656     -3.75898688  -0.00000032       -0.00
+
+ DEBUG|======================== BEGIN OF SUMMARY ===============================
+ DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
+ DEBUG|    1      x          1.14722107      1.14722163   0.00000056       -0.00
+ DEBUG|    1      y          0.00000039      0.00000000  -0.00000039           -
+ DEBUG|    1      z         -0.00000000      0.00000000   0.00000000           -
+ DEBUG|    2      x         -0.38240702     -0.38240721  -0.00000019       -0.00
+ DEBUG|    2      y         -4.34050394     -4.34050417  -0.00000023       -0.00
+ DEBUG|    2      z          0.00000000      0.00000000  -0.00000000           -
+ DEBUG|    3      x         -0.38240702     -0.38240721  -0.00000019       -0.00
+ DEBUG|    3      y          2.17025177      2.17025209   0.00000031       -0.00
+ DEBUG|    3      z          3.75898656      3.75898688   0.00000032       -0.00
+ DEBUG|    4      x         -0.38240702     -0.38240721  -0.00000019       -0.00
+ DEBUG|    4      y          2.17025177      2.17025209   0.00000031       -0.00
+ DEBUG|    4      z         -3.75898656     -3.75898688  -0.00000032       -0.00
+ DEBUG|    5      x         -1.14722107     -1.14722163  -0.00000056       -0.00
+ DEBUG|    5      y          0.00000039      0.00000000  -0.00000039           -
+ DEBUG|    5      z         -0.00000000      0.00000000   0.00000000           -
+ DEBUG|    6      x          0.38240702      0.38240721   0.00000019       -0.00
+ DEBUG|    6      y          2.17025177      2.17025209   0.00000031       -0.00
+ DEBUG|    6      z          3.75898656      3.75898688   0.00000032       -0.00
+ DEBUG|    7      x          0.38240702      0.38240721   0.00000019       -0.00
+ DEBUG|    7      y         -4.34050394     -4.34050417  -0.00000023       -0.00
+ DEBUG|    7      z          0.00000000      0.00000000  -0.00000000           -
+ DEBUG|    8      x          0.38240702      0.38240721   0.00000019       -0.00
+ DEBUG|    8      y          2.17025177      2.17025209   0.00000031       -0.00
+ DEBUG|    8      z         -3.75898656     -3.75898688  -0.00000032       -0.00
+ DEBUG| Sum of differences:                               0.00000602        0.00
+ DEBUG|======================== END OF SUMMARY =================================
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                                DBCSR STATISTICS                             -
+ -                                                                             -
+ -------------------------------------------------------------------------------
