@@ -18,22 +18,22 @@
  DBCSR| Split modifier for TAS multiplication algorithm                  1.0E+00 (U)
 
 
-  **** **** ******  **  PROGRAM STARTED AT               2026-12-22 20:07:39.782
- ***** ** ***  *** **   PROGRAM STARTED ON                                login4
+  **** **** ******  **  PROGRAM STARTED AT               2026-12-27 11:30:57.452
+ ***** ** ***  *** **   PROGRAM STARTED ON                              n2login5
  **    ****   ******    PROGRAM STARTED BY                              user
- ***** **    ** ** **   PROGRAM PROCESS ID                                 93038
+ ***** **    ** ** **   PROGRAM PROCESS ID                               3167828
   **** **  *******  **  PROGRAM STARTED IN /scratch/...
 
  CP2K| version string:                 CP2K version 2026.2 (Development Version)
- CP2K| source code revision number:                                   f4bf64eda0
+ CP2K| source code revision number:                                      9db05bb
  CP2K| cp2kflags: omp libint fftw3 libxc libxc_gpu parallel scalapack spglib ope
  CP2K|            nblas libwignernj
  CP2K| is freely available from                            https://www.cp2k.org/
- CP2K| Program compiled at                                   2026-12-22 20:04:17
- CP2K| Program compiled on                                                login4
+ CP2K| Program compiled at                                   2026-12-27 11:25:35
+ CP2K| Program compiled on                                                      
  CP2K| Program compiled with                                  GCC version 14.3.0
  CP2K| Program compiled for                                               x86_64
- CP2K| Program compiled in    /scratch/...
+ CP2K| Program compiled in                              /tmp/user_build_7288
  CP2K| Program executable     /scratch/...
  CP2K| Data directory path    /scratch/...
  CP2K| Input file name                                                   run.inp
@@ -62,17 +62,17 @@
  GLOBAL| Number of threads for this process                                    1
  GLOBAL| This output is from process                                           0
  GLOBAL| OpenMP stack size per thread (OMP_STACKSIZE)                    default
- GLOBAL| CPU model name                          AMD EPYC 9655 96-Core Processor
+ GLOBAL| CPU model name                          AMD EPYC 7763 64-Core Processor
 
  MEMORY| system memory details [Kb]
  MEMORY|                        rank 0           min           max       average
- MEMORY| MemTotal            526933628     526933628     526933628     526933628
- MEMORY| MemFree             193714944     193714944     193714944     193714944
- MEMORY| Buffers                   580           580           580           580
- MEMORY| Cached               69374380      69374380      69374380      69374380
- MEMORY| Slab                 40414332      40414332      40414332      40414332
- MEMORY| SReclaimable         34390608      34390608      34390608      34390608
- MEMORY| MemLikelyFree       287477328     287477328     287477328     287477328
+ MEMORY| MemTotal            527666912     527666912     527666912     527666912
+ MEMORY| MemFree             461015936     461015936     461015936     461015936
+ MEMORY| Buffers                380800        380800        380800        380800
+ MEMORY| Cached               13910028      13910028      13910028      13910028
+ MEMORY| Slab                 13618740      13618740      13618740      13618740
+ MEMORY| SReclaimable          6639280       6639280       6639280       6639280
+ MEMORY| MemLikelyFree       473759376     473759376     473759376     473759376
 
  GLOBAL| FFT backend in use                                                 FFTW
  GLOBAL| FFTW guru interface                                                   T
@@ -99,7 +99,7 @@
  GENERATE|  Number of UB generated:                                            2
  GENERATE|  Preliminary Number of Torsions generated:                          0
 
- *** WARNING in qs_kind_types.F:2525 :: Information provided in the input ***
+ *** WARNING in qs_kind_types.F:2542 :: Information provided in the input ***
  *** file regarding BASIS for KIND <O> will be ignored!                   ***
 
 
@@ -196,39 +196,37 @@
      9 OT CG       0.14E+00    0.0     0.00000123       -11.5387476656 -1.49E-10
      - OT LS       0.12E+00    0.0                      -11.5387476656
     10 OT CG       0.12E+00    0.0     0.00000033       -11.5387476656 -1.14E-11
-     - OT LS       0.12E+00    0.0                      -11.5387476656
-    11 OT CG       0.12E+00    0.0     0.00000006       -11.5387476656 -8.67E-13
-     - OT LS       0.15E+00    0.0                      -11.5387476656
-    12 OT CG       0.15E+00    0.0     0.00000001       -11.5387476656 -3.55E-14
-     - OT LS       0.31E+00    0.0                      -11.5387476656
-    13 OT CG       0.31E+00    0.0     0.00000001       -11.5387476656  5.33E-15
-     - OT LS       0.81E-01    0.0                      -11.5387476656
-    14 OT CG       0.81E-01    0.0     4.0895E-09       -11.5387476656 -7.11E-15
+     - OT LS       0.13E+00    0.0                      -11.5387476656
+    11 OT CG       0.13E+00    0.0     0.00000006       -11.5387476656 -8.69E-13
+     - OT LS       0.11E+00    0.0                      -11.5387476656
+    12 OT CG       0.11E+00    0.0     0.00000002       -11.5387476656 -3.91E-14
+    13 OT LS       0.15E+00    0.0     0.00000002       -11.5387476656 -1.78E-15
+    14 OT CG       0.15E+00    0.0     6.4654E-09       -11.5387476656  8.88E-15
 
   *** SCF run converged in    14 steps ***
 
 
-  Core Hamiltonian energy:                                    -11.69122145120578
+  Core Hamiltonian energy:                                    -11.69122145226624
   Repulsive potential energy:                                   0.05163004584815
-  Electronic energy:                                            0.10134502809840
-  DFTB3 3rd order energy:                                       0.00010157000266
+  Electronic energy:                                            0.10134502915739
+  DFTB3 3rd order energy:                                       0.00010157000413
   Dispersion energy:                                           -0.00060285838994
   Correction for halogen bonding:                               0.00000000000000
 
-  Total energy:                                               -11.53874766564653
+  Total energy:                                               -11.53874766564652
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110219882767844
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110219882767838
 
  FORCES| Atomic forces [hartree/bohr]
  FORCES|   Atom     x                   y                   z                   |f|
- FORCES|      1  5.856825691092E-01  7.658027644259E-01  1.663355980148E-11   9.640943655891E-01
- FORCES|      2  1.091483113110E+00 -1.460034208526E+00 -5.927897454919E-12   1.822919437680E+00
- FORCES|      3 -1.678264561227E+00  6.936091397905E-01 -1.479242905340E-11   1.815947569802E+00
- FORCES|      4 -1.345548553822E+00  1.339728481775E-03  4.965250320430E-11   1.345549220788E+00
- FORCES|      5  6.733237164121E-01 -3.587120866523E-04  2.760707310183E+00   2.841631539848E+00
- FORCES|      6  6.733237164178E-01 -3.587120850362E-04 -2.760707310229E+00   2.841631539893E+00
- FORCES| Sum     4.440892098501E-16 -1.180696165837E-16  0.000000000000E+00
- FORCES| Total atomic force                                                   4.595167686445E-16
+ FORCES|      1  5.856825687645E-01  7.658027659474E-01  1.683099112970E-11   9.640943665882E-01
+ FORCES|      2  1.091483114258E+00 -1.460034208870E+00 -5.938784211842E-12   1.822919438643E+00
+ FORCES|      3 -1.678264562240E+00  6.936091386050E-01 -1.387606034722E-11   1.815947570285E+00
+ FORCES|      4 -1.345548554805E+00  1.339728505500E-03  7.113802136382E-11   1.345549221772E+00
+ FORCES|      5  6.733237169917E-01 -3.587120942587E-04  2.760707310686E+00   2.841631540473E+00
+ FORCES|      6  6.733237170304E-01 -3.587120938667E-04 -2.760707310754E+00   2.841631540548E+00
+ FORCES| Sum     3.330669073875E-16 -8.955509944730E-17  0.000000000000E+00
+ FORCES| Total atomic force                                                   3.448966231115E-16
 
  Extrapolation method: ASPC
 
@@ -263,19 +261,19 @@
      - OT LS       0.23E+00    0.0                      -11.5387563126
      4 OT CG       0.23E+00    0.0     0.00000021       -11.5387563126 -1.34E-11
      - OT LS       0.15E+00    0.0                      -11.5387563126
-     5 OT CG       0.15E+00    0.0     0.00000005       -11.5387563126 -4.35E-13
-     - OT LS       0.22E+00    0.0                      -11.5387563126
-     6 OT CG       0.22E+00    0.0     0.00000001       -11.5387563126 -3.02E-14
-     - OT LS       0.43E+00    0.0                      -11.5387563126
-     7 OT CG       0.43E+00    0.0     9.9443E-09       -11.5387563126  0.00E+00
+     5 OT CG       0.15E+00    0.0     0.00000005       -11.5387563126 -4.37E-13
+     6 OT LS       0.22E+00    0.0     0.00000005       -11.5387563126 -2.66E-14
+     7 OT CG       0.22E+00    0.0     0.00000001       -11.5387563126 -1.78E-15
+     8 OT LS       0.22E+00    0.0     0.00000001       -11.5387563126  0.00E+00
+     9 OT CG       0.22E+00    0.0     1.1180E-09       -11.5387563126 -1.78E-15
 
-  *** SCF run converged in     7 steps ***
+  *** SCF run converged in     9 steps ***
 
 
-  Core Hamiltonian energy:                                    -11.69125044970454
+  Core Hamiltonian energy:                                    -11.69125044846635
   Repulsive potential energy:                                   0.05165369856826
-  Electronic energy:                                            0.10134173429282
-  DFTB3 3rd order energy:                                       0.00010157633182
+  Electronic energy:                                            0.10134173305558
+  DFTB3 3rd order energy:                                       0.00010157633088
   Dispersion energy:                                           -0.00060287206168
   Correction for halogen bonding:                               0.00000000000000
 
@@ -319,22 +317,22 @@
      5 OT CG       0.15E+00    0.0     0.00000014       -11.5387389085 -3.91E-12
      - OT LS       0.22E+00    0.0                      -11.5387389085
      6 OT CG       0.22E+00    0.0     0.00000003       -11.5387389085 -2.63E-13
-     - OT LS       0.26E+00    0.0                      -11.5387389085
-     7 OT CG       0.26E+00    0.0     7.2796E-09       -11.5387389085 -1.24E-14
+     7 OT LS       0.22E+00    0.0     0.00000003       -11.5387389085 -1.07E-14
+     8 OT CG       0.22E+00    0.0     3.3263E-09       -11.5387389085 -1.78E-15
 
-  *** SCF run converged in     7 steps ***
+  *** SCF run converged in     8 steps ***
 
 
-  Core Hamiltonian energy:                                    -11.69119241961025
+  Core Hamiltonian energy:                                    -11.69119241995202
   Repulsive potential energy:                                   0.05160646353856
-  Electronic energy:                                            0.10134832860226
-  DFTB3 3rd order energy:                                       0.00010156368511
+  Electronic energy:                                            0.10134832894375
+  DFTB3 3rd order energy:                                       0.00010156368539
   Dispersion energy:                                           -0.00060284472408
   Correction for halogen bonding:                               0.00000000000000
 
   Total energy:                                               -11.53873890850840
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.109925612558342
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.109925612558346
 
  DEBUG| Atom    E(x + 0.0005)    E(x - 0.0005)     f(numerical)    f(analytical)
  DEBUG|    1     -11.11051129     -11.10992561       0.58568236       0.58568257
@@ -375,30 +373,24 @@
      5 OT CG       0.15E+00    0.0     0.00000022       -11.5387643988 -1.14E-11
      - OT LS       0.23E+00    0.0                      -11.5387643988
      6 OT CG       0.23E+00    0.0     0.00000005       -11.5387643988 -7.34E-13
-     - OT LS       0.26E+00    0.0                      -11.5387643988
-     7 OT CG       0.26E+00    0.0     0.00000001       -11.5387643988 -3.55E-14
-     - OT LS       0.53E+00    0.0                      -11.5387643988
-     8 OT CG       0.53E+00    0.0     0.00000002       -11.5387643988  1.78E-15
-     - OT LS       0.23E+00    0.0                      -11.5387643988
-     9 OT CG       0.23E+00    0.0     0.00000001       -11.5387643988  0.00E+00
-     - OT LS       0.92E+00    0.0                      -11.5387643988
-    10 OT CG       0.92E+00    0.0     0.00000004       -11.5387643988  1.60E-14
-     - OT LS       0.21E+00    0.0                      -11.5387643988
-    11 OT CG       0.21E+00    0.0     9.5043E-09       -11.5387643988 -1.78E-14
+     - OT LS       0.25E+00    0.0                      -11.5387643988
+     7 OT CG       0.25E+00    0.0     0.00000001       -11.5387643988 -3.55E-14
+     8 OT LS       0.85E-01    0.0     0.00000001       -11.5387643988  1.78E-15
+     9 OT CG       0.85E-01    0.0     9.5648E-09       -11.5387643988 -1.78E-15
 
-  *** SCF run converged in    11 steps ***
+  *** SCF run converged in     9 steps ***
 
 
-  Core Hamiltonian energy:                                    -11.69126687508363
+  Core Hamiltonian energy:                                    -11.69126688022491
   Repulsive potential energy:                                   0.05166050761269
-  Electronic energy:                                            0.10134324359343
-  DFTB3 3rd order energy:                                       0.00010158224779
+  Electronic energy:                                            0.10134324872839
+  DFTB3 3rd order energy:                                       0.00010158225412
   Dispersion energy:                                           -0.00060285712986
   Correction for halogen bonding:                               0.00000000000000
 
   Total energy:                                               -11.53876439875957
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110601508694346
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110601508694337
 
  Extrapolation method: ASPC
 
@@ -435,26 +427,26 @@
      - OT LS       0.16E+00    0.0                      -11.5387308338
      5 OT CG       0.16E+00    0.0     0.00000025       -11.5387308338 -1.78E-11
      - OT LS       0.24E+00    0.0                      -11.5387308338
-     6 OT CG       0.24E+00    0.0     0.00000005       -11.5387308338 -9.93E-13
-     - OT LS       0.21E+00    0.0                      -11.5387308338
-     7 OT CG       0.21E+00    0.0     4.7404E-09       -11.5387308338 -3.02E-14
+     6 OT CG       0.24E+00    0.0     0.00000005       -11.5387308338 -9.95E-13
+     - OT LS       0.20E+00    0.0                      -11.5387308338
+     7 OT CG       0.20E+00    0.0     4.5958E-09       -11.5387308338 -2.84E-14
 
   *** SCF run converged in     7 steps ***
 
 
-  Core Hamiltonian energy:                                    -11.69117599078604
+  Core Hamiltonian energy:                                    -11.69117599082146
   Repulsive potential energy:                                   0.05159964439318
-  Electronic energy:                                            0.10134681449660
-  DFTB3 3rd order energy:                                       0.00010155776540
+  Electronic energy:                                            0.10134681453207
+  DFTB3 3rd order energy:                                       0.00010155776535
   Dispersion energy:                                           -0.00060285965553
   Correction for halogen bonding:                               0.00000000000000
 
   Total energy:                                               -11.53873083378640
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.109835705942004
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.109835705942006
 
  DEBUG| Atom    E(y + 0.0005)    E(y - 0.0005)     f(numerical)    f(analytical)
- DEBUG|    1     -11.11060151     -11.10983571       0.76580275       0.76580276
+ DEBUG|    1     -11.11060151     -11.10983571       0.76580275       0.76580277
 
  Extrapolation method: ASPC
 
@@ -487,29 +479,29 @@
      - OT LS       0.15E+00    0.0                      -11.5387476510
      3 OT CG       0.15E+00    0.0     0.00000521       -11.5387476609 -2.77E-08
      - OT LS       0.24E+00    0.0                      -11.5387476613
-     4 OT CG       0.24E+00    0.0     0.00000157       -11.5387476613 -4.11E-10
+     4 OT CG       0.24E+00    0.0     0.00000158       -11.5387476613 -4.11E-10
      - OT LS       0.15E+00    0.0                      -11.5387476613
      5 OT CG       0.15E+00    0.0     0.00000034       -11.5387476614 -2.39E-11
      - OT LS       0.27E+00    0.0                      -11.5387476614
      6 OT CG       0.27E+00    0.0     0.00000005       -11.5387476614 -1.97E-12
-     - OT LS       0.24E+00    0.0                      -11.5387476614
-     7 OT CG       0.24E+00    0.0     0.00000001       -11.5387476614 -3.91E-14
-     - OT LS       0.37E+00    0.0                      -11.5387476614
-     8 OT CG       0.37E+00    0.0     6.8213E-09       -11.5387476614 -1.78E-15
+     - OT LS       0.22E+00    0.0                      -11.5387476614
+     7 OT CG       0.22E+00    0.0     0.00000001       -11.5387476614 -3.73E-14
+     8 OT LS       0.27E+00    0.0     0.00000001       -11.5387476614 -3.55E-15
+     9 OT CG       0.27E+00    0.0     3.1993E-09       -11.5387476614  0.00E+00
 
-  *** SCF run converged in     8 steps ***
+  *** SCF run converged in     9 steps ***
 
 
-  Core Hamiltonian energy:                                    -11.69122144102700
+  Core Hamiltonian energy:                                    -11.69122144133413
   Repulsive potential energy:                                   0.05163003753621
-  Electronic energy:                                            0.10134503052321
-  DFTB3 3rd order energy:                                       0.00010157000259
+  Electronic energy:                                            0.10134503083010
+  DFTB3 3rd order energy:                                       0.00010157000283
   Dispersion energy:                                           -0.00060285838972
   Correction for halogen bonding:                               0.00000000000000
 
   Total energy:                                               -11.53874766135472
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110219778475997
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110219778475994
 
  Extrapolation method: ASPC
 
@@ -549,29 +541,29 @@
      6 OT CG       0.22E+00    0.0     0.00000008       -11.5387476614 -6.15E-12
      - OT LS       0.25E+00    0.0                      -11.5387476614
      7 OT CG       0.25E+00    0.0     0.00000002       -11.5387476614 -9.06E-14
-     - OT LS       0.21E+00    0.0                      -11.5387476614
-     8 OT CG       0.21E+00    0.0     4.5269E-09       -11.5387476614 -7.11E-15
+     8 OT LS       0.20E+00    0.0     0.00000002       -11.5387476614 -7.11E-15
+     9 OT CG       0.20E+00    0.0     4.0440E-09       -11.5387476614 -3.55E-15
 
-  *** SCF run converged in     8 steps ***
+  *** SCF run converged in     9 steps ***
 
 
-  Core Hamiltonian energy:                                    -11.69122144141438
+  Core Hamiltonian energy:                                    -11.69122144143209
   Repulsive potential energy:                                   0.05163003753621
-  Electronic energy:                                            0.10134503091006
-  DFTB3 3rd order energy:                                       0.00010157000259
+  Electronic energy:                                            0.10134503092770
+  DFTB3 3rd order energy:                                       0.00010157000265
   Dispersion energy:                                           -0.00060285838972
   Correction for halogen bonding:                               0.00000000000000
 
   Total energy:                                               -11.53874766135525
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110219778476527
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110219778476528
 
  DEBUG| Atom    E(z + 0.0005)    E(z - 0.0005)     f(numerical)    f(analytical)
  DEBUG|    1     -11.11021978     -11.11021978      -0.00000000       0.00000000
 
  DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
  DEBUG|    1      x          0.58568236      0.58568257   0.00000021       -0.00
- DEBUG|    1      y          0.76580275      0.76580276   0.00000001       -0.00
+ DEBUG|    1      y          0.76580275      0.76580277   0.00000001       -0.00
  DEBUG|    1      z         -0.00000000      0.00000000   0.00000000           -
 
  Extrapolation method: ASPC
@@ -611,17 +603,17 @@
      - OT LS       0.16E+00    0.0                      -11.5387517265
      6 OT CG       0.16E+00    0.0     0.00000007       -11.5387517265 -2.95E-12
      - OT LS       0.21E+00    0.0                      -11.5387517265
-     7 OT CG       0.21E+00    0.0     0.00000002       -11.5387517265 -6.75E-14
-     - OT LS       0.18E+00    0.0                      -11.5387517265
-     8 OT CG       0.18E+00    0.0     6.9702E-09       -11.5387517265 -7.11E-15
+     7 OT CG       0.21E+00    0.0     0.00000002       -11.5387517265 -7.11E-14
+     8 OT LS       0.25E+00    0.0     0.00000002       -11.5387517265 -5.33E-15
+     9 OT CG       0.25E+00    0.0     4.4026E-09       -11.5387517265  1.78E-15
 
-  *** SCF run converged in     8 steps ***
+  *** SCF run converged in     9 steps ***
 
 
-  Core Hamiltonian energy:                                    -11.69123249921409
+  Core Hamiltonian energy:                                    -11.69123249853022
   Repulsive potential energy:                                   0.05163785251191
-  Electronic energy:                                            0.10134422049463
-  DFTB3 3rd order energy:                                       0.00010156970971
+  Electronic energy:                                            0.10134421981161
+  DFTB3 3rd order energy:                                       0.00010156970887
   Dispersion energy:                                           -0.00060287001430
   Correction for halogen bonding:                               0.00000000000000
 
@@ -664,29 +656,25 @@
      - OT LS       0.25E+00    0.0                      -11.5387435856
      5 OT CG       0.25E+00    0.0     0.00000024       -11.5387435856 -1.96E-11
      - OT LS       0.16E+00    0.0                      -11.5387435856
-     6 OT CG       0.16E+00    0.0     0.00000005       -11.5387435856 -5.72E-13
-     - OT LS       0.22E+00    0.0                      -11.5387435856
-     7 OT CG       0.22E+00    0.0     0.00000002       -11.5387435856 -3.55E-14
-     - OT LS       0.17E+00    0.0                      -11.5387435856
-     8 OT CG       0.17E+00    0.0     0.00000001       -11.5387435856 -1.78E-15
-     - OT LS       0.68E+00    0.0                      -11.5387435856
-     9 OT CG       0.68E+00    0.0     0.00000005       -11.5387435856  1.78E-14
-     - OT LS       0.14E+00    0.0                      -11.5387435856
-    10 OT CG       0.14E+00    0.0     7.7775E-09       -11.5387435856 -1.78E-14
+     6 OT CG       0.16E+00    0.0     0.00000005       -11.5387435856 -5.77E-13
+     - OT LS       0.20E+00    0.0                      -11.5387435856
+     7 OT CG       0.20E+00    0.0     0.00000002       -11.5387435856 -3.38E-14
+     8 OT LS       0.22E+00    0.0     0.00000002       -11.5387435856 -3.55E-15
+     9 OT CG       0.22E+00    0.0     5.3035E-09       -11.5387435856 -1.78E-15
 
-  *** SCF run converged in    10 steps ***
+  *** SCF run converged in     9 steps ***
 
 
-  Core Hamiltonian energy:                                    -11.69121039070770
+  Core Hamiltonian energy:                                    -11.69121038936788
   Repulsive potential energy:                                   0.05162223594819
-  Electronic energy:                                            0.10134584562617
-  DFTB3 3rd order energy:                                       0.00010157030746
+  Electronic energy:                                            0.10134584428938
+  DFTB3 3rd order energy:                                       0.00010157030442
   Dispersion energy:                                           -0.00060284676601
   Correction for halogen bonding:                               0.00000000000000
 
   Total energy:                                               -11.53874358559190
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.109673209588728
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.109673209588731
 
  DEBUG| Atom    E(x + 0.0005)    E(x - 0.0005)     f(numerical)    f(analytical)
  DEBUG|    2     -11.11076469     -11.10967321       1.09148338       1.09148311
@@ -724,21 +712,21 @@
      - OT LS       0.21E+00    0.0                      -11.5387313052
      4 OT CG       0.21E+00    0.0     0.00000083       -11.5387313052 -2.32E-10
      - OT LS       0.22E+00    0.0                      -11.5387313052
-     5 OT CG       0.22E+00    0.0     0.00000034       -11.5387313052 -9.40E-12
+     5 OT CG       0.22E+00    0.0     0.00000034       -11.5387313052 -9.41E-12
      - OT LS       0.18E+00    0.0                      -11.5387313052
-     6 OT CG       0.18E+00    0.0     0.00000005       -11.5387313052 -1.29E-12
-     - OT LS       0.25E+00    0.0                      -11.5387313052
-     7 OT CG       0.25E+00    0.0     0.00000001       -11.5387313052 -4.26E-14
-     - OT LS       0.20E+00    0.0                      -11.5387313052
-     8 OT CG       0.20E+00    0.0     4.7128E-09       -11.5387313052  0.00E+00
+     6 OT CG       0.18E+00    0.0     0.00000005       -11.5387313052 -1.30E-12
+     - OT LS       0.21E+00    0.0                      -11.5387313052
+     7 OT CG       0.21E+00    0.0     0.00000001       -11.5387313052 -4.26E-14
+     8 OT LS       0.25E+00    0.0     0.00000001       -11.5387313052  1.78E-15
+     9 OT CG       0.25E+00    0.0     3.9823E-09       -11.5387313052 -1.78E-15
 
-  *** SCF run converged in     8 steps ***
+  *** SCF run converged in     9 steps ***
 
 
-  Core Hamiltonian energy:                                    -11.69117671066778
+  Core Hamiltonian energy:                                    -11.69117671141380
   Repulsive potential energy:                                   0.05159963987660
-  Electronic energy:                                            0.10134706118440
-  DFTB3 3rd order energy:                                       0.00010156071035
+  Electronic energy:                                            0.10134706192978
+  DFTB3 3rd order energy:                                       0.00010156071099
   Dispersion energy:                                           -0.00060285630780
   Correction for halogen bonding:                               0.00000000000000
 
@@ -773,7 +761,7 @@
   ------------------------------------------------------------------------------
      1 OT CG       0.80E-01    0.0     0.00013471       -11.5387636254 -1.15E+01
      - OT LS       0.27E+00    0.0                      -11.5387637832
-     2 OT CG       0.27E+00    0.0     0.00002515       -11.5387639333 -3.08E-07
+     2 OT CG       0.27E+00    0.0     0.00002515       -11.5387639332 -3.08E-07
      - OT LS       0.14E+00    0.0                      -11.5387639350
      3 OT CG       0.14E+00    0.0     0.00000252       -11.5387639391 -5.85E-09
      - OT LS       0.25E+00    0.0                      -11.5387639392
@@ -781,23 +769,23 @@
      - OT LS       0.15E+00    0.0                      -11.5387639392
      5 OT CG       0.15E+00    0.0     0.00000018       -11.5387639392 -5.47E-12
      - OT LS       0.25E+00    0.0                      -11.5387639392
-     6 OT CG       0.25E+00    0.0     0.00000003       -11.5387639392 -4.87E-13
-     - OT LS       0.21E+00    0.0                      -11.5387639392
-     7 OT CG       0.21E+00    0.0     7.5398E-09       -11.5387639392 -1.42E-14
+     6 OT CG       0.25E+00    0.0     0.00000003       -11.5387639392 -4.90E-13
+     7 OT LS       0.24E+00    0.0     0.00000003       -11.5387639392 -1.24E-14
+     8 OT CG       0.24E+00    0.0     7.3581E-09       -11.5387639392 -3.55E-15
 
-  *** SCF run converged in     7 steps ***
+  *** SCF run converged in     8 steps ***
 
 
-  Core Hamiltonian energy:                                    -11.69126617625043
+  Core Hamiltonian energy:                                    -11.69126617691109
   Repulsive potential energy:                                   0.05166052045550
-  Electronic energy:                                            0.10134299775770
-  DFTB3 3rd order energy:                                       0.00010157930613
+  Electronic energy:                                            0.10134299841717
+  DFTB3 3rd order energy:                                       0.00010157930732
   Dispersion energy:                                           -0.00060286047739
   Correction for halogen bonding:                               0.00000000000000
 
   Total energy:                                               -11.53876393920849
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110948180926812
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110948180926806
 
  DEBUG| Atom    E(y + 0.0005)    E(y - 0.0005)     f(numerical)    f(analytical)
  DEBUG|    2     -11.10948815     -11.11094818      -1.46003435      -1.46003421
@@ -827,7 +815,7 @@
 
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
-     1 OT CG       0.80E-01    0.0     0.00014338       -11.5387473238 -1.15E+01
+     1 OT CG       0.80E-01    0.0     0.00014338       -11.5387473237 -1.15E+01
      - OT LS       0.25E+00    0.0                      -11.5387475004
      2 OT CG       0.25E+00    0.0     0.00003516       -11.5387476512 -3.27E-07
      - OT LS       0.15E+00    0.0                      -11.5387476582
@@ -837,17 +825,17 @@
      - OT LS       0.15E+00    0.0                      -11.5387476634
      5 OT CG       0.15E+00    0.0     0.00000021       -11.5387476634 -6.21E-12
      - OT LS       0.25E+00    0.0                      -11.5387476634
-     6 OT CG       0.25E+00    0.0     0.00000004       -11.5387476634 -7.19E-13
+     6 OT CG       0.25E+00    0.0     0.00000004       -11.5387476634 -7.14E-13
      - OT LS       0.19E+00    0.0                      -11.5387476634
-     7 OT CG       0.19E+00    0.0     8.5315E-09       -11.5387476634 -2.13E-14
+     7 OT CG       0.19E+00    0.0     8.4219E-09       -11.5387476634 -2.31E-14
 
   *** SCF run converged in     7 steps ***
 
 
-  Core Hamiltonian energy:                                    -11.69122144733605
+  Core Hamiltonian energy:                                    -11.69122144689685
   Repulsive potential energy:                                   0.05163004169099
-  Electronic energy:                                            0.10134503061932
-  DFTB3 3rd order energy:                                       0.00010157000486
+  Electronic energy:                                            0.10134503018110
+  DFTB3 3rd order energy:                                       0.00010157000389
   Dispersion energy:                                           -0.00060285838969
   Correction for halogen bonding:                               0.00000000000000
 
@@ -892,25 +880,23 @@
      - OT LS       0.21E+00    0.0                      -11.5387476634
      6 OT CG       0.21E+00    0.0     0.00000007       -11.5387476634 -2.38E-12
      - OT LS       0.22E+00    0.0                      -11.5387476634
-     7 OT CG       0.22E+00    0.0     0.00000001       -11.5387476634 -5.86E-14
-     - OT LS       0.38E+00    0.0                      -11.5387476634
-     8 OT CG       0.38E+00    0.0     0.00000001       -11.5387476634 -1.78E-15
-     - OT LS       0.26E+00    0.0                      -11.5387476634
-     9 OT CG       0.26E+00    0.0     3.6749E-09       -11.5387476634 -1.78E-15
+     7 OT CG       0.22E+00    0.0     0.00000001       -11.5387476634 -6.39E-14
+     8 OT LS       0.23E+00    0.0     0.00000001       -11.5387476634 -5.33E-15
+     9 OT CG       0.23E+00    0.0     2.0121E-09       -11.5387476634  1.78E-15
 
   *** SCF run converged in     9 steps ***
 
 
-  Core Hamiltonian energy:                                    -11.69122144762103
+  Core Hamiltonian energy:                                    -11.69122144693843
   Repulsive potential energy:                                   0.05163004169099
-  Electronic energy:                                            0.10134503090378
-  DFTB3 3rd order energy:                                       0.00010157000555
+  Electronic energy:                                            0.10134503022274
+  DFTB3 3rd order energy:                                       0.00010157000399
   Dispersion energy:                                           -0.00060285838969
   Correction for halogen bonding:                               0.00000000000000
 
   Total energy:                                               -11.53874766341040
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110219783063329
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110219783063336
 
  DEBUG| Atom    E(z + 0.0005)    E(z - 0.0005)     f(numerical)    f(analytical)
  DEBUG|    2     -11.11021978     -11.11021978       0.00000000      -0.00000000
@@ -945,11 +931,11 @@
 
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
-     1 OT CG       0.80E-01    0.0     0.00015926       -11.5387338239 -1.15E+01
-     - OT LS       0.29E+00    0.0                      -11.5387340475
+     1 OT CG       0.80E-01    0.0     0.00015925       -11.5387338239 -1.15E+01
+     - OT LS       0.29E+00    0.0                      -11.5387340476
      2 OT CG       0.29E+00    0.0     0.00002295       -11.5387342918 -4.68E-07
      - OT LS       0.15E+00    0.0                      -11.5387342928
-     3 OT CG       0.15E+00    0.0     0.00000485       -11.5387342969 -5.12E-09
+     3 OT CG       0.15E+00    0.0     0.00000484       -11.5387342969 -5.12E-09
      - OT LS       0.27E+00    0.0                      -11.5387342972
      4 OT CG       0.27E+00    0.0     0.00000104       -11.5387342973 -4.03E-10
      - OT LS       0.19E+00    0.0                      -11.5387342973
@@ -958,22 +944,22 @@
      6 OT CG       0.19E+00    0.0     0.00000005       -11.5387342973 -2.13E-12
      - OT LS       0.21E+00    0.0                      -11.5387342973
      7 OT CG       0.21E+00    0.0     0.00000001       -11.5387342973 -3.55E-14
-     - OT LS       0.19E+00    0.0                      -11.5387342973
-     8 OT CG       0.19E+00    0.0     2.5398E-09       -11.5387342973  0.00E+00
+     8 OT LS       0.23E+00    0.0     0.00000001       -11.5387342973  0.00E+00
+     9 OT CG       0.23E+00    0.0     2.1606E-09       -11.5387342973 -1.78E-15
 
-  *** SCF run converged in     8 steps ***
+  *** SCF run converged in     9 steps ***
 
 
-  Core Hamiltonian energy:                                    -11.69118181942326
+  Core Hamiltonian energy:                                    -11.69118181983243
   Repulsive potential energy:                                   0.05159865995083
-  Electronic energy:                                            0.10135015918337
-  DFTB3 3rd order energy:                                       0.00010156626473
+  Electronic energy:                                            0.10135015959187
+  DFTB3 3rd order energy:                                       0.00010156626540
   Dispersion energy:                                           -0.00060286329712
   Correction for halogen bonding:                               0.00000000000000
 
-  Total energy:                                               -11.53873429732145
+  Total energy:                                               -11.53873429732146
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.109378656094716
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.109378656094718
 
  Extrapolation method: ASPC
 
@@ -1011,26 +997,24 @@
      5 OT CG       0.19E+00    0.0     0.00000051       -11.5387609412 -2.08E-11
      - OT LS       0.21E+00    0.0                      -11.5387609412
      6 OT CG       0.21E+00    0.0     0.00000010       -11.5387609412 -3.48E-12
-     - OT LS       0.22E+00    0.0                      -11.5387609412
-     7 OT CG       0.22E+00    0.0     0.00000001       -11.5387609412 -1.47E-13
-     - OT LS       0.86E+00    0.0                      -11.5387609412
-     8 OT CG       0.86E+00    0.0     0.00000003       -11.5387609412  1.24E-14
-     - OT LS       0.22E+00    0.0                      -11.5387609412
-     9 OT CG       0.22E+00    0.0     7.7588E-09       -11.5387609412 -1.60E-14
+     - OT LS       0.21E+00    0.0                      -11.5387609412
+     7 OT CG       0.21E+00    0.0     0.00000001       -11.5387609412 -1.49E-13
+     8 OT LS       0.25E+00    0.0     0.00000001       -11.5387609412 -3.55E-15
+     9 OT CG       0.25E+00    0.0     2.6335E-09       -11.5387609412  1.78E-15
 
   *** SCF run converged in     9 steps ***
 
 
-  Core Hamiltonian energy:                                    -11.69126107363283
+  Core Hamiltonian energy:                                    -11.69126107158119
   Repulsive potential energy:                                   0.05166150545209
-  Electronic energy:                                            0.10133990672570
-  DFTB3 3rd order energy:                                       0.00010157375765
+  Electronic energy:                                            0.10133990467721
+  DFTB3 3rd order energy:                                       0.00010157375450
   Dispersion energy:                                           -0.00060285348856
   Correction for halogen bonding:                               0.00000000000000
 
   Total energy:                                               -11.53876094118595
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.111056920718630
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.111056920718626
 
  DEBUG| Atom    E(x + 0.0005)    E(x - 0.0005)     f(numerical)    f(analytical)
  DEBUG|    3     -11.10937866     -11.11105692      -1.67826462      -1.67826456
@@ -1073,22 +1057,22 @@
      6 OT CG       0.21E+00    0.0     0.00000010       -11.5387468823 -2.31E-12
      - OT LS       0.24E+00    0.0                      -11.5387468823
      7 OT CG       0.24E+00    0.0     0.00000001       -11.5387468823 -1.51E-13
-     - OT LS       0.15E+00    0.0                      -11.5387468823
-     8 OT CG       0.15E+00    0.0     6.5332E-09       -11.5387468823  0.00E+00
+     8 OT LS       0.26E+00    0.0     0.00000001       -11.5387468823 -5.33E-15
+     9 OT CG       0.26E+00    0.0     2.6893E-09       -11.5387468823  5.33E-15
 
-  *** SCF run converged in     8 steps ***
+  *** SCF run converged in     9 steps ***
 
 
-  Core Hamiltonian energy:                                    -11.69122044912824
+  Core Hamiltonian energy:                                    -11.69122044948788
   Repulsive potential energy:                                   0.05163005037880
-  Electronic energy:                                            0.10134480825580
-  DFTB3 3rd order energy:                                       0.00010156668693
+  Electronic energy:                                            0.10134480861510
+  DFTB3 3rd order energy:                                       0.00010156668725
   Dispersion energy:                                           -0.00060285845627
   Correction for halogen bonding:                               0.00000000000000
 
   Total energy:                                               -11.53874688226299
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110566131167815
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110566131167822
 
  Extrapolation method: ASPC
 
@@ -1115,7 +1099,7 @@
 
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
-     1 OT CG       0.80E-01    0.0     0.00014635       -11.5387480808 -1.15E+01
+     1 OT CG       0.80E-01    0.0     0.00014636       -11.5387480808 -1.15E+01
      - OT LS       0.25E+00    0.0                      -11.5387482656
      2 OT CG       0.25E+00    0.0     0.00002552       -11.5387484291 -3.48E-07
      - OT LS       0.15E+00    0.0                      -11.5387484321
@@ -1124,24 +1108,24 @@
      4 OT CG       0.22E+00    0.0     0.00000101       -11.5387484355 -2.48E-10
      - OT LS       0.16E+00    0.0                      -11.5387484355
      5 OT CG       0.16E+00    0.0     0.00000026       -11.5387484355 -1.04E-11
-     - OT LS       0.21E+00    0.0                      -11.5387484355
-     6 OT CG       0.21E+00    0.0     0.00000006       -11.5387484355 -9.06E-13
+     - OT LS       0.22E+00    0.0                      -11.5387484355
+     6 OT CG       0.22E+00    0.0     0.00000006       -11.5387484355 -9.08E-13
      - OT LS       0.23E+00    0.0                      -11.5387484355
-     7 OT CG       0.23E+00    0.0     8.3117E-09       -11.5387484355 -4.80E-14
+     7 OT CG       0.23E+00    0.0     7.8455E-09       -11.5387484355 -4.80E-14
 
   *** SCF run converged in     7 steps ***
 
 
-  Core Hamiltonian energy:                                    -11.69122243829448
+  Core Hamiltonian energy:                                    -11.69122243816745
   Repulsive potential energy:                                   0.05163003301941
-  Electronic energy:                                            0.10134525473848
-  DFTB3 3rd order energy:                                       0.00010157332352
+  Electronic energy:                                            0.10134525461167
+  DFTB3 3rd order energy:                                       0.00010157332329
   Dispersion energy:                                           -0.00060285832358
   Correction for halogen bonding:                               0.00000000000000
 
   Total energy:                                               -11.53874843553666
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.109872521874440
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.109872521874442
 
  DEBUG| Atom    E(y + 0.0005)    E(y - 0.0005)     f(numerical)    f(analytical)
  DEBUG|    3     -11.11056613     -11.10987252       0.69360929       0.69360914
@@ -1172,32 +1156,32 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
      1 OT CG       0.80E-01    0.0     0.00013754       -11.5387473387 -1.15E+01
-     - OT LS       0.26E+00    0.0                      -11.5387475032
+     - OT LS       0.26E+00    0.0                      -11.5387475031
      2 OT CG       0.26E+00    0.0     0.00002115       -11.5387476589 -3.20E-07
      - OT LS       0.14E+00    0.0                      -11.5387476602
      3 OT CG       0.14E+00    0.0     0.00000270       -11.5387476631 -4.12E-09
      - OT LS       0.23E+00    0.0                      -11.5387476632
      4 OT CG       0.23E+00    0.0     0.00000078       -11.5387476632 -1.09E-10
      - OT LS       0.16E+00    0.0                      -11.5387476632
-     5 OT CG       0.16E+00    0.0     0.00000021       -11.5387476632 -6.25E-12
-     - OT LS       0.21E+00    0.0                      -11.5387476632
-     6 OT CG       0.21E+00    0.0     0.00000004       -11.5387476632 -5.76E-13
-     - OT LS       0.27E+00    0.0                      -11.5387476632
-     7 OT CG       0.27E+00    0.0     9.8680E-09       -11.5387476632 -3.02E-14
+     5 OT CG       0.16E+00    0.0     0.00000021       -11.5387476632 -6.24E-12
+     - OT LS       0.22E+00    0.0                      -11.5387476632
+     6 OT CG       0.22E+00    0.0     0.00000004       -11.5387476632 -5.84E-13
+     - OT LS       0.26E+00    0.0                      -11.5387476632
+     7 OT CG       0.26E+00    0.0     9.6115E-09       -11.5387476632 -3.02E-14
 
   *** SCF run converged in     7 steps ***
 
 
-  Core Hamiltonian energy:                                    -11.69122144592660
+  Core Hamiltonian energy:                                    -11.69122144616079
   Repulsive potential energy:                                   0.05163004169078
-  Electronic energy:                                            0.10134502944380
-  DFTB3 3rd order energy:                                       0.00010157000296
+  Electronic energy:                                            0.10134502967777
+  DFTB3 3rd order energy:                                       0.00010157000319
   Dispersion energy:                                           -0.00060285838990
   Correction for halogen bonding:                               0.00000000000000
 
-  Total energy:                                               -11.53874766317895
+  Total energy:                                               -11.53874766317896
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110219782831892
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110219782831889
 
  Extrapolation method: ASPC
 
@@ -1224,8 +1208,8 @@
 
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
-     1 OT CG       0.80E-01    0.0     0.00013343       -11.5387473428 -1.15E+01
-     - OT LS       0.28E+00    0.0                      -11.5387474990
+     1 OT CG       0.80E-01    0.0     0.00013344       -11.5387473428 -1.15E+01
+     - OT LS       0.28E+00    0.0                      -11.5387474989
      2 OT CG       0.28E+00    0.0     0.00001510       -11.5387476607 -3.18E-07
      - OT LS       0.15E+00    0.0                      -11.5387476615
      3 OT CG       0.15E+00    0.0     0.00000361       -11.5387476630 -2.26E-09
@@ -1233,28 +1217,26 @@
      4 OT CG       0.26E+00    0.0     0.00000072       -11.5387476632 -2.12E-10
      - OT LS       0.18E+00    0.0                      -11.5387476632
      5 OT CG       0.18E+00    0.0     0.00000027       -11.5387476632 -5.95E-12
-     - OT LS       0.22E+00    0.0                      -11.5387476632
-     6 OT CG       0.22E+00    0.0     0.00000007       -11.5387476632 -9.97E-13
-     - OT LS       0.19E+00    0.0                      -11.5387476632
-     7 OT CG       0.19E+00    0.0     0.00000001       -11.5387476632 -5.68E-14
-     - OT LS       0.77E+00    0.0                      -11.5387476632
-     8 OT CG       0.77E+00    0.0     0.00000003       -11.5387476632  8.88E-15
      - OT LS       0.21E+00    0.0                      -11.5387476632
-     9 OT CG       0.21E+00    0.0     7.6496E-09       -11.5387476632 -1.42E-14
+     6 OT CG       0.21E+00    0.0     0.00000007       -11.5387476632 -9.97E-13
+     - OT LS       0.20E+00    0.0                      -11.5387476632
+     7 OT CG       0.20E+00    0.0     0.00000001       -11.5387476632 -5.68E-14
+     8 OT LS       0.25E+00    0.0     0.00000001       -11.5387476632 -1.07E-14
+     9 OT CG       0.25E+00    0.0     4.0372E-09       -11.5387476632  5.33E-15
 
   *** SCF run converged in     9 steps ***
 
 
-  Core Hamiltonian energy:                                    -11.69122144478125
+  Core Hamiltonian energy:                                    -11.69122144685901
   Repulsive potential energy:                                   0.05163004169078
-  Electronic energy:                                            0.10134502830114
-  DFTB3 3rd order energy:                                       0.00010157000056
+  Electronic energy:                                            0.10134503037572
+  DFTB3 3rd order energy:                                       0.00010157000373
   Dispersion energy:                                           -0.00060285838990
   Correction for halogen bonding:                               0.00000000000000
 
   Total energy:                                               -11.53874766317868
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110219782831612
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110219782831615
 
  DEBUG| Atom    E(z + 0.0005)    E(z - 0.0005)     f(numerical)    f(analytical)
  DEBUG|    3     -11.11021978     -11.11021978       0.00000000      -0.00000000
@@ -1301,25 +1283,21 @@
      - OT LS       0.21E+00    0.0                      -11.5387700092
      6 OT CG       0.21E+00    0.0     0.00000008       -11.5387700092 -1.63E-12
      - OT LS       0.20E+00    0.0                      -11.5387700092
-     7 OT CG       0.20E+00    0.0     0.00000002       -11.5387700092 -7.28E-14
-     - OT LS       0.79E+00    0.0                      -11.5387700092
-     8 OT CG       0.79E+00    0.0     0.00000004       -11.5387700092  1.95E-14
-     - OT LS       0.21E+00    0.0                      -11.5387700092
-     9 OT CG       0.21E+00    0.0     0.00000001       -11.5387700092 -2.66E-14
-     - OT LS       0.13E+00    0.0                      -11.5387700092
-    10 OT CG       0.13E+00    0.0     5.7946E-09       -11.5387700092  0.00E+00
+     7 OT CG       0.20E+00    0.0     0.00000002       -11.5387700092 -7.82E-14
+     8 OT LS       0.24E+00    0.0     0.00000002       -11.5387700092 -1.78E-15
+     9 OT CG       0.24E+00    0.0     4.0083E-09       -11.5387700092 -1.78E-15
 
-  *** SCF run converged in    10 steps ***
+  *** SCF run converged in     9 steps ***
 
 
-  Core Hamiltonian energy:                                    -11.69127728587581
+  Core Hamiltonian energy:                                    -11.69127728697505
   Repulsive potential energy:                                   0.05166858631106
-  Electronic energy:                                            0.10133995865760
-  DFTB3 3rd order energy:                                       0.00010157996165
+  Electronic energy:                                            0.10133995975505
+  DFTB3 3rd order energy:                                       0.00010157996345
   Dispersion energy:                                           -0.00060284823034
   Correction for halogen bonding:                               0.00000000000000
 
-  Total energy:                                               -11.53877000917583
+  Total energy:                                               -11.53877000917584
 
  ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.109546218017005
 
@@ -1350,33 +1328,33 @@
   ------------------------------------------------------------------------------
      1 OT CG       0.80E-01    0.0     0.00017227       -11.5387247242 -1.15E+01
      - OT LS       0.26E+00    0.0                      -11.5387249809
-     2 OT CG       0.26E+00    0.0     0.00004558       -11.5387252133 -4.89E-07
+     2 OT CG       0.26E+00    0.0     0.00004559       -11.5387252133 -4.89E-07
      - OT LS       0.14E+00    0.0                      -11.5387252189
      3 OT CG       0.14E+00    0.0     0.00000776       -11.5387252319 -1.86E-08
      - OT LS       0.25E+00    0.0                      -11.5387252327
-     4 OT CG       0.25E+00    0.0     0.00000118       -11.5387252329 -9.67E-10
+     4 OT CG       0.25E+00    0.0     0.00000118       -11.5387252329 -9.66E-10
      - OT LS       0.24E+00    0.0                      -11.5387252329
      5 OT CG       0.24E+00    0.0     0.00000031       -11.5387252329 -2.16E-11
      - OT LS       0.25E+00    0.0                      -11.5387252329
-     6 OT CG       0.25E+00    0.0     0.00000007       -11.5387252329 -1.50E-12
+     6 OT CG       0.25E+00    0.0     0.00000007       -11.5387252329 -1.49E-12
      - OT LS       0.23E+00    0.0                      -11.5387252329
      7 OT CG       0.23E+00    0.0     0.00000001       -11.5387252329 -6.93E-14
-     - OT LS       0.33E+00    0.0                      -11.5387252329
-     8 OT CG       0.33E+00    0.0     7.6680E-09       -11.5387252329 -1.78E-15
+     8 OT LS       0.21E+00    0.0     0.00000001       -11.5387252329 -3.55E-15
+     9 OT CG       0.21E+00    0.0     3.6321E-09       -11.5387252329 -1.78E-15
 
-  *** SCF run converged in     8 steps ***
+  *** SCF run converged in     9 steps ***
 
 
-  Core Hamiltonian energy:                                    -11.69116557874212
+  Core Hamiltonian energy:                                    -11.69116557882341
   Repulsive potential energy:                                   0.05159155040620
-  Electronic energy:                                            0.10135010391812
-  DFTB3 3rd order energy:                                       0.00010156005731
+  Electronic energy:                                            0.10135010399927
+  DFTB3 3rd order energy:                                       0.00010156005746
   Dispersion energy:                                           -0.00060286855243
   Correction for halogen bonding:                               0.00000000000000
 
   Total energy:                                               -11.53872523291292
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110891766044434
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110891766044437
 
  DEBUG| Atom    E(x + 0.0005)    E(x - 0.0005)     f(numerical)    f(analytical)
  DEBUG|    4     -11.10954622     -11.11089177      -1.34554803      -1.34554855
@@ -1416,25 +1394,25 @@
      - OT LS       0.23E+00    0.0                      -11.5387483310
      5 OT CG       0.23E+00    0.0     0.00000025       -11.5387483310 -2.03E-11
      - OT LS       0.22E+00    0.0                      -11.5387483310
-     6 OT CG       0.22E+00    0.0     0.00000007       -11.5387483310 -8.99E-13
+     6 OT CG       0.22E+00    0.0     0.00000007       -11.5387483310 -9.02E-13
      - OT LS       0.20E+00    0.0                      -11.5387483310
-     7 OT CG       0.20E+00    0.0     0.00000002       -11.5387483310 -7.28E-14
-     - OT LS       0.25E+00    0.0                      -11.5387483310
-     8 OT CG       0.25E+00    0.0     5.3393E-09       -11.5387483310 -5.33E-15
+     7 OT CG       0.20E+00    0.0     0.00000002       -11.5387483310 -6.57E-14
+     8 OT LS       0.23E+00    0.0     0.00000002       -11.5387483310 -7.11E-15
+     9 OT CG       0.23E+00    0.0     4.1183E-09       -11.5387483310 -3.55E-15
 
-  *** SCF run converged in     8 steps ***
+  *** SCF run converged in     9 steps ***
 
 
-  Core Hamiltonian energy:                                    -11.69122205964046
+  Core Hamiltonian energy:                                    -11.69122206020909
   Repulsive potential energy:                                   0.05163003753599
-  Electronic energy:                                            0.10134498002145
-  DFTB3 3rd order energy:                                       0.00010157092088
+  Electronic energy:                                            0.10134498058909
+  DFTB3 3rd order energy:                                       0.00010157092186
   Dispersion energy:                                           -0.00060285979155
   Correction for halogen bonding:                               0.00000000000000
 
   Total energy:                                               -11.53874833095369
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110220698074963
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110220698074961
 
  Extrapolation method: ASPC
 
@@ -1471,25 +1449,25 @@
      - OT LS       0.22E+00    0.0                      -11.5387469912
      5 OT CG       0.22E+00    0.0     0.00000025       -11.5387469912 -1.79E-11
      - OT LS       0.20E+00    0.0                      -11.5387469912
-     6 OT CG       0.20E+00    0.0     0.00000006       -11.5387469912 -7.67E-13
-     - OT LS       0.17E+00    0.0                      -11.5387469912
-     7 OT CG       0.17E+00    0.0     0.00000001       -11.5387469912 -4.44E-14
-     - OT LS       0.16E+00    0.0                      -11.5387469912
-     8 OT CG       0.16E+00    0.0     4.9979E-09       -11.5387469912 -7.11E-15
+     6 OT CG       0.20E+00    0.0     0.00000006       -11.5387469912 -7.62E-13
+     - OT LS       0.19E+00    0.0                      -11.5387469912
+     7 OT CG       0.19E+00    0.0     0.00000001       -11.5387469912 -4.97E-14
+     8 OT LS       0.22E+00    0.0     0.00000001       -11.5387469912 -3.55E-15
+     9 OT CG       0.22E+00    0.0     3.3189E-09       -11.5387469912  1.78E-15
 
-  *** SCF run converged in     8 steps ***
+  *** SCF run converged in     9 steps ***
 
 
-  Core Hamiltonian energy:                                    -11.69122082023150
+  Core Hamiltonian energy:                                    -11.69122081925462
   Repulsive potential energy:                                   0.05163003753599
-  Electronic energy:                                            0.10134507937894
-  DFTB3 3rd order energy:                                       0.00010156907941
+  Electronic energy:                                            0.10134507840348
+  DFTB3 3rd order energy:                                       0.00010156907800
   Dispersion energy:                                           -0.00060285698826
   Correction for halogen bonding:                               0.00000000000000
 
-  Total energy:                                               -11.53874699122542
+  Total energy:                                               -11.53874699122541
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110219358346686
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110219358346683
 
  DEBUG| Atom    E(y + 0.0005)    E(y - 0.0005)     f(numerical)    f(analytical)
  DEBUG|    4     -11.11022070     -11.11021936       0.00133973       0.00133973
@@ -1527,29 +1505,19 @@
      - OT LS       0.25E+00    0.0                      -11.5387476049
      4 OT CG       0.25E+00    0.0     0.00000105       -11.5387476050 -6.22E-10
      - OT LS       0.22E+00    0.0                      -11.5387476050
-     5 OT CG       0.22E+00    0.0     0.00000025       -11.5387476050 -1.55E-11
-     - OT LS       0.18E+00    0.0                      -11.5387476050
-     6 OT CG       0.18E+00    0.0     0.00000005       -11.5387476050 -6.77E-13
-     - OT LS       0.23E+00    0.0                      -11.5387476050
-     7 OT CG       0.23E+00    0.0     0.00000001       -11.5387476050 -3.20E-14
-     - OT LS       0.46E+00    0.0                      -11.5387476050
-     8 OT CG       0.46E+00    0.0     0.00000002       -11.5387476050  5.33E-15
-     - OT LS       0.24E+00    0.0                      -11.5387476050
-     9 OT CG       0.24E+00    0.0     0.00000002       -11.5387476050  0.00E+00
-     - OT LS       0.95E+00    0.0                      -11.5387476050
-    10 OT CG       0.95E+00    0.0     0.00000005       -11.5387476050  2.66E-14
+     5 OT CG       0.22E+00    0.0     0.00000025       -11.5387476050 -1.56E-11
+     - OT LS       0.17E+00    0.0                      -11.5387476050
+     6 OT CG       0.17E+00    0.0     0.00000005       -11.5387476050 -6.80E-13
      - OT LS       0.20E+00    0.0                      -11.5387476050
-    11 OT CG       0.20E+00    0.0     0.00000001       -11.5387476050 -2.84E-14
-     - OT LS       0.28E+00    0.0                      -11.5387476050
-    12 OT CG       0.28E+00    0.0     8.5190E-09       -11.5387476050  0.00E+00
+     7 OT CG       0.20E+00    0.0     7.5490E-09       -11.5387476050 -2.84E-14
 
-  *** SCF run converged in    12 steps ***
+  *** SCF run converged in     7 steps ***
 
 
-  Core Hamiltonian energy:                                    -11.69122144211725
+  Core Hamiltonian energy:                                    -11.69122143910988
   Repulsive potential energy:                                   0.05163008870216
-  Electronic energy:                                            0.10134503678087
-  DFTB3 3rd order energy:                                       0.00010157001684
+  Electronic energy:                                            0.10134503377763
+  DFTB3 3rd order energy:                                       0.00010157001271
   Dispersion energy:                                           -0.00060285839403
   Correction for halogen bonding:                               0.00000000000000
 
@@ -1592,25 +1560,23 @@
      - OT LS       0.27E+00    0.0                      -11.5387476050
      5 OT CG       0.27E+00    0.0     0.00000020       -11.5387476050 -1.61E-11
      - OT LS       0.16E+00    0.0                      -11.5387476050
-     6 OT CG       0.16E+00    0.0     0.00000003       -11.5387476050 -4.10E-13
-     - OT LS       0.41E+00    0.0                      -11.5387476050
-     7 OT CG       0.41E+00    0.0     0.00000004       -11.5387476050  3.55E-15
-     - OT LS       0.17E+00    0.0                      -11.5387476050
-     8 OT CG       0.17E+00    0.0     6.7238E-09       -11.5387476050 -1.78E-14
+     6 OT CG       0.16E+00    0.0     0.00000003       -11.5387476050 -4.17E-13
+     7 OT LS       0.19E+00    0.0     0.00000003       -11.5387476050 -7.11E-15
+     8 OT CG       0.19E+00    0.0     5.0192E-09       -11.5387476050 -3.55E-15
 
   *** SCF run converged in     8 steps ***
 
 
-  Core Hamiltonian energy:                                    -11.69122143922565
+  Core Hamiltonian energy:                                    -11.69122143416387
   Repulsive potential energy:                                   0.05163008870216
-  Electronic energy:                                            0.10134503389335
-  DFTB3 3rd order energy:                                       0.00010157001237
+  Electronic energy:                                            0.10134502883971
+  DFTB3 3rd order energy:                                       0.00010157000423
   Dispersion energy:                                           -0.00060285839403
   Correction for halogen bonding:                               0.00000000000000
 
   Total energy:                                               -11.53874760501180
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110218318268151
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110218318268155
 
  DEBUG| Atom    E(z + 0.0005)    E(z - 0.0005)     f(numerical)    f(analytical)
  DEBUG|    4     -11.11021832     -11.11021832      -0.00000000       0.00000000
@@ -1646,30 +1612,26 @@
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
      1 OT CG       0.80E-01    0.0     0.00018140       -11.5387362131 -1.15E+01
-     - OT LS       0.24E+00    0.0                      -11.5387364943
+     - OT LS       0.24E+00    0.0                      -11.5387364944
      2 OT CG       0.24E+00    0.0     0.00001560       -11.5387367222 -5.09E-07
      - OT LS       0.25E+00    0.0                      -11.5387367260
-     3 OT CG       0.25E+00    0.0     0.00000335       -11.5387367261 -3.86E-09
+     3 OT CG       0.25E+00    0.0     0.00000336       -11.5387367260 -3.86E-09
      - OT LS       0.14E+00    0.0                      -11.5387367261
-     4 OT CG       0.14E+00    0.0     0.00000061       -11.5387367261 -9.98E-11
+     4 OT CG       0.14E+00    0.0     0.00000061       -11.5387367261 -1.00E-10
      - OT LS       0.26E+00    0.0                      -11.5387367262
      5 OT CG       0.26E+00    0.0     0.00000010       -11.5387367262 -6.27E-12
      - OT LS       0.20E+00    0.0                      -11.5387367262
      6 OT CG       0.20E+00    0.0     0.00000002       -11.5387367262 -1.21E-13
-     - OT LS       0.28E+00    0.0                      -11.5387367262
-     7 OT CG       0.28E+00    0.0     0.00000001       -11.5387367262 -7.11E-15
-     - OT LS       0.56E+00    0.0                      -11.5387367262
-     8 OT CG       0.56E+00    0.0     0.00000002       -11.5387367262  1.24E-14
-     - OT LS       0.26E+00    0.0                      -11.5387367262
-     9 OT CG       0.26E+00    0.0     5.9837E-09       -11.5387367262 -1.07E-14
+     7 OT LS       0.19E+00    0.0     0.00000002       -11.5387367262 -7.11E-15
+     8 OT CG       0.19E+00    0.0     4.8708E-09       -11.5387367262  3.55E-15
 
-  *** SCF run converged in     9 steps ***
+  *** SCF run converged in     8 steps ***
 
 
-  Core Hamiltonian energy:                                    -11.69119329482262
+  Core Hamiltonian energy:                                    -11.69119329898999
   Repulsive potential energy:                                   0.05161079660061
-  Electronic energy:                                            0.10134705655035
-  DFTB3 3rd order energy:                                       0.00010156388826
+  Electronic energy:                                            0.10134706071125
+  DFTB3 3rd order energy:                                       0.00010156389473
   Dispersion energy:                                           -0.00060284837287
   Correction for halogen bonding:                               0.00000000000000
 
@@ -1712,27 +1674,23 @@
      - OT LS       0.24E+00    0.0                      -11.5387585648
      5 OT CG       0.24E+00    0.0     0.00000012       -11.5387585648 -2.07E-12
      - OT LS       0.17E+00    0.0                      -11.5387585648
-     6 OT CG       0.17E+00    0.0     0.00000002       -11.5387585648 -1.47E-13
-     - OT LS       0.69E+00    0.0                      -11.5387585648
-     7 OT CG       0.69E+00    0.0     0.00000004       -11.5387585648  1.24E-14
-     - OT LS       0.20E+00    0.0                      -11.5387585648
-     8 OT CG       0.20E+00    0.0     0.00000001       -11.5387585648 -2.31E-14
-     - OT LS       0.16E+00    0.0                      -11.5387585648
-     9 OT CG       0.16E+00    0.0     3.7277E-09       -11.5387585648  1.78E-15
+     6 OT CG       0.17E+00    0.0     0.00000002       -11.5387585648 -1.46E-13
+     7 OT LS       0.24E+00    0.0     0.00000002       -11.5387585648 -8.88E-15
+     8 OT CG       0.24E+00    0.0     4.8607E-09       -11.5387585648  0.00E+00
 
-  *** SCF run converged in     9 steps ***
+  *** SCF run converged in     8 steps ***
 
 
-  Core Hamiltonian energy:                                    -11.69124959359310
+  Core Hamiltonian energy:                                    -11.69124959372672
   Repulsive potential energy:                                   0.05164931759912
-  Electronic energy:                                            0.10134300343145
-  DFTB3 3rd order energy:                                       0.00010157612402
+  Electronic energy:                                            0.10134300356499
+  DFTB3 3rd order energy:                                       0.00010157612410
   Dispersion energy:                                           -0.00060286840904
   Correction for halogen bonding:                               0.00000000000000
 
   Total energy:                                               -11.53875856484755
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.109882856942720
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.109882856942711
 
  DEBUG| Atom    E(x + 0.0005)    E(x - 0.0005)     f(numerical)    f(analytical)
  DEBUG|    5     -11.11055618     -11.10988286       0.67332345       0.67332372
@@ -1762,7 +1720,7 @@
 
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
-     1 OT CG       0.80E-01    0.0     0.00015326       -11.5387471084 -1.15E+01
+     1 OT CG       0.80E-01    0.0     0.00015327       -11.5387471084 -1.15E+01
      - OT LS       0.24E+00    0.0                      -11.5387473095
      2 OT CG       0.24E+00    0.0     0.00003162       -11.5387474754 -3.67E-07
      - OT LS       0.13E+00    0.0                      -11.5387474780
@@ -1771,28 +1729,24 @@
      4 OT CG       0.24E+00    0.0     0.00000045       -11.5387474841 -1.85E-10
      - OT LS       0.20E+00    0.0                      -11.5387474841
      5 OT CG       0.20E+00    0.0     0.00000015       -11.5387474841 -2.59E-12
-     - OT LS       0.19E+00    0.0                      -11.5387474841
-     6 OT CG       0.19E+00    0.0     0.00000003       -11.5387474841 -2.59E-13
-     - OT LS       0.33E+00    0.0                      -11.5387474841
-     7 OT CG       0.33E+00    0.0     0.00000001       -11.5387474841 -1.42E-14
-     - OT LS       0.65E+00    0.0                      -11.5387474841
-     8 OT CG       0.65E+00    0.0     0.00000002       -11.5387474841  1.24E-14
-     - OT LS       0.31E+00    0.0                      -11.5387474841
-     9 OT CG       0.31E+00    0.0     6.5908E-09       -11.5387474841 -1.07E-14
+     - OT LS       0.20E+00    0.0                      -11.5387474841
+     6 OT CG       0.20E+00    0.0     0.00000003       -11.5387474841 -2.66E-13
+     7 OT LS       0.25E+00    0.0     0.00000003       -11.5387474841 -1.24E-14
+     8 OT CG       0.25E+00    0.0     7.4289E-09       -11.5387474841  3.55E-15
 
-  *** SCF run converged in     9 steps ***
+  *** SCF run converged in     8 steps ***
 
 
-  Core Hamiltonian energy:                                    -11.69122127560884
+  Core Hamiltonian energy:                                    -11.69122127790977
   Repulsive potential energy:                                   0.05163004169099
-  Electronic energy:                                            0.10134503941066
-  DFTB3 3rd order energy:                                       0.00010156972492
+  Electronic energy:                                            0.10134504170776
+  DFTB3 3rd order energy:                                       0.00010156972874
   Dispersion energy:                                           -0.00060285932954
   Correction for halogen bonding:                               0.00000000000000
 
-  Total energy:                                               -11.53874748411181
+  Total energy:                                               -11.53874748411182
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110219855347026
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110219855347028
 
  Extrapolation method: ASPC
 
@@ -1827,19 +1781,19 @@
      - OT LS       0.25E+00    0.0                      -11.5387478428
      4 OT CG       0.25E+00    0.0     0.00000057       -11.5387478428 -2.65E-10
      - OT LS       0.20E+00    0.0                      -11.5387478428
-     5 OT CG       0.20E+00    0.0     0.00000017       -11.5387478428 -4.09E-12
+     5 OT CG       0.20E+00    0.0     0.00000017       -11.5387478428 -4.10E-12
      - OT LS       0.19E+00    0.0                      -11.5387478428
-     6 OT CG       0.19E+00    0.0     0.00000003       -11.5387478428 -3.61E-13
-     - OT LS       0.19E+00    0.0                      -11.5387478428
-     7 OT CG       0.19E+00    0.0     8.0790E-09       -11.5387478428 -1.60E-14
+     6 OT CG       0.19E+00    0.0     0.00000003       -11.5387478428 -3.59E-13
+     7 OT LS       0.23E+00    0.0     0.00000003       -11.5387478428 -1.42E-14
+     8 OT CG       0.23E+00    0.0     7.1951E-09       -11.5387478428 -5.33E-15
 
-  *** SCF run converged in     7 steps ***
+  *** SCF run converged in     8 steps ***
 
 
-  Core Hamiltonian energy:                                    -11.69122161616503
+  Core Hamiltonian energy:                                    -11.69122161838567
   Repulsive potential energy:                                   0.05163004169099
-  Electronic energy:                                            0.10134501882024
-  DFTB3 3rd order energy:                                       0.00010157027980
+  Electronic energy:                                            0.10134502103742
+  DFTB3 3rd order energy:                                       0.00010157028325
   Dispersion energy:                                           -0.00060285744990
   Correction for halogen bonding:                               0.00000000000000
 
@@ -1881,25 +1835,25 @@
      - OT LS       0.14E+00    0.0                      -11.5387352547
      3 OT CG       0.14E+00    0.0     0.00000384       -11.5387352582 -3.51E-09
      - OT LS       0.24E+00    0.0                      -11.5387352584
-     4 OT CG       0.24E+00    0.0     0.00000059       -11.5387352584 -2.26E-10
+     4 OT CG       0.24E+00    0.0     0.00000059       -11.5387352584 -2.27E-10
      - OT LS       0.23E+00    0.0                      -11.5387352585
-     5 OT CG       0.23E+00    0.0     0.00000017       -11.5387352585 -4.97E-12
+     5 OT CG       0.23E+00    0.0     0.00000017       -11.5387352585 -4.98E-12
      - OT LS       0.17E+00    0.0                      -11.5387352585
      6 OT CG       0.17E+00    0.0     0.00000003       -11.5387352585 -3.29E-13
-     - OT LS       0.25E+00    0.0                      -11.5387352585
-     7 OT CG       0.25E+00    0.0     7.4162E-09       -11.5387352585 -1.24E-14
+     7 OT LS       0.21E+00    0.0     0.00000003       -11.5387352585 -8.88E-15
+     8 OT CG       0.21E+00    0.0     5.2589E-09       -11.5387352585  1.78E-15
 
-  *** SCF run converged in     7 steps ***
+  *** SCF run converged in     8 steps ***
 
 
-  Core Hamiltonian energy:                                    -11.69118690515687
+  Core Hamiltonian energy:                                    -11.69118690731952
   Repulsive potential energy:                                   0.05160523560673
-  Electronic energy:                                            0.10134770134343
-  DFTB3 3rd order energy:                                       0.00010156661025
+  Electronic energy:                                            0.10134770350271
+  DFTB3 3rd order energy:                                       0.00010156661362
   Dispersion energy:                                           -0.00060285685567
   Correction for halogen bonding:                               0.00000000000000
 
-  Total energy:                                               -11.53873525845213
+  Total energy:                                               -11.53873525845212
 
  ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.111598201696982
 
@@ -1936,25 +1890,25 @@
      - OT LS       0.21E+00    0.0                      -11.5387600074
      4 OT CG       0.21E+00    0.0     0.00000055       -11.5387600074 -3.67E-10
      - OT LS       0.25E+00    0.0                      -11.5387600074
-     5 OT CG       0.25E+00    0.0     0.00000017       -11.5387600074 -4.87E-12
+     5 OT CG       0.25E+00    0.0     0.00000017       -11.5387600074 -4.88E-12
      - OT LS       0.17E+00    0.0                      -11.5387600074
-     6 OT CG       0.17E+00    0.0     0.00000003       -11.5387600074 -3.07E-13
-     - OT LS       0.16E+00    0.0                      -11.5387600074
-     7 OT CG       0.16E+00    0.0     5.5092E-09       -11.5387600074 -8.88E-15
+     6 OT CG       0.17E+00    0.0     0.00000003       -11.5387600074 -3.09E-13
+     7 OT LS       0.19E+00    0.0     0.00000003       -11.5387600074 -7.11E-15
+     8 OT CG       0.19E+00    0.0     3.3753E-09       -11.5387600074 -1.78E-15
 
-  *** SCF run converged in     7 steps ***
+  *** SCF run converged in     8 steps ***
 
 
-  Core Hamiltonian energy:                                    -11.69125597853231
+  Core Hamiltonian energy:                                    -11.69125597869925
   Repulsive potential energy:                                   0.05165489898571
-  Electronic energy:                                            0.10134235863522
-  DFTB3 3rd order energy:                                       0.00010157340107
+  Electronic energy:                                            0.10134235880203
+  DFTB3 3rd order energy:                                       0.00010157340119
   Dispersion energy:                                           -0.00060285992778
   Correction for halogen bonding:                               0.00000000000000
 
-  Total energy:                                               -11.53876000743810
+  Total energy:                                               -11.53876000743811
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.108837494570921
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.108837494570922
 
  DEBUG| Atom    E(z + 0.0005)    E(z - 0.0005)     f(numerical)    f(analytical)
  DEBUG|    5     -11.11159820     -11.10883749       2.76070713       2.76070731
@@ -1999,25 +1953,23 @@
      - OT LS       0.21E+00    0.0                      -11.5387367262
      5 OT CG       0.21E+00    0.0     0.00000014       -11.5387367262 -2.85E-12
      - OT LS       0.19E+00    0.0                      -11.5387367262
-     6 OT CG       0.19E+00    0.0     0.00000003       -11.5387367262 -2.50E-13
-     - OT LS       0.39E+00    0.0                      -11.5387367262
-     7 OT CG       0.39E+00    0.0     0.00000003       -11.5387367262 -7.11E-15
-     - OT LS       0.19E+00    0.0                      -11.5387367262
-     8 OT CG       0.19E+00    0.0     5.7083E-09       -11.5387367262 -7.11E-15
+     6 OT CG       0.19E+00    0.0     0.00000003       -11.5387367262 -2.52E-13
+     7 OT LS       0.21E+00    0.0     0.00000003       -11.5387367262 -1.24E-14
+     8 OT CG       0.21E+00    0.0     5.2710E-09       -11.5387367262  0.00E+00
 
   *** SCF run converged in     8 steps ***
 
 
-  Core Hamiltonian energy:                                    -11.69119329968922
+  Core Hamiltonian energy:                                    -11.69119329683426
   Repulsive potential energy:                                   0.05161079660061
-  Electronic energy:                                            0.10134706140947
-  DFTB3 3rd order energy:                                       0.00010156389574
+  Electronic energy:                                            0.10134705855892
+  DFTB3 3rd order energy:                                       0.00010156389133
   Dispersion energy:                                           -0.00060284837287
   Correction for halogen bonding:                               0.00000000000000
 
   Total energy:                                               -11.53873672615626
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110556180396598
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110556180396596
 
  Extrapolation method: ASPC
 
@@ -2044,7 +1996,7 @@
 
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
-     1 OT CG       0.80E-01    0.0     0.00012550       -11.5387583239 -1.15E+01
+     1 OT CG       0.80E-01    0.0     0.00012551       -11.5387583239 -1.15E+01
      - OT LS       0.23E+00    0.0                      -11.5387584571
      2 OT CG       0.23E+00    0.0     0.00003210       -11.5387585555 -2.32E-07
      - OT LS       0.14E+00    0.0                      -11.5387585607
@@ -2052,25 +2004,25 @@
      - OT LS       0.23E+00    0.0                      -11.5387585648
      4 OT CG       0.23E+00    0.0     0.00000042       -11.5387585648 -2.24E-10
      - OT LS       0.19E+00    0.0                      -11.5387585648
-     5 OT CG       0.19E+00    0.0     0.00000013       -11.5387585648 -2.15E-12
+     5 OT CG       0.19E+00    0.0     0.00000013       -11.5387585648 -2.14E-12
      - OT LS       0.20E+00    0.0                      -11.5387585648
-     6 OT CG       0.20E+00    0.0     0.00000003       -11.5387585648 -2.13E-13
-     - OT LS       0.23E+00    0.0                      -11.5387585648
-     7 OT CG       0.23E+00    0.0     6.8250E-09       -11.5387585648 -1.07E-14
+     6 OT CG       0.20E+00    0.0     0.00000003       -11.5387585648 -2.17E-13
+     7 OT LS       0.23E+00    0.0     0.00000003       -11.5387585648 -1.24E-14
+     8 OT CG       0.23E+00    0.0     6.7025E-09       -11.5387585648 -1.78E-15
 
-  *** SCF run converged in     7 steps ***
+  *** SCF run converged in     8 steps ***
 
 
-  Core Hamiltonian energy:                                    -11.69124959436949
+  Core Hamiltonian energy:                                    -11.69124959416343
   Repulsive potential energy:                                   0.05164931759912
-  Electronic energy:                                            0.10134300420683
-  DFTB3 3rd order energy:                                       0.00010157612504
+  Electronic energy:                                            0.10134300400110
+  DFTB3 3rd order energy:                                       0.00010157612471
   Dispersion energy:                                           -0.00060286840904
   Correction for halogen bonding:                               0.00000000000000
 
   Total energy:                                               -11.53875856484755
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.109882856942708
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.109882856942704
 
  DEBUG| Atom    E(x + 0.0005)    E(x - 0.0005)     f(numerical)    f(analytical)
  DEBUG|    6     -11.11055618     -11.10988286       0.67332345       0.67332372
@@ -2108,29 +2060,25 @@
      - OT LS       0.23E+00    0.0                      -11.5387474841
      4 OT CG       0.23E+00    0.0     0.00000052       -11.5387474841 -1.80E-10
      - OT LS       0.19E+00    0.0                      -11.5387474841
-     5 OT CG       0.19E+00    0.0     0.00000016       -11.5387474841 -3.31E-12
+     5 OT CG       0.19E+00    0.0     0.00000016       -11.5387474841 -3.30E-12
      - OT LS       0.20E+00    0.0                      -11.5387474841
-     6 OT CG       0.20E+00    0.0     0.00000003       -11.5387474841 -3.18E-13
-     - OT LS       0.31E+00    0.0                      -11.5387474841
-     7 OT CG       0.31E+00    0.0     0.00000001       -11.5387474841 -1.42E-14
-     - OT LS       0.62E+00    0.0                      -11.5387474841
-     8 OT CG       0.62E+00    0.0     0.00000002       -11.5387474841  7.11E-15
-     - OT LS       0.32E+00    0.0                      -11.5387474841
-     9 OT CG       0.32E+00    0.0     7.6834E-09       -11.5387474841 -1.24E-14
+     6 OT CG       0.20E+00    0.0     0.00000003       -11.5387474841 -3.20E-13
+     7 OT LS       0.24E+00    0.0     0.00000003       -11.5387474841 -1.60E-14
+     8 OT CG       0.24E+00    0.0     8.5434E-09       -11.5387474841  1.78E-15
 
-  *** SCF run converged in     9 steps ***
+  *** SCF run converged in     8 steps ***
 
 
-  Core Hamiltonian energy:                                    -11.69122127909580
+  Core Hamiltonian energy:                                    -11.69122127666833
   Repulsive potential energy:                                   0.05163004169099
-  Electronic energy:                                            0.10134504289218
-  DFTB3 3rd order energy:                                       0.00010156973034
+  Electronic energy:                                            0.10134504046819
+  DFTB3 3rd order energy:                                       0.00010156972686
   Dispersion energy:                                           -0.00060285932954
   Correction for halogen bonding:                               0.00000000000000
 
-  Total energy:                                               -11.53874748411183
+  Total energy:                                               -11.53874748411182
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110219855347035
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110219855347029
 
  Extrapolation method: ASPC
 
@@ -2167,23 +2115,23 @@
      - OT LS       0.20E+00    0.0                      -11.5387478428
      5 OT CG       0.20E+00    0.0     0.00000018       -11.5387478428 -4.70E-12
      - OT LS       0.19E+00    0.0                      -11.5387478428
-     6 OT CG       0.19E+00    0.0     0.00000004       -11.5387478428 -4.01E-13
-     - OT LS       0.23E+00    0.0                      -11.5387478428
-     7 OT CG       0.23E+00    0.0     8.0213E-09       -11.5387478428 -1.78E-14
+     6 OT CG       0.19E+00    0.0     0.00000004       -11.5387478428 -3.98E-13
+     7 OT LS       0.23E+00    0.0     0.00000004       -11.5387478428 -2.13E-14
+     8 OT CG       0.23E+00    0.0     7.7101E-09       -11.5387478428  1.78E-15
 
-  *** SCF run converged in     7 steps ***
+  *** SCF run converged in     8 steps ***
 
 
-  Core Hamiltonian energy:                                    -11.69122161805030
+  Core Hamiltonian energy:                                    -11.69122161767086
   Repulsive potential energy:                                   0.05163004169099
-  Electronic energy:                                            0.10134502070262
-  DFTB3 3rd order energy:                                       0.00010157028269
+  Electronic energy:                                            0.10134502032377
+  DFTB3 3rd order energy:                                       0.00010157028210
   Dispersion energy:                                           -0.00060285744990
   Correction for halogen bonding:                               0.00000000000000
 
   Total energy:                                               -11.53874784282390
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110220214059119
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.110220214059115
 
  DEBUG| Atom    E(y + 0.0005)    E(y - 0.0005)     f(numerical)    f(analytical)
  DEBUG|    6     -11.11021986     -11.11022021      -0.00035871      -0.00035871
@@ -2222,24 +2170,24 @@
      4 OT CG       0.25E+00    0.0     0.00000042       -11.5387600074 -1.68E-10
      - OT LS       0.21E+00    0.0                      -11.5387600074
      5 OT CG       0.21E+00    0.0     0.00000013       -11.5387600074 -2.37E-12
-     - OT LS       0.19E+00    0.0                      -11.5387600074
-     6 OT CG       0.19E+00    0.0     0.00000002       -11.5387600074 -2.13E-13
-     - OT LS       0.14E+00    0.0                      -11.5387600074
-     7 OT CG       0.14E+00    0.0     6.2376E-09       -11.5387600074 -3.55E-15
+     - OT LS       0.18E+00    0.0                      -11.5387600074
+     6 OT CG       0.18E+00    0.0     0.00000002       -11.5387600074 -2.06E-13
+     7 OT LS       0.19E+00    0.0     0.00000002       -11.5387600074 -7.11E-15
+     8 OT CG       0.19E+00    0.0     4.4702E-09       -11.5387600074 -3.55E-15
 
-  *** SCF run converged in     7 steps ***
+  *** SCF run converged in     8 steps ***
 
 
-  Core Hamiltonian energy:                                    -11.69125598052628
+  Core Hamiltonian energy:                                    -11.69125597697942
   Repulsive potential energy:                                   0.05165489898571
-  Electronic energy:                                            0.10134236062605
-  DFTB3 3rd order energy:                                       0.00010157340414
+  Electronic energy:                                            0.10134235708496
+  DFTB3 3rd order energy:                                       0.00010157339838
   Dispersion energy:                                           -0.00060285992778
   Correction for halogen bonding:                               0.00000000000000
 
   Total energy:                                               -11.53876000743816
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.108837494570984
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.108837494570981
 
  Extrapolation method: ASPC
 
@@ -2276,27 +2224,21 @@
      - OT LS       0.27E+00    0.0                      -11.5387352585
      5 OT CG       0.27E+00    0.0     0.00000009       -11.5387352585 -4.74E-12
      - OT LS       0.19E+00    0.0                      -11.5387352585
-     6 OT CG       0.19E+00    0.0     0.00000001       -11.5387352585 -9.24E-14
-     - OT LS       0.76E+00    0.0                      -11.5387352585
-     7 OT CG       0.76E+00    0.0     0.00000005       -11.5387352585  2.13E-14
-     - OT LS       0.16E+00    0.0                      -11.5387352585
-     8 OT CG       0.16E+00    0.0     0.00000001       -11.5387352585 -2.13E-14
-     - OT LS       0.63E+00    0.0                      -11.5387352585
-     9 OT CG       0.63E+00    0.0     0.00000002       -11.5387352585  3.55E-15
-     - OT LS       0.18E+00    0.0                      -11.5387352585
-    10 OT CG       0.18E+00    0.0     5.6838E-09       -11.5387352585 -5.33E-15
+     6 OT CG       0.19E+00    0.0     0.00000002       -11.5387352585 -9.59E-14
+     7 OT LS       0.18E+00    0.0     0.00000002       -11.5387352585 -3.55E-15
+     8 OT CG       0.18E+00    0.0     4.1491E-09       -11.5387352585  3.55E-15
 
-  *** SCF run converged in    10 steps ***
+  *** SCF run converged in     8 steps ***
 
 
-  Core Hamiltonian energy:                                    -11.69118691070389
+  Core Hamiltonian energy:                                    -11.69118690567284
   Repulsive potential energy:                                   0.05160523560673
-  Electronic energy:                                            0.10134770688177
-  DFTB3 3rd order energy:                                       0.00010156661899
+  Electronic energy:                                            0.10134770185840
+  DFTB3 3rd order energy:                                       0.00010156661131
   Dispersion energy:                                           -0.00060285685567
   Correction for halogen bonding:                               0.00000000000000
 
-  Total energy:                                               -11.53873525845206
+  Total energy:                                               -11.53873525845207
 
  ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.111598201696921
 
@@ -2311,7 +2253,7 @@
  DEBUG|======================== BEGIN OF SUMMARY ===============================
  DEBUG| Atom  Coordinate   f(numerical)   f(analytical)   Difference   Error [%]
  DEBUG|    1      x          0.58568236      0.58568257   0.00000021       -0.00
- DEBUG|    1      y          0.76580275      0.76580276   0.00000001       -0.00
+ DEBUG|    1      y          0.76580275      0.76580277   0.00000001       -0.00
  DEBUG|    1      z         -0.00000000      0.00000000   0.00000000           -
  DEBUG|    2      x          1.09148338      1.09148311  -0.00000027        0.00
  DEBUG|    2      y         -1.46003435     -1.46003421   0.00000014        0.00
@@ -2328,7 +2270,7 @@
  DEBUG|    6      x          0.67332345      0.67332372   0.00000026       -0.00
  DEBUG|    6      y         -0.00035871     -0.00035871  -0.00000000       -0.00
  DEBUG|    6      z         -2.76070713     -2.76070731  -0.00000018       -0.00
- DEBUG| Sum of differences:                               0.00000227        0.00
+ DEBUG| Sum of differences:                               0.00000228        0.00
  DEBUG|======================== END OF SUMMARY =================================
 
  -------------------------------------------------------------------------------
@@ -2339,37 +2281,37 @@
  COUNTER                                    TOTAL       BLAS       SMM       ACC
  flops     4 x     8 x     8                37888       0.0%    100.0%      0.0%     
  flops     2 x     8 x     8                37888       0.0%    100.0%      0.0%     
- flops     4 x     2 x     8               335872       0.0%    100.0%      0.0%     
- flops     2 x     4 x     8               335872       0.0%    100.0%      0.0%     
- flops     2 x     2 x     8               419840       0.0%    100.0%      0.0%     
- flops     4 x     4 x     8               503808       0.0%    100.0%      0.0%     
- flops     4 x     8 x     4              1277952       0.0%    100.0%      0.0%     
- flops     4 x     8 x     2              1277952       0.0%    100.0%      0.0%     
- flops     2 x     8 x     4              1277952       0.0%    100.0%      0.0%     
- flops     2 x     8 x     2              1277952       0.0%    100.0%      0.0%     
- flops     8 x     8 x     8             10785792       0.0%    100.0%      0.0%     
+ flops     4 x     2 x     8               306176       0.0%    100.0%      0.0%     
+ flops     2 x     4 x     8               306176       0.0%    100.0%      0.0%     
+ flops     2 x     2 x     8               382720       0.0%    100.0%      0.0%     
+ flops     4 x     4 x     8               459264       0.0%    100.0%      0.0%     
+ flops     4 x     8 x     4              1220608       0.0%    100.0%      0.0%     
+ flops     4 x     8 x     2              1220608       0.0%    100.0%      0.0%     
+ flops     2 x     8 x     4              1220608       0.0%    100.0%      0.0%     
+ flops     2 x     8 x     2              1220608       0.0%    100.0%      0.0%     
+ flops     8 x     8 x     8             12604416       0.0%    100.0%      0.0%     
  flops inhomo. stacks                           0       0.0%      0.0%      0.0%
- flops total                        17.568768E+06       0.0%    100.0%      0.0%
- flops max/rank                     11.367424E+06       0.0%    100.0%      0.0%
+ flops total                        19.016960E+06       0.0%    100.0%      0.0%
+ flops max/rank                     12.593280E+06       0.0%    100.0%      0.0%
  matmuls inhomo. stacks                         0       0.0%      0.0%      0.0%
- matmuls total                              69459       0.0%    100.0%      0.0%
- number of processed stacks                 35897       0.0%    100.0%      0.0%
+ matmuls total                              68001       0.0%    100.0%      0.0%
+ number of processed stacks                 36313       0.0%    100.0%      0.0%
  average stack size                                     0.0       1.9       0.0
- marketing flops                    18.887680E+06
+ marketing flops                    20.239360E+06
  -------------------------------------------------------------------------------
- # multiplications                           7950
- max memory usage/rank             893.902848E+06
+ # multiplications                           8729
+ max memory usage/rank             900.575232E+06
  # max total images/rank                        2
  # max 3D layers                                1
- # MPI messages exchanged                   15900
+ # MPI messages exchanged                   17458
  MPI messages size (bytes):
-  total size                         5.975552E+06
+  total size                         6.564352E+06
   min size                           0.000000E+00
   max size                           1.024000E+03
-  average size                     375.820892E+00
+  average size                     376.008240E+00
  MPI breakdown and total messages size (bytes):
-             size <=      128                4885                        0
-       128 < size <=     8192               11015                  5975552
+             size <=      128                5235                        0
+       128 < size <=     8192               12223                  6564352
       8192 < size <=    32768                   0                        0
      32768 < size <=   131072                   0                        0
     131072 < size <=  4194304                   0                        0
@@ -2387,10 +2329,10 @@
  -------------------------------------------------------------------------------
  ROUTINE             CALLS      AVE VOLUME [Bytes]
  MP_Bcast               12                     12.
- MP_Allreduce        37147                      8.
- MP_Alltoall         26589                    138.
- MP_ISend            49974                    161.
- MP_IRecv            54450                    119.
+ MP_Allreduce        41154                      8.
+ MP_Alltoall         27797                    132.
+ MP_ISend            54536                    158.
+ MP_IRecv            59924                    120.
  -------------------------------------------------------------------------------
  -------------------------------------------------------------------------------
  -                                                                             -
@@ -2399,16 +2341,16 @@
  -------------------------------------------------------------------------------
  ROUTINE                          CALLS           SELF TIME          TOTAL TIME
                                           AVERAGE   MAXIMUM   AVERAGE   MAXIMUM
- library                           2482     0.000     0.000     0.481     0.495
- 2d_local                          1239     0.001     0.001     0.364     0.373
- 2d_l_bw_o_45_45_38                 621     0.092     0.185     0.092     0.185
- 2d_l_fw_o_45_45_38                 618     0.085     0.170     0.085     0.170
- 1d_local                          1239     0.001     0.001     0.116     0.121
- 1d_l_fw_o_75_758                   618     0.029     0.058     0.029     0.058
- 1d_l_bw_o_75_758                   621     0.026     0.053     0.026     0.053
+ library                           2250     0.000     0.000     1.044     1.062
+ 2d_local                          1123     0.002     0.002     0.753     0.758
+ 2d_l_bw_o_45_45_38                 563     0.194     0.388     0.194     0.388
+ 2d_l_fw_o_45_45_38                 560     0.184     0.369     0.184     0.369
+ 1d_local                          1123     0.001     0.001     0.290     0.312
+ 1d_l_fw_o_75_758                   560     0.074     0.148     0.074     0.148
+ 1d_l_bw_o_75_758                   563     0.059     0.118     0.059     0.118
  register_2d_local                    2     0.000     0.000     0.001     0.001
- register_2d_l_fw_o_45_45_38          1     0.000     0.000     0.000     0.000
- register_2d_l_bw_o_45_45_38          1     0.000     0.000     0.000     0.000
+ register_2d_l_fw_o_45_45_38          1     0.000     0.001     0.000     0.001
+ register_2d_l_bw_o_45_45_38          1     0.000     0.001     0.000     0.001
  register_1d_local                    2     0.000     0.000     0.000     0.000
  register_1d_l_fw_o_75_758            1     0.000     0.000     0.000     0.000
  register_1d_l_bw_o_75_758            1     0.000     0.000     0.000     0.000
@@ -2423,7 +2365,7 @@
  Host                                                  6           6           6
  -------------------------------------------------------------------------------
 
- MEMORY| Estimated peak process memory [MiB]                                 187
+ MEMORY| Estimated peak process memory [MiB]                                 194
 
  -------------------------------------------------------------------------------
  -                                                                             -
@@ -2433,13 +2375,13 @@
 
  ROUTINE             CALLS      AVE VOLUME [Bytes]
  MP_Group                3
- MP_Bcast             1392                   7636.
- MP_Allreduce        12299                     78.
- MP_Sync                69
- MP_Alltoall          1356                1671767.
- MP_SendRecv           626                 607734.
- MP_ISendRecv          621                 615600.
- MP_Wait               621
+ MP_Bcast             1382                   7701.
+ MP_Allreduce        11720                     80.
+ MP_Sync                41
+ MP_Alltoall          1240                1657011.
+ MP_SendRecv           568                 606931.
+ MP_ISendRecv          563                 615600.
+ MP_Wait               563
  -------------------------------------------------------------------------------
 
 
@@ -2549,66 +2491,71 @@
  -------------------------------------------------------------------------------
  SUBROUTINE                       CALLS  ASD         SELF TIME        TOTAL TIME
                                 MAXIMUM       AVERAGE  MAXIMUM  AVERAGE  MAXIMUM
- CP2K                                 1  1.0    0.005    0.005    3.464    3.464
- qs_energies                         37  2.0    0.002    0.002    3.383    3.383
- scf_env_do_scf                      37  3.0    0.001    0.001    3.177    3.177
- scf_env_do_scf_inner_loop          581  4.0    0.013    0.020    2.927    2.928
- qs_ks_update_qs_env                654  4.9    0.002    0.002    1.564    1.566
- dbcsr_multiply_generic            7950  9.7    0.091    0.093    1.546    1.557
- rebuild_ks_matrix                  618  5.9    0.001    0.001    1.555    1.556
- build_gfn1_xtb_ks_matrix           618  6.9    0.008    0.010    1.554    1.555
- qs_scf_new_mos                     581  5.0    0.005    0.006    1.494    1.495
- qs_scf_loop_do_ot                  581  6.0    0.001    0.002    1.489    1.491
- build_xtb_coulomb                  618  7.9    0.009    0.010    1.455    1.455
- tb_spme_evaluate                   618  8.9    0.012    0.014    1.382    1.383
- ot_scf_mini                        581  7.0    0.003    0.004    1.368    1.370
- fft_wrap_pw1pw2                   1239  9.9    0.003    0.003    0.843    0.843
- fft_wrap_pw1pw2_20                1239 10.9    0.018    0.022    0.840    0.840
- fft3d_ps                          1239 11.9    0.583    0.612    0.771    0.778
- ot_mini                            581  8.0    0.002    0.002    0.765    0.765
- make_m2s                         15900 10.7    0.047    0.048    0.755    0.757
- qs_ot_get_derivative               309  9.0    0.001    0.001    0.678    0.680
- make_images                      15900 11.7    0.102    0.103    0.484    0.492
- qs_ot_get_derivative_taylor        296 10.0    0.003    0.003    0.455    0.457
- multiply_cannon                   7950 10.7    0.135    0.137    0.371    0.376
- qs_ot_get_p                        618  7.9    0.001    0.002    0.270    0.278
- init_scf_loop                       37  4.0    0.001    0.001    0.245    0.245
- qs_ot_get_orbitals                 581  8.0    0.001    0.001    0.221    0.227
- dbcsr_make_images_dense          13108 12.0    0.029    0.030    0.162    0.177
- transfer_rs2pw                     618  9.9    0.002    0.002    0.171    0.171
- transfer_rs2pw_20                  618 10.9    0.117    0.128    0.169    0.170
- mp_alltoall_z22v                  1239 13.9    0.131    0.169    0.131    0.169
- qs_forces                            1  2.0    0.000    0.000    0.169    0.169
- dbcsr_make_dense_low             25523 12.8    0.044    0.044    0.131    0.153
- make_images_data                 15900 12.7    0.055    0.058    0.146    0.151
- mp_waitall_1                    223221 14.1    0.116    0.150    0.116    0.150
- dbcsr_create_new                109292 12.3    0.103    0.104    0.143    0.146
- transfer_pw2rs                     621  9.9    0.001    0.001    0.135    0.138
- transfer_pw2rs_20                  621 10.9    0.073    0.098    0.134    0.137
- calculate_dm_sparse                618  7.0    0.001    0.001    0.131    0.131
- yz_to_x                            618 12.9    0.028    0.029    0.104    0.130
- qs_ot_p2m_taylor                   592  8.9    0.002    0.003    0.116    0.122
- rs_grid_zero                      1236  9.9    0.112    0.112    0.112    0.112
- prepare_preconditioner              37  5.0    0.000    0.000    0.110    0.110
- make_preconditioner                 37  6.0    0.000    0.000    0.110    0.110
- multiply_cannon_loop              7950 11.7    0.023    0.024    0.102    0.107
- make_full_single_inverse            37  7.0    0.001    0.001    0.103    0.103
- pw_poisson_solve                   618  9.9    0.003    0.003    0.089    0.091
- x_to_yz                            621 12.9    0.026    0.026    0.080    0.091
- make_dense_data                  25523 13.8    0.035    0.046    0.063    0.086
- init_scf_run                        37  3.0    0.000    0.000    0.079    0.079
- scf_env_initial_rho_setup           37  4.0    0.000    0.000    0.079    0.079
- dbcsr_special_finalize           23850 12.7    0.020    0.020    0.078    0.078
- wfi_extrapolate                     37  5.0    0.001    0.001    0.075    0.075
- mp_sum_l                         37135 10.8    0.061    0.075    0.061    0.075
- ot_new_cg_direction                309  9.0    0.002    0.002    0.072    0.072
+ CP2K                                 1  1.0    0.008    0.009    7.179    7.179
+ qs_energies                         37  2.0    0.002    0.002    7.033    7.034
+ scf_env_do_scf                      37  3.0    0.001    0.001    6.635    6.635
+ scf_env_do_scf_inner_loop          523  4.0    0.014    0.021    6.160    6.182
+ dbcsr_multiply_generic            8729  9.8    0.186    0.189    3.301    3.338
+ qs_scf_new_mos                     523  5.0    0.005    0.005    3.203    3.204
+ qs_scf_loop_do_ot                  523  6.0    0.002    0.002    3.198    3.198
+ qs_ks_update_qs_env                596  4.9    0.002    0.002    3.028    3.032
+ rebuild_ks_matrix                  560  5.9    0.001    0.001    3.025    3.026
+ build_gfn1_xtb_ks_matrix           560  6.9    0.011    0.012    3.024    3.025
+ ot_scf_mini                        523  7.0    0.005    0.005    2.987    2.987
+ build_xtb_coulomb                  560  7.9    0.013    0.013    2.864    2.864
+ tb_spme_evaluate                   560  8.9    0.017    0.017    2.762    2.765
+ ot_mini                            523  8.0    0.002    0.002    1.945    1.945
+ fft_wrap_pw1pw2                   1123  9.9    0.005    0.005    1.763    1.779
+ fft_wrap_pw1pw2_20                1123 10.9    0.038    0.039    1.758    1.773
+ fft3d_ps                          1123 11.9    1.254    1.271    1.583    1.596
+ make_m2s                         17458 10.8    0.099    0.101    1.548    1.565
+ qs_ot_get_derivative               313  9.0    0.002    0.002    1.364    1.365
+ make_images                      17458 11.8    0.220    0.223    0.961    0.992
+ qs_ot_get_derivative_taylor        300 10.0    0.005    0.005    0.915    0.916
+ multiply_cannon                   8729 10.8    0.370    0.374    0.872    0.898
+ ot_new_cg_direction                280  9.0    0.004    0.004    0.555    0.555
+ qs_ot_get_p                        560  7.9    0.002    0.002    0.466    0.479
+ init_scf_loop                       37  4.0    0.001    0.001    0.445    0.445
+ qs_ot_get_orbitals                 523  8.0    0.001    0.001    0.404    0.417
+ dbcsr_make_images_dense          14778 12.1    0.057    0.058    0.336    0.385
+ write_mo_set_to_restart            523  5.0    0.157    0.308    0.335    0.357
+ dbcsr_make_dense_low             28921 12.9    0.085    0.087    0.283    0.345
+ qs_forces                            1  2.0    0.000    0.000    0.344    0.344
+ transfer_rs2pw                     560  9.9    0.003    0.003    0.312    0.316
+ transfer_rs2pw_20                  560 10.9    0.243    0.246    0.309    0.313
+ dbcsr_create_new                120192 12.4    0.212    0.217    0.294    0.301
+ make_images_data                 17458 12.8    0.103    0.113    0.277    0.299
+ write_mo_set_low                    38  6.1    0.000    0.001    0.170    0.298
+ subspace_eigenvalues_ks_fm          38  7.1    0.002    0.002    0.166    0.295
+ mp_sum_iv                          528  8.1    0.130    0.259    0.130    0.259
+ transfer_pw2rs                     563  9.9    0.002    0.003    0.228    0.235
+ transfer_pw2rs_20                  563 10.9    0.149    0.156    0.226    0.232
+ calculate_dm_sparse                560  7.0    0.001    0.001    0.228    0.228
+ qs_ot_p2m_taylor                   536  8.9    0.004    0.004    0.209    0.223
+ rs_grid_zero                      1120  9.9    0.215    0.219    0.215    0.219
+ multiply_cannon_loop              8729 11.8    0.049    0.050    0.211    0.216
+ make_dense_data                  28921 13.9    0.084    0.111    0.156    0.215
+ pw_poisson_solve                   560  9.9    0.004    0.004    0.191    0.212
+ mp_sum_l                         41142 10.9    0.130    0.202    0.130    0.202
+ mp_waitall_1                    244975 14.2    0.177    0.195    0.177    0.195
+ mp_alltoall_z22v                  1123 13.9    0.194    0.195    0.194    0.195
+ prepare_preconditioner              37  5.0    0.000    0.000    0.188    0.188
+ make_preconditioner                 37  6.0    0.000    0.000    0.187    0.187
+ make_images_sizes                17458 12.8    0.012    0.012    0.120    0.186
+ make_full_single_inverse            37  7.0    0.002    0.002    0.179    0.179
+ yz_to_x                            560 12.9    0.065    0.066    0.173    0.174
+ mp_alltoall_i44                  17458 13.8    0.108    0.174    0.108    0.174
+ dbcsr_special_finalize           26187 12.8    0.038    0.038    0.150    0.157
+ dbcsr_iterator_start            106082 12.8    0.101    0.124    0.125    0.152
+ x_to_yz                            563 12.9    0.062    0.063    0.149    0.150
+ dbcsr_finalize                   15598 11.1    0.037    0.047    0.117    0.145
  -------------------------------------------------------------------------------
 
  The number of warnings for this run is : 2
  
  -------------------------------------------------------------------------------
-  **** **** ******  **  PROGRAM ENDED AT                 2026-12-22 20:07:43.429
- ***** ** ***  *** **   PROGRAM RAN ON                                    login4
+  **** **** ******  **  PROGRAM ENDED AT                 2026-12-27 11:31:04.900
+ ***** ** ***  *** **   PROGRAM RAN ON                                  n2login5
  **    ****   ******    PROGRAM RAN BY                                  user
- ***** **    ** ** **   PROGRAM PROCESS ID                                 93038
+ ***** **    ** ** **   PROGRAM PROCESS ID                               3167828
   **** **  *******  **  PROGRAM STOPPED IN /scratch/...

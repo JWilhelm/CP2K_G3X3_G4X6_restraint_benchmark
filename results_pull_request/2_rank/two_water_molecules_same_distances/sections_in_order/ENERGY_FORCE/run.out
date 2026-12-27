@@ -18,22 +18,22 @@
  DBCSR| Split modifier for TAS multiplication algorithm                  1.0E+00 (U)
 
 
-  **** **** ******  **  PROGRAM STARTED AT               2026-12-22 20:07:18.728
- ***** ** ***  *** **   PROGRAM STARTED ON                                login4
+  **** **** ******  **  PROGRAM STARTED AT               2026-12-27 11:30:38.156
+ ***** ** ***  *** **   PROGRAM STARTED ON                              n2login5
  **    ****   ******    PROGRAM STARTED BY                              user
- ***** **    ** ** **   PROGRAM PROCESS ID                                 86974
+ ***** **    ** ** **   PROGRAM PROCESS ID                               3166984
   **** **  *******  **  PROGRAM STARTED IN /scratch/...
 
  CP2K| version string:                 CP2K version 2026.2 (Development Version)
- CP2K| source code revision number:                                   f4bf64eda0
+ CP2K| source code revision number:                                      9db05bb
  CP2K| cp2kflags: omp libint fftw3 libxc libxc_gpu parallel scalapack spglib ope
  CP2K|            nblas libwignernj
  CP2K| is freely available from                            https://www.cp2k.org/
- CP2K| Program compiled at                                   2026-12-22 20:04:17
- CP2K| Program compiled on                                                login4
+ CP2K| Program compiled at                                   2026-12-27 11:25:35
+ CP2K| Program compiled on                                                      
  CP2K| Program compiled with                                  GCC version 14.3.0
  CP2K| Program compiled for                                               x86_64
- CP2K| Program compiled in    /scratch/...
+ CP2K| Program compiled in                              /tmp/user_build_7288
  CP2K| Program executable     /scratch/...
  CP2K| Data directory path    /scratch/...
  CP2K| Input file name                                                   run.inp
@@ -62,17 +62,17 @@
  GLOBAL| Number of threads for this process                                    1
  GLOBAL| This output is from process                                           0
  GLOBAL| OpenMP stack size per thread (OMP_STACKSIZE)                    default
- GLOBAL| CPU model name                          AMD EPYC 9655 96-Core Processor
+ GLOBAL| CPU model name                          AMD EPYC 7763 64-Core Processor
 
  MEMORY| system memory details [Kb]
  MEMORY|                        rank 0           min           max       average
- MEMORY| MemTotal            526933628     526933628     526933628     526933628
- MEMORY| MemFree             211749456     211749456     211749456     211749456
- MEMORY| Buffers                   580           580           580           580
- MEMORY| Cached               69344752      69344752      69344752      69344752
- MEMORY| Slab                 40413076      40413076      40413076      40413076
- MEMORY| SReclaimable         34389520      34389520      34389520      34389520
- MEMORY| MemLikelyFree       305495924     305495924     305495924     305495924
+ MEMORY| MemTotal            527666912     527666912     527666912     527666912
+ MEMORY| MemFree             462208504     462208504     462209512     462209008
+ MEMORY| Buffers                380732        380732        380732        380732
+ MEMORY| Cached               13778176      13778176      13778176      13778176
+ MEMORY| Slab                 13609528      13609528      13609528      13609528
+ MEMORY| SReclaimable          6639292       6639292       6639292       6639292
+ MEMORY| MemLikelyFree       474820052     474820052     474821060     474820556
 
  GLOBAL| FFT backend in use                                                 FFTW
  GLOBAL| FFTW guru interface                                                   T
@@ -251,17 +251,16 @@
  -------------------------------------------------------------------------------
  SUBROUTINE                       CALLS  ASD         SELF TIME        TOTAL TIME
                                 MAXIMUM       AVERAGE  MAXIMUM  AVERAGE  MAXIMUM
- CP2K                                 1  1.0    0.002    0.002    0.004    0.004
- fist_create_force_env                1  2.0    0.000    0.000    0.001    0.001
- fist_init                            1  3.0    0.000    0.000    0.001    0.001
+ CP2K                                 1  1.0    0.003    0.003    0.006    0.006
+ fist_create_force_env                1  2.0    0.000    0.000    0.002    0.002
+ fist_init                            1  3.0    0.000    0.000    0.002    0.002
  topology_control                     1  4.0    0.000    0.000    0.001    0.001
- mp_max_i                           514  1.8    0.000    0.001    0.000    0.001
+ mp_max_i                           514  1.8    0.001    0.001    0.001    0.001
  connectivity_control                 1  5.0    0.000    0.000    0.001    0.001
- topology_generate_bond               2  6.0    0.000    0.000    0.000    0.001
- topology_generate_bond_4             2  7.0    0.000    0.000    0.000    0.000
+ mp_sum_l                            24  1.7    0.000    0.001    0.000    0.001
  force_field_control                  1  4.0    0.000    0.000    0.000    0.000
+ topology_generate_bond               2  6.0    0.000    0.000    0.000    0.000
  force_field_pack                     1  5.0    0.000    0.000    0.000    0.000
- mp_sum_l                            24  1.7    0.000    0.000    0.000    0.000
  build_fist_neighbor_lists            3  6.7    0.000    0.000    0.000    0.000
  topology_generate_bond_3             2  7.0    0.000    0.000    0.000    0.000
  fist_calc_energy_force               1  2.0    0.000    0.000    0.000    0.000
@@ -275,8 +274,8 @@
  The number of warnings for this run is : 0
  
  -------------------------------------------------------------------------------
-  **** **** ******  **  PROGRAM ENDED AT                 2026-12-22 20:07:18.894
- ***** ** ***  *** **   PROGRAM RAN ON                                    login4
+  **** **** ******  **  PROGRAM ENDED AT                 2026-12-27 11:30:38.444
+ ***** ** ***  *** **   PROGRAM RAN ON                                  n2login5
  **    ****   ******    PROGRAM RAN BY                                  user
- ***** **    ** ** **   PROGRAM PROCESS ID                                 86974
+ ***** **    ** ** **   PROGRAM PROCESS ID                               3166984
   **** **  *******  **  PROGRAM STOPPED IN /scratch/...

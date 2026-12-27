@@ -1,13 +1,13 @@
 # CIF file created by CP2K particle_methods:write_final_structure
 data_run
-_audit_creation_date                  2026-12-22
+_audit_creation_date                  2026-12-27
 _audit_creation_method
 ;
-CP2K version 2026.2 (Development Version) (revision f4bf64eda0)
+CP2K version 2026.2 (Development Version) (revision 9db05bb)
 Project name run
-submitted by user@login4
+submitted by user@n2login5
 processed in /scratch/...
-generated at 2026-12-22 20:07:19.381
+generated at 2026-12-27 11:30:38.529
   -*WARNING*-  -*WARNING*-  -*WARNING*-  -*WARNING*-  -*WARNING*-  -*WARNING*- 
  WARNING| the lines enclosed in between -*WARNING*- contain metadata
  WARNING| provided in a tentative format for the newly implemented
@@ -52,9 +52,9 @@ loop_
  _atom_site_fract_y
  _atom_site_fract_z
  _atom_site_occupancy
-  O     O1       1    0.20078008    0.37500000    0.37500000    1.00
-  OH    H2       1    0.16855089    0.32250029    0.37500000    1.00
-  OH    H3       1    0.16855089    0.42749971    0.37500000    1.00
-  O     O4       1    0.36421992    0.37500000    0.37500000    1.00
-  OH    H5       1    0.39644911    0.37500000    0.42749972    1.00
-  OH    H6       1    0.39644911    0.37500000    0.32250028    1.00
+  O     O1       1    0.20077998    0.37500000    0.37500000    1.00
+  OH    H2       1    0.16855093    0.32250011    0.37500000    1.00
+  OH    H3       1    0.16855093    0.42749989    0.37500000    1.00
+  O     O4       1    0.36421983    0.37500000    0.37500000    1.00
+  OH    H5       1    0.39644916    0.37500000    0.42749953    1.00
+  OH    H6       1    0.39644916    0.37500000    0.32250047    1.00

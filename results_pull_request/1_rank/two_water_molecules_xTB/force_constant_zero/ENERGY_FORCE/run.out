@@ -18,22 +18,22 @@
  DBCSR| Split modifier for TAS multiplication algorithm                  1.0E+00 (U)
 
 
-  **** **** ******  **  PROGRAM STARTED AT               2026-12-22 20:09:10.429
- ***** ** ***  *** **   PROGRAM STARTED ON                                login4
+  **** **** ******  **  PROGRAM STARTED AT               2026-12-27 11:30:13.219
+ ***** ** ***  *** **   PROGRAM STARTED ON                              n2login5
  **    ****   ******    PROGRAM STARTED BY                              user
- ***** **    ** ** **   PROGRAM PROCESS ID                                116383
+ ***** **    ** ** **   PROGRAM PROCESS ID                               3165324
   **** **  *******  **  PROGRAM STARTED IN /scratch/...
 
  CP2K| version string:                 CP2K version 2026.2 (Development Version)
- CP2K| source code revision number:                                   f4bf64eda0
+ CP2K| source code revision number:                                      9db05bb
  CP2K| cp2kflags: omp libint fftw3 libxc libxc_gpu parallel scalapack spglib ope
  CP2K|            nblas libwignernj
  CP2K| is freely available from                            https://www.cp2k.org/
- CP2K| Program compiled at                                   2026-12-22 20:04:17
- CP2K| Program compiled on                                                login4
+ CP2K| Program compiled at                                   2026-12-27 11:25:35
+ CP2K| Program compiled on                                                      
  CP2K| Program compiled with                                  GCC version 14.3.0
  CP2K| Program compiled for                                               x86_64
- CP2K| Program compiled in    /scratch/...
+ CP2K| Program compiled in                              /tmp/user_build_7288
  CP2K| Program executable     /scratch/...
  CP2K| Data directory path    /scratch/...
  CP2K| Input file name                                                   run.inp
@@ -62,17 +62,17 @@
  GLOBAL| Number of threads for this process                                    1
  GLOBAL| This output is from process                                           0
  GLOBAL| OpenMP stack size per thread (OMP_STACKSIZE)                    default
- GLOBAL| CPU model name                          AMD EPYC 9655 96-Core Processor
+ GLOBAL| CPU model name                          AMD EPYC 7763 64-Core Processor
 
  MEMORY| system memory details [Kb]
  MEMORY|                        rank 0           min           max       average
- MEMORY| MemTotal            526933628     526933628     526933628     526933628
- MEMORY| MemFree             210288360     210288360     210288360     210288360
- MEMORY| Buffers                   580           580           580           580
- MEMORY| Cached               69424328      69424328      69424328      69424328
- MEMORY| Slab                 40419188      40419188      40419188      40419188
- MEMORY| SReclaimable         34394016      34394016      34394016      34394016
- MEMORY| MemLikelyFree       304106044     304106044     304106044     304106044
+ MEMORY| MemTotal            527666912     527666912     527666912     527666912
+ MEMORY| MemFree             461065516     461065516     461065516     461065516
+ MEMORY| Buffers                380636        380636        380636        380636
+ MEMORY| Cached               13757284      13757284      13757284      13757284
+ MEMORY| Slab                 13607804      13607804      13607804      13607804
+ MEMORY| SReclaimable          6639288       6639288       6639288       6639288
+ MEMORY| MemLikelyFree       473656284     473656284     473656284     473656284
 
  GLOBAL| FFT backend in use                                                 FFTW
  GLOBAL| FFTW guru interface                                                   T
@@ -99,7 +99,7 @@
  GENERATE|  Number of UB generated:                                            2
  GENERATE|  Preliminary Number of Torsions generated:                          0
 
- *** WARNING in qs_kind_types.F:2525 :: Information provided in the input ***
+ *** WARNING in qs_kind_types.F:2542 :: Information provided in the input ***
  *** file regarding BASIS for KIND <O> will be ignored!                   ***
 
 
@@ -196,37 +196,39 @@
      9 OT CG       0.14E+00    0.0     0.00000123       -11.5387476656 -1.49E-10
      - OT LS       0.12E+00    0.0                      -11.5387476656
     10 OT CG       0.12E+00    0.0     0.00000033       -11.5387476656 -1.14E-11
-     - OT LS       0.12E+00    0.0                      -11.5387476656
-    11 OT CG       0.12E+00    0.0     0.00000006       -11.5387476656 -8.54E-13
-     - OT LS       0.25E+00    0.0                      -11.5387476656
-    12 OT CG       0.25E+00    0.0     0.00000004       -11.5387476656 -3.73E-14
-     - OT LS       0.12E+00    0.0                      -11.5387476656
-    13 OT CG       0.12E+00    0.0     8.1230E-09       -11.5387476656 -5.33E-15
+     - OT LS       0.13E+00    0.0                      -11.5387476656
+    11 OT CG       0.13E+00    0.0     0.00000006       -11.5387476656 -8.65E-13
+     - OT LS       0.30E+00    0.0                      -11.5387476656
+    12 OT CG       0.30E+00    0.0     0.00000006       -11.5387476656 -1.42E-14
+     - OT LS       0.14E+00    0.0                      -11.5387476656
+    13 OT CG       0.14E+00    0.0     0.00000002       -11.5387476656 -2.66E-14
+    14 OT LS       0.13E+00    0.0     0.00000002       -11.5387476656  7.11E-15
+    15 OT CG       0.13E+00    0.0     4.5793E-09       -11.5387476656 -1.07E-14
 
-  *** SCF run converged in    13 steps ***
+  *** SCF run converged in    15 steps ***
 
 
-  Core Hamiltonian energy:                                    -11.69122145296634
+  Core Hamiltonian energy:                                    -11.69122145023293
   Repulsive potential energy:                                   0.05163004584815
-  Electronic energy:                                            0.10134502985657
-  DFTB3 3rd order energy:                                       0.00010157000504
+  Electronic energy:                                            0.10134502712697
+  DFTB3 3rd order energy:                                       0.00010157000123
   Dispersion energy:                                           -0.00060285838994
   Correction for halogen bonding:                               0.00000000000000
 
   Total energy:                                               -11.53874766564653
 
- ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.538747665646529
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -11.538747665646534
 
  FORCES| Atomic forces [hartree/bohr]
  FORCES|   Atom     x                   y                   z                   |f|
- FORCES|      1  1.740412648827E-02  3.356502311387E-02  1.656547777255E-11   3.780891952244E-02
- FORCES|      2  8.140916434762E-03 -3.263405447596E-02 -5.920448038132E-12   3.363414978764E-02
- FORCES|      3 -2.664392191380E-02 -1.553272957781E-03 -1.508299650200E-11   2.668915944405E-02
- FORCES|      4  4.477627347610E-02  1.339728511363E-03  4.055956385311E-11   4.479631166615E-02
- FORCES|      5 -2.183869723872E-02 -3.587120967990E-04 -2.474900986830E-02   3.300864827457E-02
- FORCES|      6 -2.183869724662E-02 -3.587120946942E-04  2.474900983218E-02   3.300864825269E-02
- FORCES| Sum     6.938893903907E-17  3.539920093165E-17 -6.938893903907E-17
- FORCES| Total atomic force                                                   1.043204349518E-16
+ FORCES|      1  1.740412548874E-02  3.356502371163E-02  1.660022162748E-11   3.780891959300E-02
+ FORCES|      2  8.140916686298E-03 -3.263405444080E-02 -5.911719514142E-12   3.363414981441E-02
+ FORCES|      3 -2.664392125463E-02 -1.553273590229E-03 -1.499507166164E-11   2.668915882281E-02
+ FORCES|      4  4.477627247569E-02  1.339728492421E-03  5.192321677134E-11   4.479631066562E-02
+ FORCES|      5 -2.183869670259E-02 -3.587120871156E-04 -2.474900988613E-02   3.300864793313E-02
+ FORCES|      6 -2.183869669350E-02 -3.587120859095E-04  2.474900983852E-02   3.300864789140E-02
+ FORCES| Sum     5.551115123126E-17  1.458794023079E-16  4.857225732735E-17
+ FORCES| Total atomic force                                                   1.634672814682E-16
 
  -------------------------------------------------------------------------------
  -                                                                             -
@@ -236,29 +238,29 @@
  COUNTER                                    TOTAL       BLAS       SMM       ACC
  flops     4 x     8 x     8                 1024       0.0%    100.0%      0.0%     
  flops     2 x     8 x     8                 1024       0.0%    100.0%      0.0%     
- flops     4 x     2 x     8                14336       0.0%    100.0%      0.0%     
- flops     2 x     4 x     8                14336       0.0%    100.0%      0.0%     
- flops     2 x     2 x     8                17920       0.0%    100.0%      0.0%     
- flops     4 x     4 x     8                21504       0.0%    100.0%      0.0%     
- flops     4 x     8 x     4                45056       0.0%    100.0%      0.0%     
- flops     4 x     8 x     2                45056       0.0%    100.0%      0.0%     
- flops     2 x     8 x     4                45056       0.0%    100.0%      0.0%     
- flops     2 x     8 x     2                45056       0.0%    100.0%      0.0%     
- flops    16 x     8 x    16                57344       0.0%    100.0%      0.0%     
- flops     8 x     8 x    16               133120       0.0%    100.0%      0.0%     
- flops     8 x     8 x     8               139264       0.0%    100.0%      0.0%     
- flops    16 x     8 x     8               180224       0.0%    100.0%      0.0%     
+ flops     4 x     2 x     8                15360       0.0%    100.0%      0.0%     
+ flops     2 x     4 x     8                15360       0.0%    100.0%      0.0%     
+ flops     2 x     2 x     8                19200       0.0%    100.0%      0.0%     
+ flops     4 x     4 x     8                23040       0.0%    100.0%      0.0%     
+ flops     4 x     8 x     4                49152       0.0%    100.0%      0.0%     
+ flops     4 x     8 x     2                49152       0.0%    100.0%      0.0%     
+ flops     2 x     8 x     4                49152       0.0%    100.0%      0.0%     
+ flops     2 x     8 x     2                49152       0.0%    100.0%      0.0%     
+ flops    16 x     8 x    16                61440       0.0%    100.0%      0.0%     
+ flops     8 x     8 x     8               157696       0.0%    100.0%      0.0%     
+ flops     8 x     8 x    16               206848       0.0%    100.0%      0.0%     
+ flops    16 x     8 x     8               258048       0.0%    100.0%      0.0%     
  flops inhomo. stacks                           0       0.0%      0.0%      0.0%
- flops total                       760.320000E+03       0.0%    100.0%      0.0%
- flops max/rank                    760.320000E+03       0.0%    100.0%      0.0%
+ flops total                       955.648000E+03       0.0%    100.0%      0.0%
+ flops max/rank                    955.648000E+03       0.0%    100.0%      0.0%
  matmuls inhomo. stacks                         0       0.0%      0.0%      0.0%
- matmuls total                               2481       0.0%    100.0%      0.0%
- number of processed stacks                   593       0.0%    100.0%      0.0%
- average stack size                                     0.0       4.2       0.0
- marketing flops                   813.056000E+03
+ matmuls total                               2760       0.0%    100.0%      0.0%
+ number of processed stacks                   710       0.0%    100.0%      0.0%
+ average stack size                                     0.0       3.9       0.0
+ marketing flops                     1.011712E+06
  -------------------------------------------------------------------------------
- # multiplications                            379
- max memory usage/rank             862.838784E+06
+ # multiplications                            478
+ max memory usage/rank             869.531648E+06
  # max total images/rank                        1
  # max 3D layers                                1
  # MPI messages exchanged                       0
@@ -269,10 +271,10 @@
  -------------------------------------------------------------------------------
  ROUTINE             CALLS      AVE VOLUME [Bytes]
  MP_Bcast               15                     12.
- MP_Allreduce         1850                      8.
- MP_Alltoall          1332                    178.
- MP_ISend             1508                    118.
- MP_IRecv             1508                    118.
+ MP_Allreduce         2337                      8.
+ MP_Alltoall          1208                    115.
+ MP_ISend             1904                    114.
+ MP_IRecv             1904                    114.
  -------------------------------------------------------------------------------
  -------------------------------------------------------------------------------
  -                                                                             -
@@ -281,13 +283,13 @@
  -------------------------------------------------------------------------------
  ROUTINE                          CALLS           SELF TIME          TOTAL TIME
                                           AVERAGE   MAXIMUM   AVERAGE   MAXIMUM
- library                             59     0.000     0.000     0.052     0.052
- 3d_local                            55     0.000     0.000     0.050     0.050
- 3d_l_bw_i_45_45_75                  29     0.028     0.028     0.028     0.028
- 3d_l_fw_i_45_45_75                  26     0.022     0.022     0.022     0.022
- register_3d_local                    4     0.000     0.000     0.002     0.002
- register_3d_l_fw_i_45_45_75          1     0.001     0.001     0.001     0.001
- register_3d_l_bw_i_45_45_75          1     0.001     0.001     0.001     0.001
+ library                             63     0.000     0.000     0.104     0.104
+ 3d_local                            59     0.000     0.000     0.100     0.100
+ 3d_l_bw_i_45_45_75                  31     0.055     0.055     0.055     0.055
+ 3d_l_fw_i_45_45_75                  28     0.045     0.045     0.045     0.045
+ register_3d_local                    4     0.000     0.000     0.004     0.004
+ register_3d_l_fw_i_45_45_75          1     0.002     0.002     0.002     0.002
+ register_3d_l_bw_i_45_45_75          1     0.002     0.002     0.002     0.002
  register_3d_l_bw_o_45_45_75          1     0.000     0.000     0.000     0.000
  register_3d_l_fw_o_45_45_75          1     0.000     0.000     0.000     0.000
  -------------------------------------------------------------------------------
@@ -301,7 +303,7 @@
  Host                                                  6           6           6
  -------------------------------------------------------------------------------
 
- MEMORY| Estimated peak process memory [MiB]                                 186
+ MEMORY| Estimated peak process memory [MiB]                                 194
 
  -------------------------------------------------------------------------------
  -                                                                             -
@@ -311,9 +313,9 @@
 
  ROUTINE             CALLS      AVE VOLUME [Bytes]
  MP_Group                3
- MP_Bcast               56                  40986.
- MP_Allreduce          401                     62.
- MP_Sync                29
+ MP_Bcast              110                  21002.
+ MP_Allreduce          391                    100.
+ MP_Sync                 5
  MP_Alltoall             9                   2733.
  -------------------------------------------------------------------------------
 
@@ -412,55 +414,53 @@
  -------------------------------------------------------------------------------
  SUBROUTINE                       CALLS  ASD         SELF TIME        TOTAL TIME
                                 MAXIMUM       AVERAGE  MAXIMUM  AVERAGE  MAXIMUM
- CP2K                                 1  1.0    0.003    0.003    0.219    0.219
- qs_forces                            1  2.0    0.000    0.000    0.156    0.156
- qs_energies                          1  3.0    0.000    0.000    0.148    0.148
- scf_env_do_scf                       1  4.0    0.000    0.000    0.145    0.145
- scf_env_do_scf_inner_loop           25  5.0    0.001    0.001    0.133    0.133
- rebuild_ks_matrix                   26  6.9    0.000    0.000    0.080    0.080
- build_gfn1_xtb_ks_matrix            26  7.9    0.000    0.000    0.080    0.080
- build_xtb_coulomb                   26  8.9    0.000    0.000    0.077    0.077
- qs_ks_update_qs_env                 26  6.0    0.000    0.000    0.073    0.073
- tb_spme_evaluate                    26  9.9    0.001    0.001    0.072    0.072
- qs_scf_new_mos                      25  6.0    0.000    0.000    0.064    0.064
- qs_scf_loop_do_ot                   25  7.0    0.000    0.000    0.064    0.064
- dbcsr_multiply_generic             379 10.8    0.004    0.004    0.060    0.060
- ot_scf_mini                         25  8.0    0.000    0.000    0.059    0.059
- qs_init_subsys                       1  2.0    0.002    0.002    0.059    0.059
- fft_wrap_pw1pw2                     55 10.7    0.000    0.000    0.057    0.057
- fft_wrap_pw1pw2_20                  55 11.7    0.000    0.000    0.057    0.057
- fft3d_s                             55 12.7    0.050    0.050    0.050    0.050
- qs_dispersion_pairpot_init           1  3.0    0.046    0.046    0.046    0.046
- ot_mini                             25  9.0    0.000    0.000    0.030    0.030
- make_m2s                           758 11.8    0.002    0.002    0.030    0.030
- qs_ot_get_derivative                13 10.0    0.000    0.000    0.027    0.027
- qs_ot_get_derivative_diag           12 11.0    0.000    0.000    0.020    0.020
- make_images                        758 12.8    0.004    0.004    0.018    0.018
- qs_ot_get_p                         26  8.9    0.000    0.000    0.018    0.018
- qs_ot_p2m_diag                      24 10.0    0.000    0.000    0.013    0.013
- multiply_cannon                    379 11.8    0.006    0.006    0.012    0.012
- init_scf_loop                        1  5.0    0.000    0.000    0.012    0.012
- qs_ot_get_orbitals                  25  9.0    0.000    0.000    0.008    0.008
- qs_ks_update_qs_env_forces           1  3.0    0.000    0.000    0.007    0.007
- dbcsr_make_images_dense            662 13.0    0.001    0.001    0.007    0.007
- make_images_data                   758 13.8    0.003    0.003    0.007    0.007
- dbcsr_make_dense_low               964 13.8    0.002    0.002    0.007    0.007
- qs_env_setup                         1  3.0    0.000    0.000    0.006    0.006
- qs_env_rebuild_pw_env                3  3.7    0.000    0.000    0.006    0.006
- pw_env_rebuild                       1  5.0    0.000    0.000    0.006    0.006
- dbcsr_create_new                  4224 13.3    0.004    0.004    0.006    0.006
- pw_poisson_solve                    26 10.9    0.000    0.000    0.006    0.006
- compute_max_radius                   1  6.0    0.005    0.005    0.005    0.005
- calculate_dm_sparse                 26  8.0    0.000    0.000    0.005    0.005
- rs_grid_zero                        52 10.9    0.005    0.005    0.005    0.005
- cp_dbcsr_syevd                      24 11.0    0.000    0.000    0.004    0.004
+ CP2K                                 1  1.0    0.006    0.006    0.457    0.457
+ qs_forces                            1  2.0    0.000    0.000    0.336    0.336
+ qs_energies                          1  3.0    0.000    0.000    0.321    0.321
+ scf_env_do_scf                       1  4.0    0.000    0.000    0.317    0.317
+ scf_env_do_scf_inner_loop           27  5.0    0.001    0.001    0.296    0.296
+ rebuild_ks_matrix                   28  6.9    0.000    0.000    0.159    0.159
+ build_gfn1_xtb_ks_matrix            28  7.9    0.000    0.000    0.159    0.159
+ build_xtb_coulomb                   28  8.9    0.001    0.001    0.153    0.153
+ qs_ks_update_qs_env                 28  6.0    0.000    0.000    0.146    0.146
+ qs_scf_new_mos                      27  6.0    0.000    0.000    0.146    0.146
+ tb_spme_evaluate                    28  9.9    0.001    0.001    0.146    0.146
+ qs_scf_loop_do_ot                   27  7.0    0.000    0.000    0.146    0.146
+ dbcsr_multiply_generic             478 10.8    0.009    0.009    0.145    0.145
+ ot_scf_mini                         27  8.0    0.000    0.000    0.137    0.137
+ fft_wrap_pw1pw2                     59 10.7    0.000    0.000    0.116    0.116
+ fft_wrap_pw1pw2_20                  59 11.7    0.000    0.000    0.116    0.116
+ qs_init_subsys                       1  2.0    0.017    0.017    0.114    0.114
+ fft3d_s                             59 12.7    0.101    0.101    0.101    0.101
+ ot_mini                             27  9.0    0.000    0.000    0.084    0.084
+ qs_dispersion_pairpot_init           1  3.0    0.076    0.076    0.076    0.076
+ make_m2s                           956 11.8    0.005    0.005    0.069    0.069
+ qs_ot_get_derivative                15 10.0    0.000    0.000    0.061    0.061
+ qs_ot_get_derivative_diag           14 11.0    0.000    0.000    0.045    0.045
+ make_images                        956 12.8    0.011    0.011    0.041    0.041
+ multiply_cannon                    478 11.8    0.019    0.019    0.035    0.035
+ qs_ot_get_p                         28  8.9    0.000    0.000    0.028    0.028
+ ot_new_cg_direction                 14 10.0    0.000    0.000    0.023    0.023
+ init_scf_loop                        1  5.0    0.000    0.000    0.021    0.021
+ qs_ot_p2m_diag                      26 10.0    0.000    0.000    0.018    0.018
+ qs_ot_get_orbitals                  27  9.0    0.000    0.000    0.017    0.017
+ dbcsr_make_images_dense            852 13.1    0.002    0.002    0.016    0.016
+ dbcsr_make_dense_low              1247 13.8    0.004    0.004    0.016    0.016
+ make_images_data                   956 13.8    0.006    0.006    0.016    0.016
+ write_mo_set_to_restart             27  6.0    0.012    0.012    0.014    0.014
+ qs_ks_update_qs_env_forces           1  3.0    0.000    0.000    0.013    0.013
+ dbcsr_create_new                  5235 13.3    0.009    0.009    0.013    0.013
+ rs_grid_zero                        56 10.9    0.011    0.011    0.011    0.011
+ make_dense_data                   1247 14.8    0.006    0.006    0.011    0.011
+ pw_poisson_solve                    28 10.9    0.000    0.000    0.011    0.011
+ calculate_dm_sparse                 28  8.0    0.000    0.000    0.010    0.010
  -------------------------------------------------------------------------------
 
  The number of warnings for this run is : 1
  
  -------------------------------------------------------------------------------
-  **** **** ******  **  PROGRAM ENDED AT                 2026-12-22 20:09:10.779
- ***** ** ***  *** **   PROGRAM RAN ON                                    login4
+  **** **** ******  **  PROGRAM ENDED AT                 2026-12-27 11:30:13.926
+ ***** ** ***  *** **   PROGRAM RAN ON                                  n2login5
  **    ****   ******    PROGRAM RAN BY                                  user
- ***** **    ** ** **   PROGRAM PROCESS ID                                116383
+ ***** **    ** ** **   PROGRAM PROCESS ID                               3165324
   **** **  *******  **  PROGRAM STOPPED IN /scratch/...

@@ -1,13 +1,13 @@
 # CIF file created by CP2K particle_methods:write_final_structure
 data_run
-_audit_creation_date                  2026-12-22
+_audit_creation_date                  2026-12-27
 _audit_creation_method
 ;
-CP2K version 2026.2 (Development Version) (revision f4bf64eda0)
+CP2K version 2026.2 (Development Version) (revision 9db05bb)
 Project name run
-submitted by user@login4
+submitted by user@n2login5
 processed in /scratch/...
-generated at 2026-12-22 20:06:25.617
+generated at 2026-12-27 11:30:12.066
   -*WARNING*-  -*WARNING*-  -*WARNING*-  -*WARNING*-  -*WARNING*-  -*WARNING*- 
  WARNING| the lines enclosed in between -*WARNING*- contain metadata
  WARNING| provided in a tentative format for the newly implemented
@@ -52,11 +52,11 @@ loop_
  _atom_site_fract_y
  _atom_site_fract_z
  _atom_site_occupancy
-  N     N1       1    0.20548457    0.37525279    0.37315496    1.00
-  NH    H2       1    0.18723505    0.31729467    0.37889295    1.00
-  NH    H3       1    0.18963214    0.40679072    0.42340597    1.00
-  NH    H4       1    0.18209755    0.40066019    0.32403972    1.00
-  N     N5       1    0.37382923    0.37520840    0.36964361    1.00
-  NH    H6       1    0.38190643    0.40701431    0.42966945    1.00
-  NH    H7       1    0.39330387    0.31142780    0.37713349    1.00
-  NH    H8       1    0.40651115    0.40635113    0.32405984    1.00
+  N     N1       1    0.20554851    0.37523782    0.37266615    1.00
+  NH    H2       1    0.18724779    0.31734988    0.37884089    1.00
+  NH    H3       1    0.19189316    0.40626907    0.42422341    1.00
+  NH    H4       1    0.18035877    0.40142417    0.32538743    1.00
+  N     N5       1    0.37379518    0.37712449    0.38026262    1.00
+  NH    H6       1    0.40847591    0.41292158    0.41970786    1.00
+  NH    H7       1    0.39029156    0.31168079    0.38319215    1.00
+  NH    H8       1    0.38238910    0.39799220    0.31571949    1.00

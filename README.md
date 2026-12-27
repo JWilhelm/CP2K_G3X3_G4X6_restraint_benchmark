@@ -44,7 +44,7 @@ python3 make_inputs.py
 python3 make_table.py current_master pull_request
 ```
 
-Versions: CP2K commit f4bf64eda0 (22 December 2026) and the same with the pull request, GCC 14.3, Open MPI 5.0.8. The memory
+Versions: current CP2K master: commit f4bf64eda0 (22 December 2026); pull request: commit 9db05bb9e (27 December 2026) with the pull request (and cp2k/cp2k#7405 and cp2k/cp2k#7478, which do not concern these inputs), GCC 14.3, Open MPI 5.0.8. The memory
 error writes into released memory, so the exact place where a run stops can differ from machine to machine.
 
 The cluster account name and the scratch path in the outputs were replaced by `user` and `/scratch/...` (`neutral_paths.py`).

@@ -18,22 +18,22 @@
  DBCSR| Split modifier for TAS multiplication algorithm                  1.0E+00 (U)
 
 
-  **** **** ******  **  PROGRAM STARTED AT               2026-12-22 20:06:24.293
- ***** ** ***  *** **   PROGRAM STARTED ON                                login4
+  **** **** ******  **  PROGRAM STARTED AT               2026-12-27 11:30:05.187
+ ***** ** ***  *** **   PROGRAM STARTED ON                              n2login5
  **    ****   ******    PROGRAM STARTED BY                              user
- ***** **    ** ** **   PROGRAM PROCESS ID                                 71062
+ ***** **    ** ** **   PROGRAM PROCESS ID                               3164643
   **** **  *******  **  PROGRAM STARTED IN /scratch/...
 
  CP2K| version string:                 CP2K version 2026.2 (Development Version)
- CP2K| source code revision number:                                   f4bf64eda0
+ CP2K| source code revision number:                                      9db05bb
  CP2K| cp2kflags: omp libint fftw3 libxc libxc_gpu parallel scalapack spglib ope
  CP2K|            nblas libwignernj
  CP2K| is freely available from                            https://www.cp2k.org/
- CP2K| Program compiled at                                   2026-12-22 20:04:17
- CP2K| Program compiled on                                                login4
+ CP2K| Program compiled at                                   2026-12-27 11:25:35
+ CP2K| Program compiled on                                                      
  CP2K| Program compiled with                                  GCC version 14.3.0
  CP2K| Program compiled for                                               x86_64
- CP2K| Program compiled in    /scratch/...
+ CP2K| Program compiled in                              /tmp/user_build_7288
  CP2K| Program executable     /scratch/...
  CP2K| Data directory path    /scratch/...
  CP2K| Input file name                                                   run.inp
@@ -62,17 +62,17 @@
  GLOBAL| Number of threads for this process                                    1
  GLOBAL| This output is from process                                           0
  GLOBAL| OpenMP stack size per thread (OMP_STACKSIZE)                    default
- GLOBAL| CPU model name                          AMD EPYC 9655 96-Core Processor
+ GLOBAL| CPU model name                          AMD EPYC 7763 64-Core Processor
 
  MEMORY| system memory details [Kb]
  MEMORY|                        rank 0           min           max       average
- MEMORY| MemTotal            526933628     526933628     526933628     526933628
- MEMORY| MemFree             211916756     211916756     211916756     211916756
- MEMORY| Buffers                   580           580           580           580
- MEMORY| Cached               69614344      69614344      69614344      69614344
- MEMORY| Slab                 40401888      40401888      40401888      40401888
- MEMORY| SReclaimable         34377276      34377276      34377276      34377276
- MEMORY| MemLikelyFree       305918672     305918672     305918672     305918672
+ MEMORY| MemTotal            527666912     527666912     527666912     527666912
+ MEMORY| MemFree             462814080     462814080     462814080     462814080
+ MEMORY| Buffers                380580        380580        380580        380580
+ MEMORY| Cached               13737112      13737112      13737112      13737112
+ MEMORY| Slab                 13607132      13607132      13607132      13607132
+ MEMORY| SReclaimable          6639284       6639284       6639284       6639284
+ MEMORY| MemLikelyFree       475384432     475384432     475384432     475384432
 
  GLOBAL| FFT backend in use                                                 FFTW
  GLOBAL| FFTW guru interface                                                   T
@@ -174,9 +174,9 @@
  OPT| Step number                                                              0
  OPT| Optimization method                                                   BFGS
  OPT| Total energy [hartree]                                        0.8464309272
- OPT| Used time [s]                                                        0.001
+ OPT| Used time [s]                                                        0.002
  OPT| **************************************************************************
- OPT| Estimated peak process memory [MiB]                                    150
+ OPT| Estimated peak process memory [MiB]                                    152
 
  --------------------------
  OPTIMIZATION STEP:      1
@@ -208,7 +208,7 @@
  OPT| Step size                                                     0.4724315332
  OPT| Trust radius                                                  0.4724315332
  OPT| Decrease in energy                                                      NO
- OPT| Used time [s]                                                        0.000
+ OPT| Used time [s]                                                        0.002
  OPT|
  OPT| Maximum step size                                             0.4724315332
  OPT| Convergence limit for maximum step size                       0.0030000000
@@ -226,7 +226,7 @@
  OPT| Convergence limit for RMS gradient                            0.0003000000
  OPT| RMS gradient is converged                                               NO
  OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                    150
+ OPT| Estimated peak process memory after this step [MiB]                    152
 
  --------------------------
  OPTIMIZATION STEP:      2
@@ -258,7 +258,7 @@
  OPT| Step size                                                     0.4724315332
  OPT| Trust radius                                                  0.4724315332
  OPT| Decrease in energy                                                      NO
- OPT| Used time [s]                                                        0.002
+ OPT| Used time [s]                                                        0.008
  OPT|
  OPT| Maximum step size                                             0.4724315332
  OPT| Convergence limit for maximum step size                       0.0030000000
@@ -276,7 +276,7 @@
  OPT| Convergence limit for RMS gradient                            0.0003000000
  OPT| RMS gradient is converged                                               NO
  OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                    150
+ OPT| Estimated peak process memory after this step [MiB]                    152
 
  --------------------------
  OPTIMIZATION STEP:      3
@@ -308,7 +308,7 @@
  OPT| Step size                                                     0.4724315332
  OPT| Trust radius                                                  0.4724315332
  OPT| Decrease in energy                                                      NO
- OPT| Used time [s]                                                        0.001
+ OPT| Used time [s]                                                        0.006
  OPT|
  OPT| Maximum step size                                             0.4724315332
  OPT| Convergence limit for maximum step size                       0.0030000000
@@ -326,7 +326,7 @@
  OPT| Convergence limit for RMS gradient                            0.0003000000
  OPT| RMS gradient is converged                                               NO
  OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                    150
+ OPT| Estimated peak process memory after this step [MiB]                    152
 
  --------------------------
  OPTIMIZATION STEP:      4
@@ -358,7 +358,7 @@
  OPT| Step size                                                     0.4724315332
  OPT| Trust radius                                                  0.4724315332
  OPT| Decrease in energy                                                     YES
- OPT| Used time [s]                                                        0.001
+ OPT| Used time [s]                                                        0.007
  OPT|
  OPT| Maximum step size                                             0.4724315332
  OPT| Convergence limit for maximum step size                       0.0030000000
@@ -376,7 +376,7 @@
  OPT| Convergence limit for RMS gradient                            0.0003000000
  OPT| RMS gradient is converged                                               NO
  OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                    150
+ OPT| Estimated peak process memory after this step [MiB]                    152
 
  --------------------------
  OPTIMIZATION STEP:      5
@@ -408,7 +408,7 @@
  OPT| Step size                                                     0.4724315332
  OPT| Trust radius                                                  0.4724315332
  OPT| Decrease in energy                                                     YES
- OPT| Used time [s]                                                        0.001
+ OPT| Used time [s]                                                        0.010
  OPT|
  OPT| Maximum step size                                             0.4724315332
  OPT| Convergence limit for maximum step size                       0.0030000000
@@ -426,7 +426,7 @@
  OPT| Convergence limit for RMS gradient                            0.0003000000
  OPT| RMS gradient is converged                                               NO
  OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                    150
+ OPT| Estimated peak process memory after this step [MiB]                    152
 
  --------------------------
  OPTIMIZATION STEP:      6
@@ -458,7 +458,7 @@
  OPT| Step size                                                     0.1224555477
  OPT| Trust radius                                                  0.4724315332
  OPT| Decrease in energy                                                     YES
- OPT| Used time [s]                                                        0.001
+ OPT| Used time [s]                                                        0.008
  OPT|
  OPT| Maximum step size                                             0.1224555477
  OPT| Convergence limit for maximum step size                       0.0030000000
@@ -476,7 +476,7 @@
  OPT| Convergence limit for RMS gradient                            0.0003000000
  OPT| RMS gradient is converged                                               NO
  OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                    150
+ OPT| Estimated peak process memory after this step [MiB]                    152
 
  --------------------------
  OPTIMIZATION STEP:      7
@@ -508,7 +508,7 @@
  OPT| Step size                                                     0.4611331522
  OPT| Trust radius                                                  0.4724315332
  OPT| Decrease in energy                                                      NO
- OPT| Used time [s]                                                        0.001
+ OPT| Used time [s]                                                        0.007
  OPT|
  OPT| Maximum step size                                             0.4611331522
  OPT| Convergence limit for maximum step size                       0.0030000000
@@ -526,7 +526,7 @@
  OPT| Convergence limit for RMS gradient                            0.0003000000
  OPT| RMS gradient is converged                                               NO
  OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                    150
+ OPT| Estimated peak process memory after this step [MiB]                    152
 
  --------------------------
  OPTIMIZATION STEP:      8
@@ -558,7 +558,7 @@
  OPT| Step size                                                     0.3289188111
  OPT| Trust radius                                                  0.4724315332
  OPT| Decrease in energy                                                     YES
- OPT| Used time [s]                                                        0.001
+ OPT| Used time [s]                                                        0.007
  OPT|
  OPT| Maximum step size                                             0.3289188111
  OPT| Convergence limit for maximum step size                       0.0030000000
@@ -576,7 +576,7 @@
  OPT| Convergence limit for RMS gradient                            0.0003000000
  OPT| RMS gradient is converged                                               NO
  OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                    150
+ OPT| Estimated peak process memory after this step [MiB]                    152
 
  --------------------------
  OPTIMIZATION STEP:      9
@@ -608,7 +608,7 @@
  OPT| Step size                                                     0.0843330069
  OPT| Trust radius                                                  0.4724315332
  OPT| Decrease in energy                                                     YES
- OPT| Used time [s]                                                        0.001
+ OPT| Used time [s]                                                        0.007
  OPT|
  OPT| Maximum step size                                             0.0843330069
  OPT| Convergence limit for maximum step size                       0.0030000000
@@ -626,7 +626,7 @@
  OPT| Convergence limit for RMS gradient                            0.0003000000
  OPT| RMS gradient is converged                                               NO
  OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                    150
+ OPT| Estimated peak process memory after this step [MiB]                    152
 
  --------------------------
  OPTIMIZATION STEP:     10
@@ -658,7 +658,7 @@
  OPT| Step size                                                     0.0391178416
  OPT| Trust radius                                                  0.4724315332
  OPT| Decrease in energy                                                     YES
- OPT| Used time [s]                                                        0.001
+ OPT| Used time [s]                                                        0.008
  OPT|
  OPT| Maximum step size                                             0.0391178416
  OPT| Convergence limit for maximum step size                       0.0030000000
@@ -676,7 +676,7 @@
  OPT| Convergence limit for RMS gradient                            0.0003000000
  OPT| RMS gradient is converged                                               NO
  OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                    150
+ OPT| Estimated peak process memory after this step [MiB]                    152
 
  --------------------------
  OPTIMIZATION STEP:     11
@@ -708,7 +708,7 @@
  OPT| Step size                                                     0.0032818944
  OPT| Trust radius                                                  0.4724315332
  OPT| Decrease in energy                                                     YES
- OPT| Used time [s]                                                        0.001
+ OPT| Used time [s]                                                        0.007
  OPT|
  OPT| Maximum step size                                             0.0032818944
  OPT| Convergence limit for maximum step size                       0.0030000000
@@ -726,7 +726,7 @@
  OPT| Convergence limit for RMS gradient                            0.0003000000
  OPT| RMS gradient is converged                                               NO
  OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                    150
+ OPT| Estimated peak process memory after this step [MiB]                    152
 
  --------------------------
  OPTIMIZATION STEP:     12
@@ -758,7 +758,7 @@
  OPT| Step size                                                     0.0050384377
  OPT| Trust radius                                                  0.4724315332
  OPT| Decrease in energy                                                     YES
- OPT| Used time [s]                                                        0.001
+ OPT| Used time [s]                                                        0.009
  OPT|
  OPT| Maximum step size                                             0.0050384377
  OPT| Convergence limit for maximum step size                       0.0030000000
@@ -776,7 +776,7 @@
  OPT| Convergence limit for RMS gradient                            0.0003000000
  OPT| RMS gradient is converged                                               NO
  OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                    150
+ OPT| Estimated peak process memory after this step [MiB]                    152
 
  --------------------------
  OPTIMIZATION STEP:     13
@@ -808,7 +808,7 @@
  OPT| Step size                                                     0.0031458906
  OPT| Trust radius                                                  0.4724315332
  OPT| Decrease in energy                                                     YES
- OPT| Used time [s]                                                        0.001
+ OPT| Used time [s]                                                        0.009
  OPT|
  OPT| Maximum step size                                             0.0031458906
  OPT| Convergence limit for maximum step size                       0.0030000000
@@ -826,7 +826,7 @@
  OPT| Convergence limit for RMS gradient                            0.0003000000
  OPT| RMS gradient is converged                                               NO
  OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                    150
+ OPT| Estimated peak process memory after this step [MiB]                    152
 
  --------------------------
  OPTIMIZATION STEP:     14
@@ -858,7 +858,7 @@
  OPT| Step size                                                     0.0010191107
  OPT| Trust radius                                                  0.4724315332
  OPT| Decrease in energy                                                     YES
- OPT| Used time [s]                                                        0.001
+ OPT| Used time [s]                                                        0.009
  OPT|
  OPT| Maximum step size                                             0.0010191107
  OPT| Convergence limit for maximum step size                       0.0030000000
@@ -876,7 +876,7 @@
  OPT| Convergence limit for RMS gradient                            0.0003000000
  OPT| RMS gradient is converged                                              YES
  OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                    150
+ OPT| Estimated peak process memory after this step [MiB]                    152
 
  *******************************************************************************
  ***                    GEOMETRY OPTIMIZATION COMPLETED                      ***
@@ -926,7 +926,7 @@
                                           AVERAGE   MAXIMUM   AVERAGE   MAXIMUM
  -------------------------------------------------------------------------------
 
- MEMORY| Estimated peak process memory [MiB]                                 150
+ MEMORY| Estimated peak process memory [MiB]                                 152
 
  -------------------------------------------------------------------------------
  -                                                                             -
@@ -997,34 +997,21 @@
  -------------------------------------------------------------------------------
  SUBROUTINE                       CALLS  ASD         SELF TIME        TOTAL TIME
                                 MAXIMUM       AVERAGE  MAXIMUM  AVERAGE  MAXIMUM
- CP2K                                 1  1.0    0.002    0.002    0.016    0.016
- cp_geo_opt                           1  2.0    0.000    0.000    0.012    0.012
- geoopt_bfgs                          1  3.0    0.001    0.001    0.012    0.012
- write_restart                       15  4.0    0.006    0.006    0.006    0.006
- write_bfgs_hessian                  14  4.0    0.001    0.001    0.002    0.002
- fist_create_force_env                1  2.0    0.000    0.000    0.002    0.002
- fist_init                            1  3.0    0.000    0.000    0.002    0.002
- cp_eval_at                          16  4.0    0.001    0.001    0.002    0.002
- write_trajectory                    30  4.0    0.001    0.001    0.001    0.001
- topology_control                     1  4.0    0.000    0.000    0.001    0.001
- connectivity_control                 1  5.0    0.000    0.000    0.001    0.001
- fist_calc_energy_force              16  5.0    0.000    0.000    0.001    0.001
- topology_generate_bond               2  6.0    0.000    0.000    0.001    0.001
- cp_fm_write_unformatted             14  5.0    0.001    0.001    0.001    0.001
- write_final_structure                1  4.0    0.000    0.000    0.000    0.000
- update_input                        15  5.0    0.000    0.000    0.000    0.000
- topology_generate_bond_4             2  7.0    0.000    0.000    0.000    0.000
- build_initial_hess                   1  4.0    0.000    0.000    0.000    0.000
- update_subsys                       15  6.0    0.000    0.000    0.000    0.000
- force_field_control                  1  4.0    0.000    0.000    0.000    0.000
- force_nonbond                       16  6.0    0.000    0.000    0.000    0.000
+ CP2K                                 1  1.0    0.004    0.004    0.131    0.131
+ cp_geo_opt                           1  2.0    0.000    0.000    0.125    0.125
+ geoopt_bfgs                          1  3.0    0.003    0.003    0.125    0.125
+ write_restart                       15  4.0    0.062    0.062    0.064    0.064
+ write_bfgs_hessian                  14  4.0    0.025    0.025    0.028    0.028
+ write_trajectory                    30  4.0    0.016    0.016    0.016    0.016
+ cp_eval_at                          16  4.0    0.003    0.003    0.006    0.006
+ write_final_structure                1  4.0    0.005    0.005    0.005    0.005
  -------------------------------------------------------------------------------
 
  The number of warnings for this run is : 0
  
  -------------------------------------------------------------------------------
-  **** **** ******  **  PROGRAM ENDED AT                 2026-12-22 20:06:24.473
- ***** ** ***  *** **   PROGRAM RAN ON                                    login4
+  **** **** ******  **  PROGRAM ENDED AT                 2026-12-27 11:30:05.615
+ ***** ** ***  *** **   PROGRAM RAN ON                                  n2login5
  **    ****   ******    PROGRAM RAN BY                                  user
- ***** **    ** ** **   PROGRAM PROCESS ID                                 71062
+ ***** **    ** ** **   PROGRAM PROCESS ID                               3164643
   **** **  *******  **  PROGRAM STOPPED IN /scratch/...

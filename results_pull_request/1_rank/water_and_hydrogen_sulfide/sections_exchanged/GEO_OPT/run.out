@@ -18,22 +18,22 @@
  DBCSR| Split modifier for TAS multiplication algorithm                  1.0E+00 (U)
 
 
-  **** **** ******  **  PROGRAM STARTED AT               2026-12-22 20:06:46.246
- ***** ** ***  *** **   PROGRAM STARTED ON                                login4
+  **** **** ******  **  PROGRAM STARTED AT               2026-12-27 11:30:19.399
+ ***** ** ***  *** **   PROGRAM STARTED ON                              n2login5
  **    ****   ******    PROGRAM STARTED BY                              user
- ***** **    ** ** **   PROGRAM PROCESS ID                                 77280
+ ***** **    ** ** **   PROGRAM PROCESS ID                               3165602
   **** **  *******  **  PROGRAM STARTED IN /scratch/...
 
  CP2K| version string:                 CP2K version 2026.2 (Development Version)
- CP2K| source code revision number:                                   f4bf64eda0
+ CP2K| source code revision number:                                      9db05bb
  CP2K| cp2kflags: omp libint fftw3 libxc libxc_gpu parallel scalapack spglib ope
  CP2K|            nblas libwignernj
  CP2K| is freely available from                            https://www.cp2k.org/
- CP2K| Program compiled at                                   2026-12-22 20:04:17
- CP2K| Program compiled on                                                login4
+ CP2K| Program compiled at                                   2026-12-27 11:25:35
+ CP2K| Program compiled on                                                      
  CP2K| Program compiled with                                  GCC version 14.3.0
  CP2K| Program compiled for                                               x86_64
- CP2K| Program compiled in    /scratch/...
+ CP2K| Program compiled in                              /tmp/user_build_7288
  CP2K| Program executable     /scratch/...
  CP2K| Data directory path    /scratch/...
  CP2K| Input file name                                                   run.inp
@@ -62,17 +62,17 @@
  GLOBAL| Number of threads for this process                                    1
  GLOBAL| This output is from process                                           0
  GLOBAL| OpenMP stack size per thread (OMP_STACKSIZE)                    default
- GLOBAL| CPU model name                          AMD EPYC 9655 96-Core Processor
+ GLOBAL| CPU model name                          AMD EPYC 7763 64-Core Processor
 
  MEMORY| system memory details [Kb]
  MEMORY|                        rank 0           min           max       average
- MEMORY| MemTotal            526933628     526933628     526933628     526933628
- MEMORY| MemFree             211434616     211434616     211434616     211434616
- MEMORY| Buffers                   580           580           580           580
- MEMORY| Cached               69322772      69322772      69322772      69322772
- MEMORY| Slab                 40412404      40412404      40412404      40412404
- MEMORY| SReclaimable         34388888      34388888      34388888      34388888
- MEMORY| MemLikelyFree       305136364     305136364     305136364     305136364
+ MEMORY| MemTotal            527666912     527666912     527666912     527666912
+ MEMORY| MemFree             460334284     460334284     460334284     460334284
+ MEMORY| Buffers                380664        380664        380664        380664
+ MEMORY| Cached               13769956      13769956      13769956      13769956
+ MEMORY| Slab                 13608104      13608104      13608104      13608104
+ MEMORY| SReclaimable          6639292       6639292       6639292       6639292
+ MEMORY| MemLikelyFree       472937348     472937348     472937348     472937348
 
  GLOBAL| FFT backend in use                                                 FFTW
  GLOBAL| FFTW guru interface                                                   T
@@ -174,24 +174,24 @@
  OPT| Total energy [hartree]                                        0.1974445439
  OPT| Used time [s]                                                        0.001
  OPT| **************************************************************************
- OPT| Estimated peak process memory [MiB]                                    149
+ OPT| Estimated peak process memory [MiB]                                    151
 
  --------------------------
  OPTIMIZATION STEP:      1
  --------------------------
 
- ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            6.306477612829079
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            6.306477612829078
 
  FORCES| Atomic forces [hartree/bohr]
  FORCES|   Atom     x                   y                   z                   |f|
- FORCES|      1 -7.940456297463E-01  6.383782391595E-15  0.000000000000E+00   7.940456297463E-01
+ FORCES|      1 -7.940456297463E-01  5.169475958411E-15  0.000000000000E+00   7.940456297463E-01
  FORCES|      2  3.971411909821E-01 -8.054513291397E+00  0.000000000000E+00   8.064298201757E+00
- FORCES|      3  3.971411909822E-01  8.054513291397E+00  0.000000000000E+00   8.064298201757E+00
+ FORCES|      3  3.971411909821E-01  8.054513291397E+00  0.000000000000E+00   8.064298201757E+00
  FORCES|      4 -4.019708363325E-01  0.000000000000E+00  4.996003610813E-15   4.019708363325E-01
  FORCES|      5  2.008670420573E-01  0.000000000000E+00  7.654700856938E+00   7.657335879912E+00
  FORCES|      6  2.008670420573E-01  0.000000000000E+00 -7.654700856938E+00   7.657335879912E+00
- FORCES| Sum    -8.326672684689E-17  1.776356839400E-15  0.000000000000E+00
- FORCES| Total atomic force                                                   1.778307332461E-15
+ FORCES| Sum     2.775557561563E-17  0.000000000000E+00  0.000000000000E+00
+ FORCES| Total atomic force                                                   2.775557561563E-17
 
  OPT| **************************************************************************
  OPT| Step number                                                              1
@@ -203,7 +203,7 @@
  OPT| Step size                                                     0.4724315332
  OPT| Trust radius                                                  0.4724315332
  OPT| Decrease in energy                                                      NO
- OPT| Used time [s]                                                        0.000
+ OPT| Used time [s]                                                        0.002
  OPT|
  OPT| Maximum step size                                             0.4724315332
  OPT| Convergence limit for maximum step size                       0.0030000000
@@ -221,24 +221,24 @@
  OPT| Convergence limit for RMS gradient                            0.0003000000
  OPT| RMS gradient is converged                                               NO
  OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                    149
+ OPT| Estimated peak process memory after this step [MiB]                    151
 
  --------------------------
  OPTIMIZATION STEP:      2
  --------------------------
 
- ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            5.826977219755361
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            5.826977219755292
 
  FORCES| Atomic forces [hartree/bohr]
  FORCES|   Atom     x                   y                   z                   |f|
- FORCES|      1  5.051722535038E+00 -6.217266355107E-14  8.708602979727E-20   5.051722535038E+00
+ FORCES|      1  5.051722535038E+00 -9.936513487601E-14  8.708602979727E-20   5.051722535038E+00
  FORCES|      2 -2.525678858714E+00 -1.004302407808E+01  0.000000000000E+00   1.035574170836E+01
  FORCES|      3 -2.525678858714E+00  1.004302407808E+01  0.000000000000E+00   1.035574170836E+01
- FORCES|      4 -4.701252872815E+00  1.741720595945E-19 -4.773967714491E-14   4.701252872815E+00
- FORCES|      5  2.350444027603E+00  0.000000000000E+00  5.679632949086E+00   6.146772938968E+00
+ FORCES|      4 -4.701252872815E+00  1.741720595945E-19 -6.827880310048E-14   4.701252872815E+00
+ FORCES|      5  2.350444027602E+00  0.000000000000E+00  5.679632949086E+00   6.146772938968E+00
  FORCES|      6  2.350444027602E+00  0.000000000000E+00 -5.679632949086E+00   6.146772938968E+00
- FORCES| Sum     4.440892098501E-16  1.741720595945E-19  1.776356839400E-15
- FORCES| Total atomic force                                                   1.831026727693E-15
+ FORCES| Sum     8.881784197001E-16  1.741720595945E-19  0.000000000000E+00
+ FORCES| Total atomic force                                                   8.881784367777E-16
 
  OPT| **************************************************************************
  OPT| Step number                                                              2
@@ -250,7 +250,7 @@
  OPT| Step size                                                     0.4724315332
  OPT| Trust radius                                                  0.4724315332
  OPT| Decrease in energy                                                      NO
- OPT| Used time [s]                                                        0.001
+ OPT| Used time [s]                                                        0.007
  OPT|
  OPT| Maximum step size                                             0.4724315332
  OPT| Convergence limit for maximum step size                       0.0030000000
@@ -268,24 +268,24 @@
  OPT| Convergence limit for RMS gradient                            0.0003000000
  OPT| RMS gradient is converged                                               NO
  OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                    150
+ OPT| Estimated peak process memory after this step [MiB]                    151
 
  --------------------------
  OPTIMIZATION STEP:      3
  --------------------------
 
- ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            5.970072612659625
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            5.970072612659491
 
  FORCES| Atomic forces [hartree/bohr]
  FORCES|   Atom     x                   y                   z                   |f|
- FORCES|      1  9.484152802430E-01 -9.409154729755E-14  0.000000000000E+00   9.484152802430E-01
+ FORCES|      1  9.484152802430E-01 -3.341774223333E-13 -1.459605673087E-19   9.484152802430E-01
  FORCES|      2 -4.740489847216E-01  1.092551121690E-01  0.000000000000E+00   4.864762270149E-01
- FORCES|      3 -4.740489847217E-01 -1.092551121689E-01  0.000000000000E+00   4.864762270149E-01
- FORCES|      4 -6.565005814373E+00  1.459605673087E-19 -4.773959005888E-14   6.565005814373E+00
+ FORCES|      3 -4.740489847217E-01 -1.092551121686E-01  0.000000000000E+00   4.864762270149E-01
+ FORCES|      4 -6.565005814372E+00  2.919211346175E-19 -8.215635786169E-14   6.565005814372E+00
  FORCES|      5  3.282344251786E+00  0.000000000000E+00  1.103288326947E+01   1.151079046048E+01
  FORCES|      6  3.282344251786E+00  0.000000000000E+00 -1.103288326947E+01   1.151079046048E+01
- FORCES| Sum    -8.881784197001E-16  1.459605673087E-19  1.776356839400E-15
- FORCES| Total atomic force                                                   1.986027327961E-15
+ FORCES| Sum     8.881784197001E-16  2.919211346175E-19  0.000000000000E+00
+ FORCES| Total atomic force                                                   8.881784676736E-16
 
  OPT| **************************************************************************
  OPT| Step number                                                              3
@@ -297,7 +297,7 @@
  OPT| Step size                                                     0.4724315332
  OPT| Trust radius                                                  0.4724315332
  OPT| Decrease in energy                                                      NO
- OPT| Used time [s]                                                        0.001
+ OPT| Used time [s]                                                        0.005
  OPT|
  OPT| Maximum step size                                             0.4724315332
  OPT| Convergence limit for maximum step size                       0.0030000000
@@ -315,24 +315,24 @@
  OPT| Convergence limit for RMS gradient                            0.0003000000
  OPT| RMS gradient is converged                                               NO
  OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                    150
+ OPT| Estimated peak process memory after this step [MiB]                    151
 
  --------------------------
  OPTIMIZATION STEP:      4
  --------------------------
 
- ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            4.663146203857428
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            4.663146203857237
 
  FORCES| Atomic forces [hartree/bohr]
  FORCES|   Atom     x                   y                   z                   |f|
- FORCES|      1 -7.921332482890E-02  2.094855479418E-13 -7.672114506618E-19   7.921332482890E-02
- FORCES|      2  3.978611795079E-02  9.182505539561E+00  0.000000000000E+00   9.182591732144E+00
- FORCES|      3  3.978611795053E-02 -9.182505539561E+00  0.000000000000E+00   9.182591732145E+00
- FORCES|      4  4.203007322249E+00 -3.409828669608E-19  7.549593288596E-14   4.203007322249E+00
+ FORCES|      1 -7.921332482891E-02 -1.814516493586E-13 -2.216388635245E-18   7.921332482891E-02
+ FORCES|      2  3.978611795069E-02  9.182505539561E+00  0.000000000000E+00   9.182591732144E+00
+ FORCES|      3  3.978611795063E-02 -9.182505539561E+00  0.000000000000E+00   9.182591732144E+00
+ FORCES|      4  4.203007322249E+00 -4.262285837010E-19  1.640376682770E-13   4.203007322249E+00
  FORCES|      5 -2.101683116661E+00  0.000000000000E+00 -3.421888640075E+00   4.015768144195E+00
  FORCES|      6 -2.101683116661E+00  0.000000000000E+00  3.421888640075E+00   4.015768144195E+00
- FORCES| Sum     0.000000000000E+00 -3.409828669608E-19  0.000000000000E+00
- FORCES| Total atomic force                                                   3.409828669608E-19
+ FORCES| Sum     0.000000000000E+00 -4.262285837010E-19 -4.440892098501E-16
+ FORCES| Total atomic force                                                   4.440894143932E-16
 
  OPT| **************************************************************************
  OPT| Step number                                                              4
@@ -344,7 +344,7 @@
  OPT| Step size                                                     0.4724315332
  OPT| Trust radius                                                  0.4724315332
  OPT| Decrease in energy                                                      NO
- OPT| Used time [s]                                                        0.001
+ OPT| Used time [s]                                                        0.005
  OPT|
  OPT| Maximum step size                                             0.4724315332
  OPT| Convergence limit for maximum step size                       0.0030000000
@@ -362,24 +362,24 @@
  OPT| Convergence limit for RMS gradient                            0.0003000000
  OPT| RMS gradient is converged                                               NO
  OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                    150
+ OPT| Estimated peak process memory after this step [MiB]                    151
 
  --------------------------
  OPTIMIZATION STEP:      5
  --------------------------
 
- ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            3.701580449281004
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            3.701580449280837
 
  FORCES| Atomic forces [hartree/bohr]
  FORCES|   Atom     x                   y                   z                   |f|
- FORCES|      1 -9.978896153048E-01 -8.232335898751E-13  2.680929580725E-19   9.978896153048E-01
- FORCES|      2  4.991307894939E-01  7.053946142710E+00  0.000000000000E+00   7.071583113368E+00
- FORCES|      3  4.991307894944E-01 -7.053946142709E+00  0.000000000000E+00   7.071583113368E+00
- FORCES|      4  7.147134171493E-01  3.217115496870E-18 -4.760108027376E-14   7.147134171493E-01
- FORCES|      5 -3.575426904164E-01  0.000000000000E+00 -6.370143341189E+00   6.380169508937E+00
- FORCES|      6 -3.575426904164E-01  0.000000000000E+00  6.370143341189E+00   6.380169508937E+00
- FORCES| Sum     0.000000000000E+00  3.217115496870E-18  0.000000000000E+00
- FORCES| Total atomic force                                                   3.217115496870E-18
+ FORCES|      1 -9.978896153048E-01  1.943694571968E-15  8.936431935751E-19   9.978896153048E-01
+ FORCES|      2  4.991307894942E-01  7.053946142710E+00  0.000000000000E+00   7.071583113368E+00
+ FORCES|      3  4.991307894942E-01 -7.053946142710E+00  0.000000000000E+00   7.071583113368E+00
+ FORCES|      4  7.147134171493E-01 -8.042788742176E-19 -1.049863584093E-13   7.147134171493E-01
+ FORCES|      5 -3.575426904165E-01  0.000000000000E+00 -6.370143341189E+00   6.380169508937E+00
+ FORCES|      6 -3.575426904163E-01  0.000000000000E+00  6.370143341189E+00   6.380169508937E+00
+ FORCES| Sum     1.665334536938E-16 -8.042788742176E-19  8.881784197001E-16
+ FORCES| Total atomic force                                                   9.036564298917E-16
 
  OPT| **************************************************************************
  OPT| Step number                                                              5
@@ -391,7 +391,7 @@
  OPT| Step size                                                     0.4724315332
  OPT| Trust radius                                                  0.4724315332
  OPT| Decrease in energy                                                      NO
- OPT| Used time [s]                                                        0.001
+ OPT| Used time [s]                                                        0.007
  OPT|
  OPT| Maximum step size                                             0.4724315332
  OPT| Convergence limit for maximum step size                       0.0030000000
@@ -409,24 +409,24 @@
  OPT| Convergence limit for RMS gradient                            0.0003000000
  OPT| RMS gradient is converged                                               NO
  OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                    150
+ OPT| Estimated peak process memory after this step [MiB]                    151
 
  --------------------------
  OPTIMIZATION STEP:      6
  --------------------------
 
- ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.820021729518474
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.820021729526937
 
  FORCES| Atomic forces [hartree/bohr]
  FORCES|   Atom     x                   y                   z                   |f|
- FORCES|      1  1.578610201931E+00 -1.725325423601E-12 -2.488717932476E-15   1.578610201931E+00
- FORCES|      2 -7.891067007006E-01 -4.312399058088E+00  1.241061633543E-15   4.384002169398E+00
- FORCES|      3 -7.891067006801E-01  4.312399058090E+00  1.241061633540E-15   4.384002169396E+00
- FORCES|      4  6.302234263642E-01 -9.993454479733E-17  1.520377601000E-13   6.302234263642E-01
- FORCES|      5 -3.153101134573E-01  0.000000000000E+00  9.198085299601E-01   9.723518907452E-01
- FORCES|      6 -3.153101134571E-01  0.000000000000E+00 -9.198085299603E-01   9.723518907453E-01
- FORCES| Sum     2.220446049250E-16 -9.993454479733E-17 -1.110223024625E-16
- FORCES| Total atomic force                                                   2.676129134856E-16
+ FORCES|      1  1.578610201936E+00  3.694296536793E-13 -2.191458038195E-17   1.578610201936E+00
+ FORCES|      2 -7.891067006932E-01 -4.312399058108E+00  0.000000000000E+00   4.384002169417E+00
+ FORCES|      3 -7.891067006926E-01  4.312399058108E+00  0.000000000000E+00   4.384002169417E+00
+ FORCES|      4  6.302234263654E-01 -2.942235329058E-18  2.241134932071E-13   6.302234263654E-01
+ FORCES|      5 -3.153101134581E-01  0.000000000000E+00  9.198085299729E-01   9.723518907576E-01
+ FORCES|      6 -3.153101134575E-01  0.000000000000E+00 -9.198085299732E-01   9.723518907577E-01
+ FORCES| Sum     2.220446049250E-16 -2.942235329058E-18 -1.110223024625E-16
+ FORCES| Total atomic force                                                   2.482708500189E-16
 
  OPT| **************************************************************************
  OPT| Step number                                                              6
@@ -438,7 +438,7 @@
  OPT| Step size                                                     0.4724315332
  OPT| Trust radius                                                  0.4724315332
  OPT| Decrease in energy                                                      NO
- OPT| Used time [s]                                                        0.001
+ OPT| Used time [s]                                                        0.005
  OPT|
  OPT| Maximum step size                                             0.4724315332
  OPT| Convergence limit for maximum step size                       0.0030000000
@@ -456,24 +456,24 @@
  OPT| Convergence limit for RMS gradient                            0.0003000000
  OPT| RMS gradient is converged                                               NO
  OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                    150
+ OPT| Estimated peak process memory after this step [MiB]                    151
 
  --------------------------
  OPTIMIZATION STEP:      7
  --------------------------
 
- ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.027792831700091
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.027792831700215
 
  FORCES| Atomic forces [hartree/bohr]
  FORCES|   Atom     x                   y                   z                   |f|
- FORCES|      1 -5.260576726418E-02 -4.844270798084E-11  1.306545506903E-15   5.260576726418E-02
- FORCES|      2  2.650366234154E-02 -3.959053544723E-01 -6.594317306951E-16   3.967914991748E-01
- FORCES|      3  2.650366233866E-02  3.959053545208E-01 -6.594317296745E-16   3.967914992230E-01
- FORCES|      4 -5.357343513601E-01 -1.925740380921E-15 -2.683153871279E-12   5.357343513601E-01
- FORCES|      5  2.676663969732E-01  0.000000000000E+00  2.838675850477E-02   2.691674351162E-01
- FORCES|      6  2.676663969709E-01  0.000000000000E+00 -2.838675850209E-02   2.691674351136E-01
- FORCES| Sum    -1.110223024625E-16 -3.836123905836E-17  0.000000000000E+00
- FORCES| Total atomic force                                                   1.174629145993E-16
+ FORCES|      1 -5.260576726499E-02 -4.530926944418E-12 -5.694529307605E-17   5.260576726499E-02
+ FORCES|      2  2.650366234201E-02 -3.959053544954E-01  0.000000000000E+00   3.967914991978E-01
+ FORCES|      3  2.650366233900E-02  3.959053544999E-01  0.000000000000E+00   3.967914992021E-01
+ FORCES|      4 -5.357343513610E-01 -2.332333812157E-17 -4.500405557373E-12   5.357343513610E-01
+ FORCES|      5  2.676663969743E-01  0.000000000000E+00  2.838675850639E-02   2.691674351175E-01
+ FORCES|      6  2.676663969707E-01  0.000000000000E+00 -2.838675850189E-02   2.691674351134E-01
+ FORCES| Sum     0.000000000000E+00  3.218781310968E-17  0.000000000000E+00
+ FORCES| Total atomic force                                                   3.218781310968E-17
 
  OPT| **************************************************************************
  OPT| Step number                                                              7
@@ -482,12 +482,12 @@
  OPT| Effective energy change [hartree]                            -0.7922288978
  OPT| Predicted energy change [hartree]                            -0.7857342866
  OPT| Scaling factor                                                1.0000000000
- OPT| Step size                                                     0.1500021029
+ OPT| Step size                                                     0.1500021028
  OPT| Trust radius                                                  0.4724315332
  OPT| Decrease in energy                                                     YES
- OPT| Used time [s]                                                        0.001
+ OPT| Used time [s]                                                        0.005
  OPT|
- OPT| Maximum step size                                             0.1500021029
+ OPT| Maximum step size                                             0.1500021028
  OPT| Convergence limit for maximum step size                       0.0030000000
  OPT| Maximum step size is converged                                          NO
  OPT|
@@ -503,24 +503,24 @@
  OPT| Convergence limit for RMS gradient                            0.0003000000
  OPT| RMS gradient is converged                                               NO
  OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                    150
+ OPT| Estimated peak process memory after this step [MiB]                    151
 
  --------------------------
  OPTIMIZATION STEP:      8
  --------------------------
 
- ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.005559722722181
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.005559722722225
 
  FORCES| Atomic forces [hartree/bohr]
  FORCES|   Atom     x                   y                   z                   |f|
- FORCES|      1  2.385343780149E-01  7.190987972803E-10 -2.211838725595E-15   2.385343780149E-01
- FORCES|      2 -1.190664519208E-01 -1.780738986433E-02  9.924407436956E-16   1.203907102180E-01
- FORCES|      3 -1.190664513505E-01  1.780738914524E-02  9.924407389835E-16   1.203907095476E-01
- FORCES|      4 -3.856199790911E-02 -8.326652615539E-15  6.379669940233E-11   3.856199790911E-02
- FORCES|      5  1.908026155229E-02  2.136552477373E-16 -1.317763527924E-01   1.331505296128E-01
- FORCES|      6  1.908026161322E-02  2.136552484194E-16  1.317763527286E-01   1.331505295584E-01
- FORCES| Sum    -6.938893903907E-18  5.885902158038E-19  0.000000000000E+00
- FORCES| Total atomic force                                                   6.963812680696E-18
+ FORCES|      1  2.385343780159E-01  7.004132498699E-11 -4.481674565798E-16   2.385343780159E-01
+ FORCES|      2 -1.190664516626E-01 -1.780738953973E-02  0.000000000000E+00   1.203907099146E-01
+ FORCES|      3 -1.190664516097E-01  1.780738946969E-02  0.000000000000E+00   1.203907098519E-01
+ FORCES|      4 -3.856199790870E-02 -2.686988237987E-16  1.050713740856E-10   3.856199790870E-02
+ FORCES|      5  1.908026153250E-02  0.000000000000E+00 -1.317763528134E-01   1.331505296308E-01
+ FORCES|      6  1.908026163260E-02  0.000000000000E+00  1.317763527083E-01   1.331505295411E-01
+ FORCES| Sum     2.775557561563E-17 -1.551408498240E-18  0.000000000000E+00
+ FORCES| Total atomic force                                                   2.779890008765E-17
 
  OPT| **************************************************************************
  OPT| Step number                                                              8
@@ -532,7 +532,7 @@
  OPT| Step size                                                     0.0497776227
  OPT| Trust radius                                                  0.4724315332
  OPT| Decrease in energy                                                     YES
- OPT| Used time [s]                                                        0.001
+ OPT| Used time [s]                                                        0.005
  OPT|
  OPT| Maximum step size                                             0.0497776227
  OPT| Convergence limit for maximum step size                       0.0030000000
@@ -550,24 +550,24 @@
  OPT| Convergence limit for RMS gradient                            0.0003000000
  OPT| RMS gradient is converged                                               NO
  OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                    150
+ OPT| Estimated peak process memory after this step [MiB]                    151
 
  --------------------------
  OPTIMIZATION STEP:      9
  --------------------------
 
- ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000160805920493
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000160805920488
 
  FORCES| Atomic forces [hartree/bohr]
  FORCES|   Atom     x                   y                   z                   |f|
- FORCES|      1  4.275255769100E-02 -8.671926493445E-09  2.148892708965E-15   4.275255769100E-02
- FORCES|      2 -2.117552147046E-02 -3.521942172753E-02  6.137632796282E-16   4.109513811106E-02
- FORCES|      3 -2.117552812325E-02  3.521943039944E-02  6.137634730572E-16   4.109514897113E-02
- FORCES|      4  1.077768700292E-02  1.445169436050E-14 -1.223719447386E-09   1.077768700292E-02
- FORCES|      5 -5.589596962014E-03 -2.888343666040E-16 -9.954427860717E-02   9.970108824692E-02
- FORCES|      6 -5.589598138197E-03 -2.888344272133E-16  9.954427983089E-02   9.970108953465E-02
- FORCES| Sum     5.204170427930E-18 -3.762241133044E-18  0.000000000000E+00
- FORCES| Total atomic force                                                   6.421670202222E-18
+ FORCES|      1  4.275255769130E-02 -8.329107532541E-10  5.368360177569E-15   4.275255769130E-02
+ FORCES|      2 -2.117552447653E-02 -3.521942564728E-02  6.819592967210E-17   4.109514301934E-02
+ FORCES|      3 -2.117552511748E-02  3.521942648018E-02  6.819593173836E-17   4.109514406343E-02
+ FORCES|      4  1.077768700276E-02  2.148371711233E-15 -2.014253814998E-09   1.077768700276E-02
+ FORCES|      5 -5.589596581939E-03 -5.663418569066E-18 -9.954427821210E-02   9.970108783117E-02
+ FORCES|      6 -5.589598518106E-03 -5.663420525222E-18  9.954428022635E-02   9.970108995079E-02
+ FORCES| Sum    -3.469446951954E-18 -1.344502646990E-19  0.000000000000E+00
+ FORCES| Total atomic force                                                   3.472051126654E-18
 
  OPT| **************************************************************************
  OPT| Step number                                                              9
@@ -579,7 +579,7 @@
  OPT| Step size                                                     0.0262773674
  OPT| Trust radius                                                  0.4724315332
  OPT| Decrease in energy                                                     YES
- OPT| Used time [s]                                                        0.001
+ OPT| Used time [s]                                                        0.005
  OPT|
  OPT| Maximum step size                                             0.0262773674
  OPT| Convergence limit for maximum step size                       0.0030000000
@@ -589,7 +589,7 @@
  OPT| Convergence limit for RMS step size                           0.0015000000
  OPT| RMS step size is converged                                              NO
  OPT|
- OPT| Maximum gradient                                              0.0995442798
+ OPT| Maximum gradient                                              0.0995442802
  OPT| Convergence limit for maximum gradient                        0.0004500000
  OPT| Maximum gradient is converged                                           NO
  OPT|
@@ -597,24 +597,24 @@
  OPT| Convergence limit for RMS gradient                            0.0003000000
  OPT| RMS gradient is converged                                               NO
  OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                    150
+ OPT| Estimated peak process memory after this step [MiB]                    151
 
  --------------------------
  OPTIMIZATION STEP:     10
  --------------------------
 
- ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000721020716393
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000721020716394
 
  FORCES| Atomic forces [hartree/bohr]
  FORCES|   Atom     x                   y                   z                   |f|
- FORCES|      1  1.794260698037E-04  1.555016615113E-07 -9.733225405087E-14   1.794261371873E-04
- FORCES|      2  1.109174109028E-04 -9.613425760382E-03 -1.421289778124E-18   9.614065608390E-03
- FORCES|      3  1.110374997704E-04  9.613270259134E-03 -1.422828935736E-18   9.613911503728E-03
- FORCES|      4 -1.250391555947E-02 -4.127756353317E-13  3.501300889820E-08   1.250391555952E-02
- FORCES|      5  6.051250430943E-03 -2.755390549291E-16  3.621690295265E-03   7.052252999773E-03
- FORCES|      6  6.051284148051E-03 -2.755405903650E-16 -3.621725308176E-03   7.052299911968E-03
- FORCES| Sum     8.673617379884E-19  6.434735870875E-19  0.000000000000E+00
- FORCES| Total atomic force                                                   1.079988260031E-18
+ FORCES|      1  1.794260698209E-04  1.494359836665E-08 -1.602571840072E-13   1.794260704432E-04
+ FORCES|      2  1.109716853550E-04 -9.613355481621E-03  6.043437953458E-18   9.613995960627E-03
+ FORCES|      3  1.109832253009E-04  9.613340538061E-03  6.044066579520E-18   9.613981151273E-03
+ FORCES|      4 -1.250391555956E-02 -3.843512317220E-14  5.763289626788E-08   1.250391555969E-02
+ FORCES|      5  6.051239539643E-03 -7.960002814188E-17  3.621678985255E-03   7.052237846129E-03
+ FORCES|      6  6.051295039438E-03 -7.960075827757E-17 -3.621736617991E-03   7.052315065595E-03
+ FORCES| Sum     0.000000000000E+00 -1.960650839639E-19  0.000000000000E+00
+ FORCES| Total atomic force                                                   1.960650839639E-19
 
  OPT| **************************************************************************
  OPT| Step number                                                             10
@@ -626,7 +626,7 @@
  OPT| Step size                                                     0.0056197796
  OPT| Trust radius                                                  0.4724315332
  OPT| Decrease in energy                                                     YES
- OPT| Used time [s]                                                        0.001
+ OPT| Used time [s]                                                        0.007
  OPT|
  OPT| Maximum step size                                             0.0056197796
  OPT| Convergence limit for maximum step size                       0.0030000000
@@ -644,24 +644,24 @@
  OPT| Convergence limit for RMS gradient                            0.0003000000
  OPT| RMS gradient is converged                                               NO
  OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                    150
+ OPT| Estimated peak process memory after this step [MiB]                    151
 
  --------------------------
  OPTIMIZATION STEP:     11
  --------------------------
 
- ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000734972264440
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000734972264595
 
  FORCES| Atomic forces [hartree/bohr]
  FORCES|   Atom     x                   y                   z                   |f|
- FORCES|      1 -6.348345315549E-04 -2.318271311931E-06  2.312352640138E-12   6.348387644406E-04
- FORCES|      2  5.189692557967E-04 -1.511290957966E-04 -4.607106472488E-16   5.405266802466E-04
- FORCES|      3  5.171799387418E-04  1.534473611861E-04 -4.591221887315E-16   5.394637908998E-04
- FORCES|      4  7.930800004110E-04  5.925169917468E-12 -8.340684490956E-07   7.930804389985E-04
- FORCES|      5 -5.967955303844E-04 -1.367208214668E-15 -5.886408266847E-04   8.382499197297E-04
- FORCES|      6 -5.975991330101E-04 -1.369049170208E-15  5.894748928224E-04   8.394077513595E-04
- FORCES| Sum     0.000000000000E+00  1.142862705417E-21  0.000000000000E+00
- FORCES| Total atomic force                                                   1.142862705417E-21
+ FORCES|      1 -6.348345307090E-04 -2.227829899597E-07  3.806123699811E-12   6.348345697997E-04
+ FORCES|      2  5.181605724106E-04 -1.521768379010E-04 -7.173894028033E-16   5.400445988938E-04
+ FORCES|      3  5.179886212819E-04  1.523996203206E-04 -7.171513367003E-16   5.399424562409E-04
+ FORCES|      4  7.930800009439E-04  5.705820825858E-13 -1.372912074382E-06   7.930811892769E-04
+ FORCES|      5 -5.965359499454E-04 -1.218252147414E-16 -5.883714079625E-04   8.378759175946E-04
+ FORCES|      6 -5.978587139820E-04 -1.220953465932E-16  5.897443162322E-04   8.397817576087E-04
+ FORCES| Sum     0.000000000000E+00  5.981283634374E-21  0.000000000000E+00
+ FORCES| Total atomic force                                                   5.981283634374E-21
 
  OPT| **************************************************************************
  OPT| Step number                                                             11
@@ -673,7 +673,7 @@
  OPT| Step size                                                     0.0024073074
  OPT| Trust radius                                                  0.4724315332
  OPT| Decrease in energy                                                     YES
- OPT| Used time [s]                                                        0.001
+ OPT| Used time [s]                                                        0.007
  OPT|
  OPT| Maximum step size                                             0.0024073074
  OPT| Convergence limit for maximum step size                       0.0030000000
@@ -687,593 +687,74 @@
  OPT| Convergence limit for maximum gradient                        0.0004500000
  OPT| Maximum gradient is converged                                           NO
  OPT|
- OPT| RMS gradient                                                  0.0004097733
+ OPT| RMS gradient                                                  0.0004097728
  OPT| Convergence limit for RMS gradient                            0.0003000000
  OPT| RMS gradient is converged                                               NO
  OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                    150
+ OPT| Estimated peak process memory after this step [MiB]                    151
 
  --------------------------
  OPTIMIZATION STEP:     12
  --------------------------
 
- ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000736192007900
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000736192023044
 
  FORCES| Atomic forces [hartree/bohr]
  FORCES|   Atom     x                   y                   z                   |f|
- FORCES|      1  1.183527860105E-04  3.513492433008E-05 -5.597611826800E-11   1.234578667568E-04
- FORCES|      2  1.278946127863E-04  4.187025310449E-04  2.585528521140E-15   4.378000016939E-04
- FORCES|      3  1.550093978205E-04 -4.538373652339E-04  3.133675711970E-15   4.795792609101E-04
- FORCES|      4  3.491873462662E-04 -9.016495843833E-11  2.020904814504E-05   3.497716518235E-04
- FORCES|      5 -3.849574724902E-04  1.223282995330E-14 -1.058055938456E-05   3.851028484222E-04
- FORCES|      6 -3.654866703932E-04  1.161410444012E-14 -9.628432790077E-06   3.656134747970E-04
- FORCES| Sum     1.084202172486E-19 -7.767714667612E-20  0.000000000000E+00
- FORCES| Total atomic force                                                   1.333742202375E-19
+ FORCES|      1  1.183528867372E-04  3.376422517029E-06 -9.213911662852E-11   1.184010389653E-04
+ FORCES|      2  1.401491063750E-04  4.345803589533E-04  4.673963211784E-15   4.566200394263E-04
+ FORCES|      3  1.427548035157E-04 -4.379567728091E-04  4.760861924465E-15   4.606355053360E-04
+ FORCES|      4  3.491853782905E-04 -8.663558370884E-12  3.326495176446E-05   3.507662831969E-04
+ FORCES|      5 -3.912459711615E-04  1.204066593545E-15 -1.710784625399E-05   3.916198263030E-04
+ FORCES|      6 -3.591962037569E-04  1.105432850707E-15 -1.615701338079E-05   3.595593996473E-04
+ FORCES| Sum    -5.421010862428E-20 -1.572933466616E-20  0.000000000000E+00
+ FORCES| Total atomic force                                                   5.644597280671E-20
 
  OPT| **************************************************************************
  OPT| Step number                                                             12
  OPT| Optimization method                                                   BFGS
  OPT| Total energy [hartree]                                       -0.0007361920
- OPT| Effective energy change [hartree]                            -0.0000012197
+ OPT| Effective energy change [hartree]                            -0.0000012198
  OPT| Predicted energy change [hartree]                            -0.0000006662
  OPT| Scaling factor                                                1.0000000000
- OPT| Step size                                                     0.0014757416
+ OPT| Step size                                                     0.0014751965
  OPT| Trust radius                                                  0.4724315332
  OPT| Decrease in energy                                                     YES
- OPT| Used time [s]                                                        0.001
+ OPT| Used time [s]                                                        0.006
  OPT|
- OPT| Maximum step size                                             0.0014757416
+ OPT| Maximum step size                                             0.0014751965
  OPT| Convergence limit for maximum step size                       0.0030000000
  OPT| Maximum step size is converged                                         YES
  OPT|
- OPT| RMS step size                                                 0.0008197322
+ OPT| RMS step size                                                 0.0008197320
  OPT| Convergence limit for RMS step size                           0.0015000000
  OPT| RMS step size is converged                                             YES
  OPT|
- OPT| Maximum gradient                                              0.0004538374
- OPT| Convergence limit for maximum gradient                        0.0004500000
- OPT| Maximum gradient is converged                                           NO
- OPT|
- OPT| RMS gradient                                                  0.0002161821
- OPT| Convergence limit for RMS gradient                            0.0003000000
- OPT| RMS gradient is converged                                              YES
- OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                    150
-
- --------------------------
- OPTIMIZATION STEP:     13
- --------------------------
- BFGS| Damped update, curvature ratio y.s/(s.B.s):     0.1692 (threshold 0.2)
-
- ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000743965508824
-
- FORCES| Atomic forces [hartree/bohr]
- FORCES|   Atom     x                   y                   z                   |f|
- FORCES|      1  2.564239834176E-03 -2.639401296776E-03  6.718316092505E-09   3.679913739837E-03
- FORCES|      2 -6.386401329374E-05  3.909435831529E-03  1.554798938844E-13   3.909957433660E-03
- FORCES|      3 -2.099894362338E-03 -1.270041314283E-03  5.101696361284E-12   2.454090722236E-03
- FORCES|      4 -1.149339396623E-03  6.777724217911E-09 -2.423990591835E-03   2.682668715659E-03
- FORCES|      5  1.542133247857E-03  3.718112193159E-12  3.176739271523E-03   3.531267103092E-03
- FORCES|      6 -7.932753097777E-04 -1.912524938260E-12 -7.527554032616E-04   1.093584205374E-03
- FORCES| Sum     1.084202172486E-19 -9.250116836523E-22  1.084202172486E-19
- FORCES| Total atomic force                                                   1.533321318676E-19
-
- OPT| **************************************************************************
- OPT| Step number                                                             13
- OPT| Optimization method                                                   BFGS
- OPT| Total energy [hartree]                                       -0.0007439655
- OPT| Effective energy change [hartree]                            -0.0000077735
- OPT| Predicted energy change [hartree]                            -0.0000048213
- OPT| Scaling factor                                                1.0000000000
- OPT| Step size                                                     0.0123688653
- OPT| Trust radius                                                  0.4724315332
- OPT| Decrease in energy                                                     YES
- OPT| Used time [s]                                                        0.001
- OPT|
- OPT| Maximum step size                                             0.0123688653
- OPT| Convergence limit for maximum step size                       0.0030000000
- OPT| Maximum step size is converged                                          NO
- OPT|
- OPT| RMS step size                                                 0.0070080216
- OPT| Convergence limit for RMS step size                           0.0015000000
- OPT| RMS step size is converged                                              NO
- OPT|
- OPT| Maximum gradient                                              0.0039094358
- OPT| Convergence limit for maximum gradient                        0.0004500000
- OPT| Maximum gradient is converged                                           NO
- OPT|
- OPT| RMS gradient                                                  0.0017593335
- OPT| Convergence limit for RMS gradient                            0.0003000000
- OPT| RMS gradient is converged                                               NO
- OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                    150
-
- --------------------------
- OPTIMIZATION STEP:     14
- --------------------------
-
- ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.000225991962374
-
- FORCES| Atomic forces [hartree/bohr]
- FORCES|   Atom     x                   y                   z                   |f|
- FORCES|      1  4.405036130146E-02  5.774284869715E-02 -1.764358817982E-07   7.262692962313E-02
- FORCES|      2 -4.401606785202E-02  1.123170452408E-02 -4.842828676111E-09   4.542648363752E-02
- FORCES|      3  1.904414169524E-04 -6.897446449168E-02  1.307794456100E-11   6.897472739958E-02
- FORCES|      4 -2.701126153767E-02 -8.731068305336E-08  1.087806908278E-01   1.120841065756E-01
- FORCES|      5 -3.899732443001E-02  2.044972709670E-09 -1.857137556644E-02   4.319360257179E-02
- FORCES|      6  6.578385110129E-02 -3.463845076517E-09 -9.020913399575E-02   1.116476731597E-01
- FORCES| Sum     1.387778780781E-17  5.066018030744E-18 -1.387778780781E-17
- FORCES| Total atomic force                                                   2.026944813174E-17
-
- OPT| **************************************************************************
- OPT| Step number                                                             14
- OPT| Optimization method                                                   BFGS
- OPT| Total energy [hartree]                                        0.0002259920
- OPT| Effective energy change [hartree]                             0.0009699575
- OPT| Predicted energy change [hartree]                            -0.0000898600
- OPT| Scaling factor                                                1.0000000000
- OPT| Step size                                                     0.2383765282
- OPT| Trust radius                                                  0.4724315332
- OPT| Decrease in energy                                                      NO
- OPT| Used time [s]                                                        0.001
- OPT|
- OPT| Maximum step size                                             0.2383765282
- OPT| Convergence limit for maximum step size                       0.0030000000
- OPT| Maximum step size is converged                                          NO
- OPT|
- OPT| RMS step size                                                 0.1352101044
- OPT| Convergence limit for RMS step size                           0.0015000000
- OPT| RMS step size is converged                                              NO
- OPT|
- OPT| Maximum gradient                                              0.1087806908
- OPT| Convergence limit for maximum gradient                        0.0004500000
- OPT| Maximum gradient is converged                                           NO
- OPT|
- OPT| RMS gradient                                                  0.0465411923
- OPT| Convergence limit for RMS gradient                            0.0003000000
- OPT| RMS gradient is converged                                               NO
- OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                    150
-
- --------------------------
- OPTIMIZATION STEP:     15
- --------------------------
-
- ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000641602980298
-
- FORCES| Atomic forces [hartree/bohr]
- FORCES|   Atom     x                   y                   z                   |f|
- FORCES|      1  1.349682800931E-02  4.824448931323E-02  8.086811358179E-08   5.009685734069E-02
- FORCES|      2 -2.513259708032E-02 -1.189501728790E-02 -1.498381838616E-09   2.780537488115E-02
- FORCES|      3  1.201182203363E-02 -3.634935571407E-02  6.574616590413E-10   3.828262699183E-02
- FORCES|      4 -7.839497680677E-03 -1.158165158629E-07 -2.985140647023E-02   3.086363867320E-02
- FORCES|      5  1.811114924261E-02 -1.256120668114E-09  2.566120990142E-02   3.140877935376E-02
- FORCES|      6 -1.064770452455E-02  7.613837177643E-10  4.190116541613E-03   1.144249484485E-02
- FORCES| Sum    -3.469446951954E-18  3.302691683161E-18 -2.602085213965E-18
- FORCES| Total atomic force                                                   5.451209220639E-18
-
- OPT| **************************************************************************
- OPT| Step number                                                             15
- OPT| Optimization method                                                   BFGS
- OPT| Total energy [hartree]                                       -0.0006416030
- OPT| Effective energy change [hartree]                            -0.0008675949
- OPT| Predicted energy change [hartree]                            -0.0010164228
- OPT| Scaling factor                                                1.0000000000
- OPT| Step size                                                     0.1479463171
- OPT| Trust radius                                                  0.4724315332
- OPT| Decrease in energy                                                      NO
- OPT| Used time [s]                                                        0.001
- OPT|
- OPT| Maximum step size                                             0.1479463171
- OPT| Convergence limit for maximum step size                       0.0030000000
- OPT| Maximum step size is converged                                          NO
- OPT|
- OPT| RMS step size                                                 0.0832687446
- OPT| Convergence limit for RMS step size                           0.0015000000
- OPT| RMS step size is converged                                              NO
- OPT|
- OPT| Maximum gradient                                              0.0482444893
- OPT| Convergence limit for maximum gradient                        0.0004500000
- OPT| Maximum gradient is converged                                           NO
- OPT|
- OPT| RMS gradient                                                  0.0194627847
- OPT| Convergence limit for RMS gradient                            0.0003000000
- OPT| RMS gradient is converged                                               NO
- OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                    150
-
- --------------------------
- OPTIMIZATION STEP:     16
- --------------------------
-
- ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.014507425095954
-
- FORCES| Atomic forces [hartree/bohr]
- FORCES|   Atom     x                   y                   z                   |f|
- FORCES|      1 -7.874283475335E-02 -5.622436629991E-01 -2.830604645030E-07   5.677308962948E-01
- FORCES|      2  2.596553177211E-01  2.132809203717E-01  8.921654199648E-08   3.360202895890E-01
- FORCES|      3 -1.805941541156E-01  3.489616772145E-01 -5.883375741686E-08   3.929230212969E-01
- FORCES|      4  4.987021060590E-02  1.086208234636E-06  1.265224550035E-01   1.359962114442E-01
- FORCES|      5 -8.607382879876E-02 -3.579671604516E-08 -1.284730089411E-01   1.546415792420E-01
- FORCES|      6  3.588528934062E-02  1.500130528880E-08  1.950806615303E-03   3.593827538309E-02
- FORCES| Sum    -2.081668171172E-17  8.183484742806E-17  1.040834085586E-17
- FORCES| Total atomic force                                                   8.508002145294E-17
-
- OPT| **************************************************************************
- OPT| Step number                                                             16
- OPT| Optimization method                                                   BFGS
- OPT| Total energy [hartree]                                        0.0145074251
- OPT| Effective energy change [hartree]                             0.0151490281
- OPT| Predicted energy change [hartree]                            -0.0018488723
- OPT| Scaling factor                                                0.7794376719
- OPT| Step size                                                     0.4724315332
- OPT| Trust radius                                                  0.4724315332
- OPT| Decrease in energy                                                      NO
- OPT| Used time [s]                                                        0.001
- OPT|
- OPT| Maximum step size                                             0.4724315332
- OPT| Convergence limit for maximum step size                       0.0030000000
- OPT| Maximum step size is converged                                          NO
- OPT|
- OPT| RMS step size                                                 0.2632529673
- OPT| Convergence limit for RMS step size                           0.0015000000
- OPT| RMS step size is converged                                              NO
- OPT|
- OPT| Maximum gradient                                              0.5622436630
- OPT| Convergence limit for maximum gradient                        0.0004500000
- OPT| Maximum gradient is converged                                           NO
- OPT|
- OPT| RMS gradient                                                  0.1875747338
- OPT| Convergence limit for RMS gradient                            0.0003000000
- OPT| RMS gradient is converged                                               NO
- OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                    150
-
- --------------------------
- OPTIMIZATION STEP:     17
- --------------------------
-
- ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000801777364896
-
- FORCES| Atomic forces [hartree/bohr]
- FORCES|   Atom     x                   y                   z                   |f|
- FORCES|      1  7.699195240335E-03 -4.921889698015E-03  2.221876512456E-09   9.137976009392E-03
- FORCES|      2 -1.772670595572E-03  9.346425849255E-03 -7.606009498782E-10   9.513045631974E-03
- FORCES|      3 -5.550039375406E-03 -4.424627956538E-03 -1.289736159530E-09   7.097906002642E-03
- FORCES|      4 -4.387057513463E-03  9.156933833851E-08 -1.541507979569E-04   4.389764925748E-03
- FORCES|      5  2.079515061204E-03  3.945289242799E-11  6.283775710724E-03   6.618928921847E-03
- FORCES|      6  1.931057182903E-03  1.965074651141E-10 -6.129625084306E-03   6.426607621273E-03
- FORCES| Sum    -1.517883041480E-18 -4.012750862205E-19  8.673617379884E-19
- FORCES| Total atomic force                                                   1.793685314362E-18
-
- OPT| **************************************************************************
- OPT| Step number                                                             17
- OPT| Optimization method                                                   BFGS
- OPT| Total energy [hartree]                                       -0.0008017774
- OPT| Effective energy change [hartree]                            -0.0153092025
- OPT| Predicted energy change [hartree]                            -0.0152021114
- OPT| Scaling factor                                                0.9933021480
- OPT| Step size                                                     0.4724315332
- OPT| Trust radius                                                  0.4724315332
- OPT| Decrease in energy                                                     YES
- OPT| Used time [s]                                                        0.001
- OPT|
- OPT| Maximum step size                                             0.4724315332
- OPT| Convergence limit for maximum step size                       0.0030000000
- OPT| Maximum step size is converged                                          NO
- OPT|
- OPT| RMS step size                                                 0.2624132100
- OPT| Convergence limit for RMS step size                           0.0015000000
- OPT| RMS step size is converged                                              NO
- OPT|
- OPT| Maximum gradient                                              0.0093464258
- OPT| Convergence limit for maximum gradient                        0.0004500000
- OPT| Maximum gradient is converged                                           NO
- OPT|
- OPT| RMS gradient                                                  0.0042737081
- OPT| Convergence limit for RMS gradient                            0.0003000000
- OPT| RMS gradient is converged                                               NO
- OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                    150
-
- --------------------------
- OPTIMIZATION STEP:     18
- --------------------------
-
- ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000824730086340
-
- FORCES| Atomic forces [hartree/bohr]
- FORCES|   Atom     x                   y                   z                   |f|
- FORCES|      1  8.966257647872E-03 -2.040037210815E-04  6.309592631658E-09   8.968578132919E-03
- FORCES|      2 -4.236194951923E-03  8.305435736319E-03 -1.516522744711E-09   9.323390501359E-03
- FORCES|      3 -4.376014338191E-03 -8.101501017794E-03 -1.065847167887E-09   9.207812999261E-03
- FORCES|      4 -5.071120994116E-03  7.099783776991E-08 -1.515380552424E-03   5.292697455993E-03
- FORCES|      5  3.088493841524E-03 -1.392241255797E-09  7.863003482470E-03   8.447817349734E-03
- FORCES|      6  1.628578794834E-03 -6.030402342140E-10 -6.347626657269E-03   6.553215475708E-03
- FORCES| Sum    -8.673617379884E-19 -5.210203883318E-20  0.000000000000E+00
- FORCES| Total atomic force                                                   8.689252021761E-19
-
- OPT| **************************************************************************
- OPT| Step number                                                             18
- OPT| Optimization method                                                   BFGS
- OPT| Total energy [hartree]                                       -0.0008247301
- OPT| Effective energy change [hartree]                            -0.0000229527
- OPT| Predicted energy change [hartree]                            -0.0000125409
- OPT| Scaling factor                                                1.0000000000
- OPT| Step size                                                     0.0370134150
- OPT| Trust radius                                                  0.4724315332
- OPT| Decrease in energy                                                     YES
- OPT| Used time [s]                                                        0.001
- OPT|
- OPT| Maximum step size                                             0.0370134150
- OPT| Convergence limit for maximum step size                       0.0030000000
- OPT| Maximum step size is converged                                          NO
- OPT|
- OPT| RMS step size                                                 0.0212014368
- OPT| Convergence limit for RMS step size                           0.0015000000
- OPT| RMS step size is converged                                              NO
- OPT|
- OPT| Maximum gradient                                              0.0089662576
- OPT| Convergence limit for maximum gradient                        0.0004500000
- OPT| Maximum gradient is converged                                           NO
- OPT|
- OPT| RMS gradient                                                  0.0046813324
- OPT| Convergence limit for RMS gradient                            0.0003000000
- OPT| RMS gradient is converged                                               NO
- OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                    150
-
- --------------------------
- OPTIMIZATION STEP:     19
- --------------------------
- BFGS| Damped update, curvature ratio y.s/(s.B.s):     0.1742 (threshold 0.2)
-
- ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000895599680651
-
- FORCES| Atomic forces [hartree/bohr]
- FORCES|   Atom     x                   y                   z                   |f|
- FORCES|      1  9.284257384865E-03  1.255111425462E-02  1.764654464219E-09   1.561178734869E-02
- FORCES|      2 -9.544088874424E-03  2.916914467656E-03 -6.119601424634E-09   9.979880883786E-03
- FORCES|      3  1.388019332071E-04 -1.546802241222E-02  3.711351452047E-10   1.546864516762E-02
- FORCES|      4 -5.047551763212E-03  1.329219142105E-08 -4.195850758285E-03   6.563759775333E-03
- FORCES|      5  4.605489962575E-03 -1.758926112861E-08  9.463183434889E-03   1.052437069463E-02
- FORCES|      6  5.630913569886E-04 -2.012976570785E-09 -5.267328692792E-03   5.297341166494E-03
- FORCES| Sum     9.757819552370E-19  2.280530331364E-18  8.673617379884E-19
- FORCES| Total atomic force                                                   2.627790973606E-18
-
- OPT| **************************************************************************
- OPT| Step number                                                             19
- OPT| Optimization method                                                   BFGS
- OPT| Total energy [hartree]                                       -0.0008955997
- OPT| Effective energy change [hartree]                            -0.0000708696
- OPT| Predicted energy change [hartree]                            -0.0000784542
- OPT| Scaling factor                                                1.0000000000
- OPT| Step size                                                     0.2271855489
- OPT| Trust radius                                                  0.4724315332
- OPT| Decrease in energy                                                     YES
- OPT| Used time [s]                                                        0.001
- OPT|
- OPT| Maximum step size                                             0.2271855489
- OPT| Convergence limit for maximum step size                       0.0030000000
- OPT| Maximum step size is converged                                          NO
- OPT|
- OPT| RMS step size                                                 0.1307867793
- OPT| Convergence limit for RMS step size                           0.0015000000
- OPT| RMS step size is converged                                              NO
- OPT|
- OPT| Maximum gradient                                              0.0154680224
- OPT| Convergence limit for maximum gradient                        0.0004500000
- OPT| Maximum gradient is converged                                           NO
- OPT|
- OPT| RMS gradient                                                  0.0065171230
- OPT| Convergence limit for RMS gradient                            0.0003000000
- OPT| RMS gradient is converged                                               NO
- OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                    150
-
- --------------------------
- OPTIMIZATION STEP:     20
- --------------------------
-
- ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000918624583262
-
- FORCES| Atomic forces [hartree/bohr]
- FORCES|   Atom     x                   y                   z                   |f|
- FORCES|      1  2.941305730673E-03  7.418134617215E-03  2.621595522269E-09   7.979974974924E-03
- FORCES|      2 -4.281417216818E-03 -8.625600095128E-04 -2.168410209706E-09   4.367441259419E-03
- FORCES|      3  1.445623001425E-03 -6.555587134406E-03  8.347684186931E-10   6.713087854262E-03
- FORCES|      4 -1.667596579292E-03  1.816984404380E-08 -1.640228310736E-03   2.339065467860E-03
- FORCES|      5  1.571159968259E-03 -5.740092367520E-09  2.932681737532E-03   3.327035590364E-03
- FORCES|      6 -9.074904247801E-06  9.695238067359E-11 -1.292454714750E-03   1.292486573844E-03
- FORCES| Sum    -5.251604272977E-19  9.389420190908E-20 -2.168404344971E-19
- FORCES| Total atomic force                                                   5.758727025867E-19
-
- OPT| **************************************************************************
- OPT| Step number                                                             20
- OPT| Optimization method                                                   BFGS
- OPT| Total energy [hartree]                                       -0.0009186246
- OPT| Effective energy change [hartree]                            -0.0000230249
- OPT| Predicted energy change [hartree]                            -0.0000252616
- OPT| Scaling factor                                                1.0000000000
- OPT| Step size                                                     0.0686487215
- OPT| Trust radius                                                  0.4724315332
- OPT| Decrease in energy                                                     YES
- OPT| Used time [s]                                                        0.001
- OPT|
- OPT| Maximum step size                                             0.0686487215
- OPT| Convergence limit for maximum step size                       0.0030000000
- OPT| Maximum step size is converged                                          NO
- OPT|
- OPT| RMS step size                                                 0.0391526905
- OPT| Convergence limit for RMS step size                           0.0015000000
- OPT| RMS step size is converged                                              NO
- OPT|
- OPT| Maximum gradient                                              0.0074181346
- OPT| Convergence limit for maximum gradient                        0.0004500000
- OPT| Maximum gradient is converged                                           NO
- OPT|
- OPT| RMS gradient                                                  0.0028483037
- OPT| Convergence limit for RMS gradient                            0.0003000000
- OPT| RMS gradient is converged                                               NO
- OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                    150
-
- --------------------------
- OPTIMIZATION STEP:     21
- --------------------------
-
- ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000926178154125
-
- FORCES| Atomic forces [hartree/bohr]
- FORCES|   Atom     x                   y                   z                   |f|
- FORCES|      1  2.303126511771E-04  2.470066830143E-03  1.865770181809E-10   2.480780938065E-03
- FORCES|      2 -1.055848107104E-03 -9.857360182928E-04 -5.455672622184E-10   1.444469010756E-03
- FORCES|      3  8.508598219924E-04 -1.484335136349E-03  4.530175782787E-10   1.710910060079E-03
- FORCES|      4 -1.511651353909E-04  4.922087420266E-09 -5.424185253953E-04   5.630885852812E-04
- FORCES|      5  3.242126072305E-04 -1.456979078842E-09  3.776032529878E-04   4.976927077588E-04
- FORCES|      6 -1.983718379056E-04  8.593903151280E-10  1.648151783801E-04   2.579058531698E-04
- FORCES| Sum    -8.131516293641E-20  2.739901362232E-20 -5.421010862428E-20
- FORCES| Total atomic force                                                   1.014967858994E-19
-
- OPT| **************************************************************************
- OPT| Step number                                                             21
- OPT| Optimization method                                                   BFGS
- OPT| Total energy [hartree]                                       -0.0009261782
- OPT| Effective energy change [hartree]                            -0.0000075536
- OPT| Predicted energy change [hartree]                            -0.0000061469
- OPT| Scaling factor                                                1.0000000000
- OPT| Step size                                                     0.0275246999
- OPT| Trust radius                                                  0.4724315332
- OPT| Decrease in energy                                                     YES
- OPT| Used time [s]                                                        0.001
- OPT|
- OPT| Maximum step size                                             0.0275246999
- OPT| Convergence limit for maximum step size                       0.0030000000
- OPT| Maximum step size is converged                                          NO
- OPT|
- OPT| RMS step size                                                 0.0156490838
- OPT| Convergence limit for RMS step size                           0.0015000000
- OPT| RMS step size is converged                                              NO
- OPT|
- OPT| Maximum gradient                                              0.0024700668
- OPT| Convergence limit for maximum gradient                        0.0004500000
- OPT| Maximum gradient is converged                                           NO
- OPT|
- OPT| RMS gradient                                                  0.0008096385
- OPT| Convergence limit for RMS gradient                            0.0003000000
- OPT| RMS gradient is converged                                               NO
- OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                    150
-
- --------------------------
- OPTIMIZATION STEP:     22
- --------------------------
-
- ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000926640053498
-
- FORCES| Atomic forces [hartree/bohr]
- FORCES|   Atom     x                   y                   z                   |f|
- FORCES|      1  2.336110416257E-05 -1.208469438906E-04  1.423452609500E-11   1.230842192785E-04
- FORCES|      2  3.349433128795E-05  7.867990418682E-05  1.713352974865E-11   8.551255785716E-05
- FORCES|      3 -5.973927909541E-05  4.216760790709E-05 -3.098900423113E-11   7.312242216616E-05
- FORCES|      4 -1.140506676059E-05 -4.980648782267E-10 -4.410147058012E-05   4.555233534508E-05
- FORCES|      5  2.838890612355E-05 -1.355180573640E-10  4.653309358074E-05   5.450925416022E-05
- FORCES|      6 -1.409999571806E-05  6.537962262101E-11 -2.431623379666E-06   1.430813305481E-05
- FORCES| Sum    -6.776263578034E-21 -1.001330565829E-20  1.694065894509E-21
- FORCES| Total atomic force                                                   1.220876314539E-20
-
- OPT| **************************************************************************
- OPT| Step number                                                             22
- OPT| Optimization method                                                   BFGS
- OPT| Total energy [hartree]                                       -0.0009266401
- OPT| Effective energy change [hartree]                            -0.0000004619
- OPT| Predicted energy change [hartree]                            -0.0000004946
- OPT| Scaling factor                                                1.0000000000
- OPT| Step size                                                     0.0085571911
- OPT| Trust radius                                                  0.4724315332
- OPT| Decrease in energy                                                     YES
- OPT| Used time [s]                                                        0.001
- OPT|
- OPT| Maximum step size                                             0.0085571911
- OPT| Convergence limit for maximum step size                       0.0030000000
- OPT| Maximum step size is converged                                          NO
- OPT|
- OPT| RMS step size                                                 0.0049196862
- OPT| Convergence limit for RMS step size                           0.0015000000
- OPT| RMS step size is converged                                              NO
- OPT|
- OPT| Maximum gradient                                              0.0001208469
+ OPT| Maximum gradient                                              0.0004379568
  OPT| Convergence limit for maximum gradient                        0.0004500000
  OPT| Maximum gradient is converged                                          YES
  OPT|
- OPT| RMS gradient                                                  0.0000428564
+ OPT| RMS gradient                                                  0.0002160751
  OPT| Convergence limit for RMS gradient                            0.0003000000
  OPT| RMS gradient is converged                                              YES
  OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                    150
-
- --------------------------
- OPTIMIZATION STEP:     23
- --------------------------
-
- ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000926643312802
-
- FORCES| Atomic forces [hartree/bohr]
- FORCES|   Atom     x                   y                   z                   |f|
- FORCES|      1  1.405914511842E-06  1.935403925637E-06  6.768395526281E-13   2.392150490663E-06
- FORCES|      2 -1.428967171233E-06  3.100302193229E-07 -7.379326905397E-13   1.462212677197E-06
- FORCES|      3  6.720902278860E-08 -2.245442795136E-06  4.044715790644E-14   2.246448396685E-06
- FORCES|      4 -7.423708115616E-07  1.184732012538E-11  2.022645645626E-07   7.694318527827E-07
- FORCES|      5  2.516694721670E-07 -1.254113670745E-12  1.015635141009E-06   1.046351882913E-06
- FORCES|      6  4.465449759974E-07 -1.943030961116E-12 -1.217899684926E-06   1.297182353463E-06
- FORCES| Sum    -1.588186776102E-22 -1.003804675966E-22  0.000000000000E+00
- FORCES| Total atomic force                                                   1.878819060813E-22
-
- OPT| **************************************************************************
- OPT| Step number                                                             23
- OPT| Optimization method                                                   BFGS
- OPT| Total energy [hartree]                                       -0.0009266433
- OPT| Effective energy change [hartree]                            -0.0000000033
- OPT| Predicted energy change [hartree]                            -0.0000000033
- OPT| Scaling factor                                                1.0000000000
- OPT| Step size                                                     0.0008685647
- OPT| Trust radius                                                  0.4724315332
- OPT| Decrease in energy                                                     YES
- OPT| Used time [s]                                                        0.001
- OPT|
- OPT| Maximum step size                                             0.0008685647
- OPT| Convergence limit for maximum step size                       0.0030000000
- OPT| Maximum step size is converged                                         YES
- OPT|
- OPT| RMS step size                                                 0.0005000115
- OPT| Convergence limit for RMS step size                           0.0015000000
- OPT| RMS step size is converged                                             YES
- OPT|
- OPT| Maximum gradient                                              0.0000022454
- OPT| Convergence limit for maximum gradient                        0.0004500000
- OPT| Maximum gradient is converged                                          YES
- OPT|
- OPT| RMS gradient                                                  0.0000009509
- OPT| Convergence limit for RMS gradient                            0.0003000000
- OPT| RMS gradient is converged                                              YES
- OPT| **************************************************************************
- OPT| Estimated peak process memory after this step [MiB]                    150
+ OPT| Estimated peak process memory after this step [MiB]                    151
 
  *******************************************************************************
  ***                    GEOMETRY OPTIMIZATION COMPLETED                      ***
  *******************************************************************************
 
  write_final_structure: Optimization converged, writing XYZ file gladly:
-  run-FINAL-1_23.xyz
+  run-FINAL-1_12.xyz
 
  write_final_structure: Optimization converged, writing CIF file gladly:
-  run-FINAL-1_23.cif
+  run-FINAL-1_12.cif
 
  write_final_structure: Done!
 
                     Reevaluating energy at the minimum
 
- ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000926643312802
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000736192023044
 
  -------------------------------------------------------------------------------
  -                                                                             -
@@ -1307,7 +788,7 @@
                                           AVERAGE   MAXIMUM   AVERAGE   MAXIMUM
  -------------------------------------------------------------------------------
 
- MEMORY| Estimated peak process memory [MiB]                                 150
+ MEMORY| Estimated peak process memory [MiB]                                 151
 
  -------------------------------------------------------------------------------
  -                                                                             -
@@ -1317,8 +798,8 @@
 
  ROUTINE             CALLS      AVE VOLUME [Bytes]
  MP_Group                1
- MP_Bcast               46                      4.
- MP_Allreduce          391                     41.
+ MP_Bcast               24                      4.
+ MP_Allreduce          226                     39.
  MP_Sync                 1
  -------------------------------------------------------------------------------
 
@@ -1378,29 +859,23 @@
  -------------------------------------------------------------------------------
  SUBROUTINE                       CALLS  ASD         SELF TIME        TOTAL TIME
                                 MAXIMUM       AVERAGE  MAXIMUM  AVERAGE  MAXIMUM
- CP2K                                 1  1.0    0.002    0.002    0.023    0.023
- cp_geo_opt                           1  2.0    0.000    0.000    0.020    0.020
- geoopt_bfgs                          1  3.0    0.001    0.001    0.020    0.020
- write_restart                       24  4.0    0.011    0.011    0.011    0.011
- write_bfgs_hessian                  23  4.0    0.002    0.002    0.002    0.002
- cp_eval_at                          25  4.0    0.001    0.001    0.002    0.002
+ CP2K                                 1  1.0    0.004    0.004    0.090    0.090
+ cp_geo_opt                           1  2.0    0.000    0.000    0.084    0.084
+ geoopt_bfgs                          1  3.0    0.002    0.002    0.084    0.084
+ write_restart                       13  4.0    0.042    0.042    0.043    0.043
+ write_bfgs_hessian                  12  4.0    0.016    0.016    0.017    0.017
+ write_trajectory                    26  4.0    0.011    0.011    0.011    0.011
+ write_final_structure                1  4.0    0.005    0.005    0.005    0.005
+ cp_eval_at                          14  4.0    0.002    0.002    0.003    0.003
  fist_create_force_env                1  2.0    0.000    0.000    0.002    0.002
  fist_init                            1  3.0    0.000    0.000    0.002    0.002
- write_trajectory                    48  4.0    0.001    0.001    0.002    0.002
- topology_control                     1  4.0    0.000    0.000    0.001    0.001
- cp_fm_write_unformatted             23  5.0    0.001    0.001    0.001    0.001
- connectivity_control                 1  5.0    0.000    0.000    0.001    0.001
- fist_calc_energy_force              25  5.0    0.000    0.000    0.001    0.001
- topology_generate_bond               2  6.0    0.000    0.000    0.001    0.001
- write_final_structure                1  4.0    0.001    0.001    0.001    0.001
- update_input                        24  5.0    0.000    0.000    0.001    0.001
  -------------------------------------------------------------------------------
 
  The number of warnings for this run is : 0
  
  -------------------------------------------------------------------------------
-  **** **** ******  **  PROGRAM ENDED AT                 2026-12-22 20:06:46.393
- ***** ** ***  *** **   PROGRAM RAN ON                                    login4
+  **** **** ******  **  PROGRAM ENDED AT                 2026-12-27 11:30:19.729
+ ***** ** ***  *** **   PROGRAM RAN ON                                  n2login5
  **    ****   ******    PROGRAM RAN BY                                  user
- ***** **    ** ** **   PROGRAM PROCESS ID                                 77280
+ ***** **    ** ** **   PROGRAM PROCESS ID                               3165602
   **** **  *******  **  PROGRAM STOPPED IN /scratch/...
